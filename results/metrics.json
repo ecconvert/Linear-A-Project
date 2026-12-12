@@ -1,0 +1,9093 @@
+{
+  "parameters": {
+    "n_permutations": 200,
+    "seed": 42,
+    "min_sign_count": 3,
+    "svd_dims": 8
+  },
+  "corpus_summary": {
+    "total_inscriptions": 53,
+    "total_sites": 15,
+    "total_genres": 5,
+    "total_document_types": 6,
+    "inscriptions_by_site": {
+      "HT": 23,
+      "KH": 5,
+      "PH": 4,
+      "PK": 4,
+      "ZA": 4,
+      "KN": 3,
+      "IO": 2,
+      "AP": 1,
+      "AR": 1,
+      "ARKH": 1,
+      "KO": 1,
+      "PS": 1,
+      "SY": 1,
+      "TL": 1,
+      "TY": 1
+    },
+    "inscriptions_by_genre": {
+      "accounting": 33,
+      "libation": 12,
+      "sealing": 5,
+      "votive": 2,
+      "storage": 1
+    },
+    "inscriptions_by_document_type": {
+      "tablet": 33,
+      "libation_table": 12,
+      "roundel": 3,
+      "nodulus": 2,
+      "votive_metal": 2,
+      "pithos": 1
+    },
+    "total_tokens": 554,
+    "tokens_by_type": {
+      "fraction": 4,
+      "logogram": 75,
+      "numeral": 191,
+      "word": 284
+    },
+    "syllabogram_tokens": 888,
+    "unique_syllabograms": 56,
+    "logogram_tokens": 75,
+    "unique_logograms": 11,
+    "lexical": {
+      "word_tokens": 284,
+      "vocabulary_size": 131,
+      "type_token_ratio": 0.461268,
+      "hapax_legomena_count": 87,
+      "hapax_to_vocab_ratio": 0.664122,
+      "hapax_to_token_ratio": 0.306338,
+      "mean_word_length_signs": 3.1268,
+      "median_word_length_signs": 3.0,
+      "max_word_length_signs": 19
+    },
+    "subcorpora": {
+      "accounting": {
+        "inscriptions": 33,
+        "syllabogram_tokens": 497,
+        "unique_syllabograms": 49,
+        "word_tokens": 196,
+        "vocabulary_size": 93,
+        "type_token_ratio": 0.47449,
+        "hapax_legomena_count": 63,
+        "hapax_to_vocab_ratio": 0.677419,
+        "hapax_to_token_ratio": 0.321429,
+        "mean_word_length_signs": 2.5357,
+        "median_word_length_signs": 2.0,
+        "max_word_length_signs": 5
+      },
+      "libation": {
+        "inscriptions": 12,
+        "syllabogram_tokens": 331,
+        "unique_syllabograms": 36,
+        "word_tokens": 75,
+        "vocabulary_size": 32,
+        "type_token_ratio": 0.426667,
+        "hapax_legomena_count": 20,
+        "hapax_to_vocab_ratio": 0.625,
+        "hapax_to_token_ratio": 0.266667,
+        "mean_word_length_signs": 4.4133,
+        "median_word_length_signs": 5.0,
+        "max_word_length_signs": 7
+      },
+      "HT_administrative": {
+        "inscriptions": 21,
+        "syllabogram_tokens": 386,
+        "unique_syllabograms": 48,
+        "word_tokens": 151,
+        "vocabulary_size": 87,
+        "type_token_ratio": 0.576159,
+        "hapax_legomena_count": 63,
+        "hapax_to_vocab_ratio": 0.724138,
+        "hapax_to_token_ratio": 0.417219,
+        "mean_word_length_signs": 2.5563,
+        "median_word_length_signs": 2.0,
+        "max_word_length_signs": 5
+      }
+    }
+  },
+  "frequencies_and_zipf": {
+    "syllabograms": {
+      "alpha": 1.216247,
+      "intercept": 2.554998,
+      "r_squared": 0.715738,
+      "num_types": 56,
+      "total_tokens": 888,
+      "top_10_coverage": 0.472973,
+      "top_20_coverage": 0.743243,
+      "ranked_frequencies": [
+        {
+          "rank": 1,
+          "item": "NA",
+          "count": 60,
+          "relative_frequency": 0.067568,
+          "cumulative_coverage": 0.067568
+        },
+        {
+          "rank": 2,
+          "item": "KU",
+          "count": 49,
+          "relative_frequency": 0.05518,
+          "cumulative_coverage": 0.122748
+        },
+        {
+          "rank": 3,
+          "item": "SA",
+          "count": 47,
+          "relative_frequency": 0.052928,
+          "cumulative_coverage": 0.175676
+        },
+        {
+          "rank": 4,
+          "item": "DA",
+          "count": 42,
+          "relative_frequency": 0.047297,
+          "cumulative_coverage": 0.222973
+        },
+        {
+          "rank": 5,
+          "item": "A",
+          "count": 41,
+          "relative_frequency": 0.046171,
+          "cumulative_coverage": 0.269144
+        },
+        {
+          "rank": 6,
+          "item": "I",
+          "count": 38,
+          "relative_frequency": 0.042793,
+          "cumulative_coverage": 0.311937
+        },
+        {
+          "rank": 7,
+          "item": "KA",
+          "count": 38,
+          "relative_frequency": 0.042793,
+          "cumulative_coverage": 0.35473
+        },
+        {
+          "rank": 8,
+          "item": "TE",
+          "count": 37,
+          "relative_frequency": 0.041667,
+          "cumulative_coverage": 0.396396
+        },
+        {
+          "rank": 9,
+          "item": "JA",
+          "count": 34,
+          "relative_frequency": 0.038288,
+          "cumulative_coverage": 0.434685
+        },
+        {
+          "rank": 10,
+          "item": "TA",
+          "count": 34,
+          "relative_frequency": 0.038288,
+          "cumulative_coverage": 0.472973
+        },
+        {
+          "rank": 11,
+          "item": "RO",
+          "count": 32,
+          "relative_frequency": 0.036036,
+          "cumulative_coverage": 0.509009
+        },
+        {
+          "rank": 12,
+          "item": "RU",
+          "count": 29,
+          "relative_frequency": 0.032658,
+          "cumulative_coverage": 0.541667
+        },
+        {
+          "rank": 13,
+          "item": "RE",
+          "count": 28,
+          "relative_frequency": 0.031532,
+          "cumulative_coverage": 0.573198
+        },
+        {
+          "rank": 14,
+          "item": "PA",
+          "count": 25,
+          "relative_frequency": 0.028153,
+          "cumulative_coverage": 0.601351
+        },
+        {
+          "rank": 15,
+          "item": "SI",
+          "count": 25,
+          "relative_frequency": 0.028153,
+          "cumulative_coverage": 0.629505
+        },
+        {
+          "rank": 16,
+          "item": "U",
+          "count": 22,
+          "relative_frequency": 0.024775,
+          "cumulative_coverage": 0.654279
+        },
+        {
+          "rank": 17,
+          "item": "MA",
+          "count": 21,
+          "relative_frequency": 0.023649,
+          "cumulative_coverage": 0.677928
+        },
+        {
+          "rank": 18,
+          "item": "RA",
+          "count": 21,
+          "relative_frequency": 0.023649,
+          "cumulative_coverage": 0.701577
+        },
+        {
+          "rank": 19,
+          "item": "KI",
+          "count": 19,
+          "relative_frequency": 0.021396,
+          "cumulative_coverage": 0.722973
+        },
+        {
+          "rank": 20,
+          "item": "TI",
+          "count": 18,
+          "relative_frequency": 0.02027,
+          "cumulative_coverage": 0.743243
+        },
+        {
+          "rank": 21,
+          "item": "DU",
+          "count": 17,
+          "relative_frequency": 0.019144,
+          "cumulative_coverage": 0.762387
+        },
+        {
+          "rank": 22,
+          "item": "DI",
+          "count": 16,
+          "relative_frequency": 0.018018,
+          "cumulative_coverage": 0.780405
+        },
+        {
+          "rank": 23,
+          "item": "ME",
+          "count": 14,
+          "relative_frequency": 0.015766,
+          "cumulative_coverage": 0.796171
+        },
+        {
+          "rank": 24,
+          "item": "PI",
+          "count": 14,
+          "relative_frequency": 0.015766,
+          "cumulative_coverage": 0.811937
+        },
+        {
+          "rank": 25,
+          "item": "RA2",
+          "count": 14,
+          "relative_frequency": 0.015766,
+          "cumulative_coverage": 0.827703
+        },
+        {
+          "rank": 26,
+          "item": "*301",
+          "count": 13,
+          "relative_frequency": 0.01464,
+          "cumulative_coverage": 0.842342
+        },
+        {
+          "rank": 27,
+          "item": "SU",
+          "count": 13,
+          "relative_frequency": 0.01464,
+          "cumulative_coverage": 0.856982
+        },
+        {
+          "rank": 28,
+          "item": "MI",
+          "count": 11,
+          "relative_frequency": 0.012387,
+          "cumulative_coverage": 0.869369
+        },
+        {
+          "rank": 29,
+          "item": "WA",
+          "count": 11,
+          "relative_frequency": 0.012387,
+          "cumulative_coverage": 0.881757
+        },
+        {
+          "rank": 30,
+          "item": "NU",
+          "count": 10,
+          "relative_frequency": 0.011261,
+          "cumulative_coverage": 0.893018
+        },
+        {
+          "rank": 31,
+          "item": "RI",
+          "count": 9,
+          "relative_frequency": 0.010135,
+          "cumulative_coverage": 0.903153
+        },
+        {
+          "rank": 32,
+          "item": "TU",
+          "count": 9,
+          "relative_frequency": 0.010135,
+          "cumulative_coverage": 0.913288
+        },
+        {
+          "rank": 33,
+          "item": "DE",
+          "count": 8,
+          "relative_frequency": 0.009009,
+          "cumulative_coverage": 0.922297
+        },
+        {
+          "rank": 34,
+          "item": "QA",
+          "count": 8,
+          "relative_frequency": 0.009009,
+          "cumulative_coverage": 0.931306
+        },
+        {
+          "rank": 35,
+          "item": "NI",
+          "count": 7,
+          "relative_frequency": 0.007883,
+          "cumulative_coverage": 0.939189
+        },
+        {
+          "rank": 36,
+          "item": "PA3",
+          "count": 7,
+          "relative_frequency": 0.007883,
+          "cumulative_coverage": 0.947072
+        },
+        {
+          "rank": 37,
+          "item": "SE",
+          "count": 7,
+          "relative_frequency": 0.007883,
+          "cumulative_coverage": 0.954955
+        },
+        {
+          "rank": 38,
+          "item": "QE",
+          "count": 5,
+          "relative_frequency": 0.005631,
+          "cumulative_coverage": 0.960586
+        },
+        {
+          "rank": 39,
+          "item": "ZA",
+          "count": 5,
+          "relative_frequency": 0.005631,
+          "cumulative_coverage": 0.966216
+        },
+        {
+          "rank": 40,
+          "item": "NE",
+          "count": 4,
+          "relative_frequency": 0.004505,
+          "cumulative_coverage": 0.970721
+        },
+        {
+          "rank": 41,
+          "item": "TO",
+          "count": 4,
+          "relative_frequency": 0.004505,
+          "cumulative_coverage": 0.975225
+        },
+        {
+          "rank": 42,
+          "item": "JU",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.977477
+        },
+        {
+          "rank": 43,
+          "item": "MU",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.97973
+        },
+        {
+          "rank": 44,
+          "item": "NO",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.981982
+        },
+        {
+          "rank": 45,
+          "item": "O",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.984234
+        },
+        {
+          "rank": 46,
+          "item": "PU",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.986486
+        },
+        {
+          "rank": 47,
+          "item": "PU2",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.988739
+        },
+        {
+          "rank": 48,
+          "item": "WI",
+          "count": 2,
+          "relative_frequency": 0.002252,
+          "cumulative_coverage": 0.990991
+        },
+        {
+          "rank": 49,
+          "item": "*118",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.992117
+        },
+        {
+          "rank": 50,
+          "item": "*314",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.993243
+        },
+        {
+          "rank": 51,
+          "item": "DO",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.994369
+        },
+        {
+          "rank": 52,
+          "item": "E",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.995495
+        },
+        {
+          "rank": 53,
+          "item": "KE",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.996622
+        },
+        {
+          "rank": 54,
+          "item": "KO",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.997748
+        },
+        {
+          "rank": 55,
+          "item": "PO",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 0.998874
+        },
+        {
+          "rank": 56,
+          "item": "WE",
+          "count": 1,
+          "relative_frequency": 0.001126,
+          "cumulative_coverage": 1.0
+        }
+      ]
+    },
+    "words": {
+      "alpha": 0.713375,
+      "intercept": 1.393241,
+      "r_squared": 0.912713,
+      "num_types": 131,
+      "total_tokens": 284,
+      "top_10_coverage": 0.348592,
+      "top_20_coverage": 0.503521,
+      "ranked_frequencies": [
+        {
+          "rank": 1,
+          "item": "KU-RO",
+          "count": 25,
+          "relative_frequency": 0.088028,
+          "cumulative_coverage": 0.088028
+        },
+        {
+          "rank": 2,
+          "item": "KA-PA",
+          "count": 10,
+          "relative_frequency": 0.035211,
+          "cumulative_coverage": 0.123239
+        },
+        {
+          "rank": 3,
+          "item": "SI-RU-TE",
+          "count": 10,
+          "relative_frequency": 0.035211,
+          "cumulative_coverage": 0.158451
+        },
+        {
+          "rank": 4,
+          "item": "A-DU",
+          "count": 9,
+          "relative_frequency": 0.03169,
+          "cumulative_coverage": 0.190141
+        },
+        {
+          "rank": 5,
+          "item": "SA-RA2",
+          "count": 9,
+          "relative_frequency": 0.03169,
+          "cumulative_coverage": 0.221831
+        },
+        {
+          "rank": 6,
+          "item": "I-PI-NA-MA",
+          "count": 8,
+          "relative_frequency": 0.028169,
+          "cumulative_coverage": 0.25
+        },
+        {
+          "rank": 7,
+          "item": "U-NA-KA-NA-SI",
+          "count": 8,
+          "relative_frequency": 0.028169,
+          "cumulative_coverage": 0.278169
+        },
+        {
+          "rank": 8,
+          "item": "A-TA-I-*301-WA-JA",
+          "count": 7,
+          "relative_frequency": 0.024648,
+          "cumulative_coverage": 0.302817
+        },
+        {
+          "rank": 9,
+          "item": "JA-SA-SA-RA-ME",
+          "count": 7,
+          "relative_frequency": 0.024648,
+          "cumulative_coverage": 0.327465
+        },
+        {
+          "rank": 10,
+          "item": "SA-RU",
+          "count": 6,
+          "relative_frequency": 0.021127,
+          "cumulative_coverage": 0.348592
+        },
+        {
+          "rank": 11,
+          "item": "TA-NA-TI",
+          "count": 6,
+          "relative_frequency": 0.021127,
+          "cumulative_coverage": 0.369718
+        },
+        {
+          "rank": 12,
+          "item": "DA-RE",
+          "count": 5,
+          "relative_frequency": 0.017606,
+          "cumulative_coverage": 0.387324
+        },
+        {
+          "rank": 13,
+          "item": "KA",
+          "count": 5,
+          "relative_frequency": 0.017606,
+          "cumulative_coverage": 0.40493
+        },
+        {
+          "rank": 14,
+          "item": "KU-NI-SU",
+          "count": 5,
+          "relative_frequency": 0.017606,
+          "cumulative_coverage": 0.422535
+        },
+        {
+          "rank": 15,
+          "item": "PA-JA-RE",
+          "count": 5,
+          "relative_frequency": 0.017606,
+          "cumulative_coverage": 0.440141
+        },
+        {
+          "rank": 16,
+          "item": "DA-ME",
+          "count": 4,
+          "relative_frequency": 0.014085,
+          "cumulative_coverage": 0.454225
+        },
+        {
+          "rank": 17,
+          "item": "KI-RO",
+          "count": 4,
+          "relative_frequency": 0.014085,
+          "cumulative_coverage": 0.46831
+        },
+        {
+          "rank": 18,
+          "item": "KU-DA",
+          "count": 4,
+          "relative_frequency": 0.014085,
+          "cumulative_coverage": 0.482394
+        },
+        {
+          "rank": 19,
+          "item": "A-SA-SA-RA-ME",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.492958
+        },
+        {
+          "rank": 20,
+          "item": "DA-KU-NA",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.503521
+        },
+        {
+          "rank": 21,
+          "item": "DI-DE-RU",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.514085
+        },
+        {
+          "rank": 22,
+          "item": "KU-PA3-NU",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.524648
+        },
+        {
+          "rank": 23,
+          "item": "MI-NU-TE",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.535211
+        },
+        {
+          "rank": 24,
+          "item": "PA-I-TO",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.545775
+        },
+        {
+          "rank": 25,
+          "item": "RE-ZA",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.556338
+        },
+        {
+          "rank": 26,
+          "item": "TA-NA-I-*301-U-TI-NU",
+          "count": 3,
+          "relative_frequency": 0.010563,
+          "cumulative_coverage": 0.566901
+        },
+        {
+          "rank": 27,
+          "item": "A-DI-KI-TE-TE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.573944
+        },
+        {
+          "rank": 28,
+          "item": "A-SE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.580986
+        },
+        {
+          "rank": 29,
+          "item": "A-TA-NA-TE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.588028
+        },
+        {
+          "rank": 30,
+          "item": "DA-RI-DA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.59507
+        },
+        {
+          "rank": 31,
+          "item": "DA-TA-RA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.602113
+        },
+        {
+          "rank": 32,
+          "item": "DU-PU2-RE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.609155
+        },
+        {
+          "rank": 33,
+          "item": "I-DA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.616197
+        },
+        {
+          "rank": 34,
+          "item": "I-PI-NA-MI-NA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.623239
+        },
+        {
+          "rank": 35,
+          "item": "JA-DI-KI-TE-TE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.630282
+        },
+        {
+          "rank": 36,
+          "item": "MI-TU",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.637324
+        },
+        {
+          "rank": 37,
+          "item": "QA-RA2-WA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.644366
+        },
+        {
+          "rank": 38,
+          "item": "QE-RA2-U",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.651408
+        },
+        {
+          "rank": 39,
+          "item": "SA-MA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.658451
+        },
+        {
+          "rank": 40,
+          "item": "TE",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.665493
+        },
+        {
+          "rank": 41,
+          "item": "TE-KI",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.672535
+        },
+        {
+          "rank": 42,
+          "item": "TE-TU",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.679577
+        },
+        {
+          "rank": 43,
+          "item": "TU-RU-SA",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.68662
+        },
+        {
+          "rank": 44,
+          "item": "U-SU",
+          "count": 2,
+          "relative_frequency": 0.007042,
+          "cumulative_coverage": 0.693662
+        },
+        {
+          "rank": 45,
+          "item": "A-DA-KI-SI-KA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.697183
+        },
+        {
+          "rank": 46,
+          "item": "A-JA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.700704
+        },
+        {
+          "rank": 47,
+          "item": "A-KA-O-NE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.704225
+        },
+        {
+          "rank": 48,
+          "item": "A-KA-RU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.707746
+        },
+        {
+          "rank": 49,
+          "item": "A-RA-JU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.711268
+        },
+        {
+          "rank": 50,
+          "item": "A-RA-NA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.714789
+        },
+        {
+          "rank": 51,
+          "item": "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.71831
+        },
+        {
+          "rank": 52,
+          "item": "A-RE-PI-RE-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.721831
+        },
+        {
+          "rank": 53,
+          "item": "A-RU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.725352
+        },
+        {
+          "rank": 54,
+          "item": "A-SA-MU-NE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.728873
+        },
+        {
+          "rank": 55,
+          "item": "A-SA-RA2",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.732394
+        },
+        {
+          "rank": 56,
+          "item": "A-TA-I-*301-DE-KA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.735915
+        },
+        {
+          "rank": 57,
+          "item": "A-TA-I-*301-WA-E",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.739437
+        },
+        {
+          "rank": 58,
+          "item": "A-TA-NO",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.742958
+        },
+        {
+          "rank": 59,
+          "item": "DA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.746479
+        },
+        {
+          "rank": 60,
+          "item": "DA-DU-MA-TA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.75
+        },
+        {
+          "rank": 61,
+          "item": "DA-QE-RA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.753521
+        },
+        {
+          "rank": 62,
+          "item": "DA-SI-*118",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.757042
+        },
+        {
+          "rank": 63,
+          "item": "DA-TA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.760563
+        },
+        {
+          "rank": 64,
+          "item": "DA-WA-NO",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.764085
+        },
+        {
+          "rank": 65,
+          "item": "DA-WE-DA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.767606
+        },
+        {
+          "rank": 66,
+          "item": "DI-DI-KA-SE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.771127
+        },
+        {
+          "rank": 67,
+          "item": "DI-KI-SE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.774648
+        },
+        {
+          "rank": 68,
+          "item": "DI-KI-TE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.778169
+        },
+        {
+          "rank": 69,
+          "item": "DI-NA-U",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.78169
+        },
+        {
+          "rank": 70,
+          "item": "DI-RI-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.785211
+        },
+        {
+          "rank": 71,
+          "item": "DU-*314-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.788732
+        },
+        {
+          "rank": 72,
+          "item": "DU-DA-MA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.792254
+        },
+        {
+          "rank": 73,
+          "item": "DU-JA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.795775
+        },
+        {
+          "rank": 74,
+          "item": "I-DA-A",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.799296
+        },
+        {
+          "rank": 75,
+          "item": "I-DA-MA-TE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.802817
+        },
+        {
+          "rank": 76,
+          "item": "I-DU-NE-SI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.806338
+        },
+        {
+          "rank": 77,
+          "item": "I-JA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.809859
+        },
+        {
+          "rank": 78,
+          "item": "I-KA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.81338
+        },
+        {
+          "rank": 79,
+          "item": "I-MI-SA-RA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.816901
+        },
+        {
+          "rank": 80,
+          "item": "I-NA-I-DA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.820423
+        },
+        {
+          "rank": 81,
+          "item": "I-NA-JA-PA-QA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.823944
+        },
+        {
+          "rank": 82,
+          "item": "I-RU-JA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.827465
+        },
+        {
+          "rank": 83,
+          "item": "JA-DI-KI-TU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.830986
+        },
+        {
+          "rank": 84,
+          "item": "JA-DU-WI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.834507
+        },
+        {
+          "rank": 85,
+          "item": "JA-MI-DA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.838028
+        },
+        {
+          "rank": 86,
+          "item": "JA-SA-SA-RA-MA-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.841549
+        },
+        {
+          "rank": 87,
+          "item": "JA-SU-MA-TU-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.84507
+        },
+        {
+          "rank": 88,
+          "item": "KA-JU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.848592
+        },
+        {
+          "rank": 89,
+          "item": "KA-KU-PA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.852113
+        },
+        {
+          "rank": 90,
+          "item": "KA-RO-PA3",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.855634
+        },
+        {
+          "rank": 91,
+          "item": "KA-U-DE-TA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.859155
+        },
+        {
+          "rank": 92,
+          "item": "KI-DE-MA-WI-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.862676
+        },
+        {
+          "rank": 93,
+          "item": "KI-KI-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.866197
+        },
+        {
+          "rank": 94,
+          "item": "KI-RE-TA-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.869718
+        },
+        {
+          "rank": 95,
+          "item": "KI-RI-TA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.873239
+        },
+        {
+          "rank": 96,
+          "item": "KU-DO-NI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.876761
+        },
+        {
+          "rank": 97,
+          "item": "KU-KU-DA-RA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.880282
+        },
+        {
+          "rank": 98,
+          "item": "KU-PA3-RI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.883803
+        },
+        {
+          "rank": 99,
+          "item": "KU-RU-KA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.887324
+        },
+        {
+          "rank": 100,
+          "item": "MA-DI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.890845
+        },
+        {
+          "rank": 101,
+          "item": "MA-KA-RI-TE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.894366
+        },
+        {
+          "rank": 102,
+          "item": "MI-RU-SU-RA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.897887
+        },
+        {
+          "rank": 103,
+          "item": "O-SU-QA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.901408
+        },
+        {
+          "rank": 104,
+          "item": "PA-DA-SU-TI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.90493
+        },
+        {
+          "rank": 105,
+          "item": "PA-DE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.908451
+        },
+        {
+          "rank": 106,
+          "item": "PA-SE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.911972
+        },
+        {
+          "rank": 107,
+          "item": "PA-TA-QE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.915493
+        },
+        {
+          "rank": 108,
+          "item": "PI-TA-KA-SE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.919014
+        },
+        {
+          "rank": 109,
+          "item": "PI-TE-RI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.922535
+        },
+        {
+          "rank": 110,
+          "item": "PO-TO-KU-RO",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.926056
+        },
+        {
+          "rank": 111,
+          "item": "PU-KO",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.929577
+        },
+        {
+          "rank": 112,
+          "item": "QA-PA3",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.933099
+        },
+        {
+          "rank": 113,
+          "item": "QA-QA-RU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.93662
+        },
+        {
+          "rank": 114,
+          "item": "QA-TI-DA-TE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.940141
+        },
+        {
+          "rank": 115,
+          "item": "QE-TI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.943662
+        },
+        {
+          "rank": 116,
+          "item": "SA-JA-MA-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.947183
+        },
+        {
+          "rank": 117,
+          "item": "SA-MA-RO",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.950704
+        },
+        {
+          "rank": 118,
+          "item": "SI-DA-RE",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.954225
+        },
+        {
+          "rank": 119,
+          "item": "SU-PA3-RA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.957746
+        },
+        {
+          "rank": 120,
+          "item": "SU-PU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.961268
+        },
+        {
+          "rank": 121,
+          "item": "TA-I-NA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.964789
+        },
+        {
+          "rank": 122,
+          "item": "TA-NA-RA-TE-U-TI-NU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.96831
+        },
+        {
+          "rank": 123,
+          "item": "TE-RE-ZA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.971831
+        },
+        {
+          "rank": 124,
+          "item": "TI-NI-TA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.975352
+        },
+        {
+          "rank": 125,
+          "item": "TI-SA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.978873
+        },
+        {
+          "rank": 126,
+          "item": "TI-TI-KU",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.982394
+        },
+        {
+          "rank": 127,
+          "item": "TU-MA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.985915
+        },
+        {
+          "rank": 128,
+          "item": "U-DE-ZA",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.989437
+        },
+        {
+          "rank": 129,
+          "item": "U-MI-NA-SI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.992958
+        },
+        {
+          "rank": 130,
+          "item": "U-NA-RU-KA-NA-SI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 0.996479
+        },
+        {
+          "rank": 131,
+          "item": "U-NA-RU-KA-NA-TI",
+          "count": 1,
+          "relative_frequency": 0.003521,
+          "cumulative_coverage": 1.0
+        }
+      ]
+    },
+    "logograms": {
+      "alpha": 1.424094,
+      "intercept": 1.588308,
+      "r_squared": 0.801091,
+      "num_types": 11,
+      "total_tokens": 75,
+      "top_10_coverage": 0.986667,
+      "top_20_coverage": 1.0,
+      "ranked_frequencies": [
+        {
+          "rank": 1,
+          "item": "GRA",
+          "count": 19,
+          "relative_frequency": 0.253333,
+          "cumulative_coverage": 0.253333
+        },
+        {
+          "rank": 2,
+          "item": "VIR",
+          "count": 15,
+          "relative_frequency": 0.2,
+          "cumulative_coverage": 0.453333
+        },
+        {
+          "rank": 3,
+          "item": "VIN",
+          "count": 12,
+          "relative_frequency": 0.16,
+          "cumulative_coverage": 0.613333
+        },
+        {
+          "rank": 4,
+          "item": "VAS",
+          "count": 9,
+          "relative_frequency": 0.12,
+          "cumulative_coverage": 0.733333
+        },
+        {
+          "rank": 5,
+          "item": "FIC",
+          "count": 6,
+          "relative_frequency": 0.08,
+          "cumulative_coverage": 0.813333
+        },
+        {
+          "rank": 6,
+          "item": "OLE",
+          "count": 6,
+          "relative_frequency": 0.08,
+          "cumulative_coverage": 0.893333
+        },
+        {
+          "rank": 7,
+          "item": "OVIS",
+          "count": 4,
+          "relative_frequency": 0.053333,
+          "cumulative_coverage": 0.946667
+        },
+        {
+          "rank": 8,
+          "item": "BOS",
+          "count": 1,
+          "relative_frequency": 0.013333,
+          "cumulative_coverage": 0.96
+        },
+        {
+          "rank": 9,
+          "item": "CAP",
+          "count": 1,
+          "relative_frequency": 0.013333,
+          "cumulative_coverage": 0.973333
+        },
+        {
+          "rank": 10,
+          "item": "CYP",
+          "count": 1,
+          "relative_frequency": 0.013333,
+          "cumulative_coverage": 0.986667
+        },
+        {
+          "rank": 11,
+          "item": "VIR+KA",
+          "count": 1,
+          "relative_frequency": 0.013333,
+          "cumulative_coverage": 1.0
+        }
+      ]
+    }
+  },
+  "information_theory": {
+    "unigram_entropy_bits": 5.181266,
+    "max_entropy_bits": 5.807355,
+    "unigram_redundancy": 0.10781,
+    "bigram_left_entropy_bits": 4.903537,
+    "bigram_right_entropy_bits": 5.177721,
+    "bigram_joint_entropy_bits": 7.221282,
+    "conditional_bigram_entropy_bits": 2.317745,
+    "adjacent_mutual_information_bits": 2.859976,
+    "bigram_tokens": 604,
+    "unique_bigrams": 241,
+    "null_model_within_word_shuffle": {
+      "n_permutations": 200,
+      "seed": 42,
+      "conditional_bigram_entropy_bits": {
+        "observed": 2.317745,
+        "null_mean": 2.912536,
+        "null_std": 0.035602,
+        "z_score": -16.7065,
+        "p_value": 0.004975
+      },
+      "adjacent_mutual_information_bits": {
+        "observed": 2.859976,
+        "null_mean": 2.25119,
+        "null_std": 0.033253,
+        "z_score": 18.3075,
+        "p_value": 0.004975
+      }
+    },
+    "subcorpus_entropy": {
+      "accounting": {
+        "unigram_entropy_bits": 5.049716,
+        "conditional_bigram_entropy_bits": 2.065831,
+        "adjacent_mutual_information_bits": 2.955934,
+        "max_entropy_bits": 5.61471,
+        "bigram_tokens": 301
+      },
+      "libation": {
+        "unigram_entropy_bits": 4.591225,
+        "conditional_bigram_entropy_bits": 1.226846,
+        "adjacent_mutual_information_bits": 3.268076,
+        "max_entropy_bits": 5.169925,
+        "bigram_tokens": 256
+      }
+    },
+    "cv_transitions": {
+      "vowel_transitions": {
+        "total_pairs": 575,
+        "conditional_entropy_bits": 1.955274,
+        "mutual_information_bits": {
+          "observed": 0.108483,
+          "null_mean": 0.086846,
+          "null_std": 0.008706,
+          "z_score": 2.4852,
+          "p_value": 0.0199
+        },
+        "same_vowel_continuation_rate": {
+          "observed": 0.36,
+          "null_mean": 0.307377,
+          "null_std": 0.012137,
+          "z_score": 4.3356,
+          "p_value": 0.004975
+        },
+        "matrix": {
+          "a": {
+            "a": 163,
+            "e": 47,
+            "i": 52,
+            "o": 5,
+            "u": 40
+          },
+          "e": {
+            "a": 15,
+            "e": 7,
+            "i": 8,
+            "o": 0,
+            "u": 6
+          },
+          "i": {
+            "a": 39,
+            "e": 16,
+            "i": 26,
+            "o": 7,
+            "u": 30
+          },
+          "o": {
+            "a": 1,
+            "e": 1,
+            "i": 1,
+            "o": 1,
+            "u": 2
+          },
+          "u": {
+            "a": 38,
+            "e": 20,
+            "i": 12,
+            "o": 28,
+            "u": 10
+          }
+        }
+      },
+      "consonant_transitions": {
+        "total_pairs": 462,
+        "conditional_entropy_bits": 2.407391,
+        "mutual_information_bits": {
+          "observed": 0.698215,
+          "null_mean": 0.388121,
+          "null_std": 0.026907,
+          "z_score": 11.5248,
+          "p_value": 0.004975
+        },
+        "same_consonant_continuation_rate": {
+          "observed": 0.062771,
+          "null_mean": 0.078995,
+          "null_std": 0.009226,
+          "z_score": -1.7586,
+          "p_value": 0.960199
+        }
+      },
+      "syllable_type_transitions": {
+        "CV->CV": 462,
+        "CV->OTHER": 3,
+        "CV->V": 26,
+        "OTHER->CV": 11,
+        "OTHER->V": 3,
+        "V->CV": 87,
+        "V->OTHER": 12
+      }
+    }
+  },
+  "distributional_analysis": {
+    "min_count": 3,
+    "num_signs": 41,
+    "signs": [
+      "*301",
+      "A",
+      "DA",
+      "DE",
+      "DI",
+      "DU",
+      "I",
+      "JA",
+      "KA",
+      "KI",
+      "KU",
+      "MA",
+      "ME",
+      "MI",
+      "NA",
+      "NE",
+      "NI",
+      "NU",
+      "PA",
+      "PA3",
+      "PI",
+      "QA",
+      "QE",
+      "RA",
+      "RA2",
+      "RE",
+      "RI",
+      "RO",
+      "RU",
+      "SA",
+      "SE",
+      "SI",
+      "SU",
+      "TA",
+      "TE",
+      "TI",
+      "TO",
+      "TU",
+      "U",
+      "WA",
+      "ZA"
+    ],
+    "contexts_count": 104,
+    "singular_values": [
+      19.203981,
+      14.738767,
+      14.489405,
+      13.511246,
+      13.113526,
+      12.702426,
+      11.985717,
+      11.773715
+    ],
+    "explained_variance_ratio": [
+      0.095939,
+      0.056511,
+      0.054615,
+      0.04749,
+      0.044735,
+      0.041974,
+      0.037371,
+      0.036061
+    ],
+    "cumulative_explained_variance": 0.414697,
+    "ppmi_cosine_matrix": [
+      [
+        1.0,
+        0.0,
+        0.106917,
+        0.096187,
+        0.187911,
+        0.017027,
+        0.11777,
+        0.0,
+        0.095139,
+        0.198182,
+        0.0,
+        0.0,
+        0.0,
+        0.058323,
+        0.049523,
+        0.0,
+        0.0,
+        0.0,
+        0.074171,
+        0.0,
+        0.203036,
+        0.0,
+        0.0,
+        0.0,
+        0.426151,
+        0.031527,
+        0.053476,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.073093,
+        0.0,
+        0.186276,
+        0.0,
+        0.117094,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.134282,
+        0.130277,
+        0.12348,
+        0.020066,
+        0.081795,
+        0.299152,
+        0.11104,
+        0.120476,
+        0.036231,
+        0.132135,
+        0.0,
+        0.069249,
+        0.037798,
+        0.221699,
+        0.097906,
+        0.0,
+        0.178052,
+        0.026956,
+        0.088547,
+        0.041964,
+        0.074523,
+        0.011317,
+        0.0,
+        0.016788,
+        0.200002,
+        0.0,
+        0.074842,
+        0.14567,
+        0.0,
+        0.098033,
+        0.017173,
+        0.02754,
+        0.001039,
+        0.023525,
+        0.0,
+        0.031147,
+        0.021279,
+        0.052973,
+        0.0
+      ],
+      [
+        0.106917,
+        0.134282,
+        1.0,
+        0.066689,
+        0.11449,
+        0.017442,
+        0.025043,
+        0.23514,
+        0.083332,
+        0.11078,
+        0.054212,
+        0.08722,
+        0.0,
+        0.022721,
+        0.093024,
+        0.112541,
+        0.153965,
+        0.097975,
+        0.012607,
+        0.091435,
+        0.118017,
+        0.070757,
+        0.007991,
+        0.152932,
+        0.030807,
+        0.004927,
+        0.023649,
+        0.072839,
+        0.059986,
+        0.042786,
+        0.160951,
+        0.003319,
+        0.014729,
+        0.223365,
+        0.112797,
+        0.096734,
+        0.178588,
+        0.130689,
+        0.038593,
+        0.0,
+        0.0
+      ],
+      [
+        0.096187,
+        0.130277,
+        0.066689,
+        1.0,
+        0.121584,
+        0.03045,
+        0.07731,
+        0.125768,
+        0.028516,
+        0.251058,
+        0.0,
+        0.047969,
+        0.0,
+        0.143595,
+        0.224971,
+        0.0,
+        0.048365,
+        0.0,
+        0.014093,
+        0.0,
+        0.107557,
+        0.135591,
+        0.0,
+        0.028489,
+        0.0,
+        0.206665,
+        0.200054,
+        0.121919,
+        0.060742,
+        0.125857,
+        0.210721,
+        0.187062,
+        0.112747,
+        0.038508,
+        0.070306,
+        0.115807,
+        0.0,
+        0.254884,
+        0.105135,
+        0.134473,
+        0.0
+      ],
+      [
+        0.187911,
+        0.12348,
+        0.11449,
+        0.121584,
+        1.0,
+        0.076307,
+        0.111754,
+        0.113847,
+        0.127439,
+        0.415728,
+        0.009632,
+        0.116985,
+        0.0,
+        0.069444,
+        0.094079,
+        0.0,
+        0.0,
+        0.0,
+        0.129115,
+        0.084504,
+        0.0,
+        0.005634,
+        0.007664,
+        0.016437,
+        0.0,
+        0.081171,
+        0.046248,
+        0.089511,
+        0.148136,
+        0.121637,
+        0.05077,
+        0.086133,
+        0.036559,
+        0.158539,
+        0.215479,
+        0.0,
+        0.0,
+        0.123735,
+        0.174177,
+        0.0,
+        0.0
+      ],
+      [
+        0.017027,
+        0.020066,
+        0.017442,
+        0.03045,
+        0.076307,
+        1.0,
+        0.040302,
+        0.018274,
+        0.006418,
+        0.004501,
+        0.038732,
+        0.214788,
+        0.048231,
+        0.060621,
+        0.033152,
+        0.003241,
+        0.0,
+        0.007716,
+        0.067894,
+        0.0,
+        0.016521,
+        0.0,
+        0.022532,
+        0.051807,
+        0.008203,
+        0.212042,
+        0.056293,
+        0.018435,
+        0.010437,
+        0.102586,
+        0.116651,
+        0.018802,
+        0.041088,
+        0.111744,
+        0.006906,
+        0.023446,
+        0.02316,
+        0.041202,
+        0.0,
+        0.053668,
+        0.013264
+      ],
+      [
+        0.11777,
+        0.081795,
+        0.025043,
+        0.07731,
+        0.111754,
+        0.040302,
+        1.0,
+        0.172952,
+        0.032739,
+        0.003451,
+        0.083345,
+        0.035084,
+        0.0,
+        0.108954,
+        0.152582,
+        0.0,
+        0.0,
+        0.0,
+        0.042562,
+        0.0,
+        0.008563,
+        0.073571,
+        0.119165,
+        0.050644,
+        0.0,
+        0.058715,
+        0.138166,
+        0.0,
+        0.012347,
+        0.003219,
+        0.099615,
+        0.069805,
+        0.0,
+        0.031041,
+        0.0,
+        0.071316,
+        0.0,
+        0.000383,
+        0.094233,
+        0.007875,
+        0.0
+      ],
+      [
+        0.0,
+        0.299152,
+        0.23514,
+        0.125768,
+        0.113847,
+        0.018274,
+        0.172952,
+        1.0,
+        0.106042,
+        0.034768,
+        0.036228,
+        0.199723,
+        0.000773,
+        0.061685,
+        0.078694,
+        0.13178,
+        0.086669,
+        0.000359,
+        0.003636,
+        0.0,
+        0.049383,
+        0.167387,
+        0.004534,
+        0.036874,
+        0.000382,
+        0.003159,
+        0.00304,
+        0.000858,
+        0.066062,
+        0.13782,
+        0.170275,
+        0.087895,
+        0.017557,
+        0.056109,
+        0.027001,
+        0.075321,
+        0.089129,
+        0.085927,
+        0.142018,
+        0.0,
+        0.000617
+      ],
+      [
+        0.095139,
+        0.11104,
+        0.083332,
+        0.028516,
+        0.127439,
+        0.006418,
+        0.032739,
+        0.106042,
+        1.0,
+        0.162768,
+        0.058844,
+        0.12546,
+        0.0,
+        0.103827,
+        0.044687,
+        0.0,
+        0.0,
+        0.0,
+        0.079871,
+        0.046027,
+        0.080172,
+        0.005926,
+        0.008061,
+        0.178962,
+        0.070923,
+        0.001169,
+        0.129472,
+        0.05155,
+        0.130223,
+        0.03596,
+        0.007003,
+        0.072208,
+        0.035163,
+        0.158896,
+        0.166104,
+        0.106176,
+        0.0786,
+        0.071404,
+        0.072921,
+        0.0,
+        0.107061
+      ],
+      [
+        0.198182,
+        0.120476,
+        0.11078,
+        0.251058,
+        0.415728,
+        0.004501,
+        0.003451,
+        0.034768,
+        0.162768,
+        1.0,
+        0.127746,
+        0.132153,
+        0.031488,
+        0.189395,
+        0.063289,
+        0.0713,
+        0.0,
+        0.105357,
+        0.14374,
+        0.081054,
+        0.056536,
+        0.028076,
+        0.027329,
+        0.029911,
+        0.0,
+        0.069089,
+        0.433372,
+        0.074402,
+        0.120152,
+        0.001622,
+        0.143392,
+        0.021583,
+        0.006226,
+        0.05559,
+        0.390569,
+        0.0,
+        0.0,
+        0.231791,
+        0.169004,
+        0.007557,
+        0.0
+      ],
+      [
+        0.0,
+        0.036231,
+        0.054212,
+        0.0,
+        0.009632,
+        0.038732,
+        0.083345,
+        0.036228,
+        0.058844,
+        0.127746,
+        1.0,
+        0.029731,
+        0.041751,
+        0.077477,
+        0.0,
+        0.0,
+        0.036614,
+        0.057741,
+        0.035007,
+        0.0,
+        0.0,
+        0.142795,
+        0.047087,
+        0.00427,
+        0.0,
+        0.022695,
+        0.096718,
+        0.124094,
+        0.0,
+        0.019077,
+        0.0,
+        0.035267,
+        0.102922,
+        0.013189,
+        0.0,
+        0.222817,
+        0.05845,
+        0.000684,
+        0.016,
+        0.010021,
+        0.0
+      ],
+      [
+        0.0,
+        0.132135,
+        0.08722,
+        0.047969,
+        0.116985,
+        0.214788,
+        0.035084,
+        0.199723,
+        0.12546,
+        0.132153,
+        0.029731,
+        1.0,
+        0.234449,
+        0.262417,
+        0.031322,
+        0.160544,
+        0.019886,
+        0.026385,
+        0.016232,
+        0.122898,
+        0.038674,
+        0.130276,
+        0.051644,
+        0.171842,
+        0.078256,
+        0.185118,
+        0.063653,
+        0.025427,
+        0.365652,
+        0.073429,
+        0.029233,
+        0.173356,
+        0.030878,
+        0.099326,
+        0.114252,
+        0.199133,
+        0.011039,
+        0.008616,
+        0.015589,
+        0.017401,
+        0.172772
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.048231,
+        0.0,
+        0.000773,
+        0.0,
+        0.031488,
+        0.041751,
+        0.234449,
+        1.0,
+        0.0,
+        0.003697,
+        0.012768,
+        0.0,
+        0.030401,
+        0.013262,
+        0.0,
+        0.0,
+        0.0,
+        0.15762,
+        0.022632,
+        0.032319,
+        0.233706,
+        0.11236,
+        0.072629,
+        0.010908,
+        0.0,
+        0.047102,
+        0.024207,
+        0.059492,
+        0.069899,
+        0.088361,
+        0.017081,
+        0.03153,
+        0.024609,
+        0.0,
+        0.053107,
+        0.052258
+      ],
+      [
+        0.058323,
+        0.069249,
+        0.022721,
+        0.143595,
+        0.069444,
+        0.060621,
+        0.108954,
+        0.061685,
+        0.103827,
+        0.189395,
+        0.077477,
+        0.262417,
+        0.0,
+        1.0,
+        0.074838,
+        0.0,
+        0.0,
+        0.0,
+        0.046572,
+        0.238271,
+        0.14736,
+        0.038189,
+        0.010681,
+        0.0,
+        0.0,
+        0.053101,
+        0.093915,
+        0.0,
+        0.030254,
+        0.179099,
+        0.0,
+        0.168755,
+        0.083201,
+        0.070055,
+        0.16554,
+        0.438654,
+        0.051919,
+        0.057337,
+        0.083993,
+        0.0,
+        0.0
+      ],
+      [
+        0.049523,
+        0.037798,
+        0.093024,
+        0.224971,
+        0.094079,
+        0.033152,
+        0.152582,
+        0.078694,
+        0.044687,
+        0.063289,
+        0.0,
+        0.031322,
+        0.003697,
+        0.074838,
+        1.0,
+        0.157168,
+        0.0,
+        0.093564,
+        0.148203,
+        0.0,
+        0.035895,
+        0.071319,
+        0.219633,
+        0.07274,
+        0.036174,
+        0.041441,
+        0.080638,
+        0.057319,
+        0.100306,
+        0.066919,
+        0.169651,
+        0.024938,
+        0.151609,
+        0.203022,
+        0.093813,
+        0.146145,
+        0.007634,
+        0.248038,
+        0.201788,
+        0.0,
+        0.067338
+      ],
+      [
+        0.0,
+        0.221699,
+        0.112541,
+        0.0,
+        0.0,
+        0.003241,
+        0.0,
+        0.13178,
+        0.0,
+        0.0713,
+        0.0,
+        0.160544,
+        0.012768,
+        0.0,
+        0.157168,
+        1.0,
+        0.0,
+        0.005935,
+        0.002589,
+        0.0,
+        0.118035,
+        0.0,
+        0.0,
+        0.0,
+        0.006309,
+        0.005236,
+        0.0,
+        0.014179,
+        0.002129,
+        0.0,
+        0.009195,
+        0.002609,
+        0.213634,
+        0.066763,
+        0.005311,
+        0.003335,
+        0.006155,
+        0.004804,
+        0.0,
+        0.0,
+        0.298462
+      ],
+      [
+        0.0,
+        0.097906,
+        0.153965,
+        0.048365,
+        0.0,
+        0.0,
+        0.0,
+        0.086669,
+        0.0,
+        0.0,
+        0.036614,
+        0.019886,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.191102,
+        0.014552,
+        0.097682,
+        0.035176,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.008563,
+        0.041104,
+        0.239732,
+        0.096571,
+        0.044132,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.085851,
+        0.0,
+        0.0,
+        0.181898,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.097975,
+        0.0,
+        0.0,
+        0.007716,
+        0.0,
+        0.000359,
+        0.0,
+        0.105357,
+        0.057741,
+        0.026385,
+        0.030401,
+        0.0,
+        0.093564,
+        0.005935,
+        0.191102,
+        1.0,
+        0.006165,
+        0.0,
+        0.037376,
+        0.0,
+        0.0,
+        0.205176,
+        0.015023,
+        0.012467,
+        0.27442,
+        0.033759,
+        0.201782,
+        0.113001,
+        0.107208,
+        0.006213,
+        0.007318,
+        0.0,
+        0.064703,
+        0.14333,
+        0.014656,
+        0.245576,
+        0.0,
+        0.0,
+        0.024291
+      ],
+      [
+        0.074171,
+        0.178052,
+        0.012607,
+        0.014093,
+        0.129115,
+        0.067894,
+        0.042562,
+        0.003636,
+        0.079871,
+        0.14374,
+        0.035007,
+        0.016232,
+        0.013262,
+        0.046572,
+        0.148203,
+        0.002589,
+        0.014552,
+        0.006165,
+        1.0,
+        0.0,
+        0.010249,
+        0.189162,
+        0.007315,
+        0.0,
+        0.006554,
+        0.023988,
+        0.195587,
+        0.014966,
+        0.03284,
+        0.023825,
+        0.176276,
+        0.016669,
+        0.151867,
+        0.124907,
+        0.005517,
+        0.01852,
+        0.006394,
+        0.005279,
+        0.117097,
+        0.144454,
+        0.010597
+      ],
+      [
+        0.0,
+        0.026956,
+        0.091435,
+        0.0,
+        0.084504,
+        0.0,
+        0.0,
+        0.0,
+        0.046027,
+        0.081054,
+        0.0,
+        0.122898,
+        0.0,
+        0.238271,
+        0.0,
+        0.0,
+        0.097682,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.27829,
+        0.085188,
+        0.121945,
+        0.15318,
+        0.065763,
+        0.0,
+        0.196533,
+        0.079962,
+        0.087994,
+        0.0,
+        0.0,
+        0.028431,
+        0.08137,
+        0.072526,
+        0.411639,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.203036,
+        0.088547,
+        0.118017,
+        0.107557,
+        0.0,
+        0.016521,
+        0.008563,
+        0.049383,
+        0.080172,
+        0.056536,
+        0.0,
+        0.038674,
+        0.0,
+        0.14736,
+        0.035895,
+        0.118035,
+        0.035176,
+        0.037376,
+        0.010249,
+        0.0,
+        1.0,
+        0.034529,
+        0.0,
+        0.021166,
+        0.0,
+        0.006031,
+        0.069695,
+        0.0,
+        0.042624,
+        0.0,
+        0.030254,
+        0.0,
+        0.0,
+        0.166221,
+        0.019895,
+        0.0,
+        0.180743,
+        0.041754,
+        0.202271,
+        0.112693,
+        0.258612
+      ],
+      [
+        0.0,
+        0.041964,
+        0.070757,
+        0.135591,
+        0.005634,
+        0.0,
+        0.073571,
+        0.167387,
+        0.005926,
+        0.028076,
+        0.142795,
+        0.130276,
+        0.0,
+        0.038189,
+        0.071319,
+        0.0,
+        0.0,
+        0.0,
+        0.189162,
+        0.27829,
+        0.034529,
+        1.0,
+        0.353156,
+        0.149213,
+        0.16155,
+        0.069356,
+        0.0,
+        0.124231,
+        0.084332,
+        0.208987,
+        0.108915,
+        0.073193,
+        0.310795,
+        0.030521,
+        0.001832,
+        0.281933,
+        0.0,
+        0.110199,
+        0.107866,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.074523,
+        0.007991,
+        0.0,
+        0.007664,
+        0.022532,
+        0.119165,
+        0.004534,
+        0.008061,
+        0.027329,
+        0.047087,
+        0.051644,
+        0.15762,
+        0.010681,
+        0.219633,
+        0.0,
+        0.0,
+        0.0,
+        0.007315,
+        0.085188,
+        0.0,
+        0.353156,
+        1.0,
+        0.070107,
+        0.0,
+        0.088524,
+        0.132687,
+        0.0,
+        0.0,
+        0.452172,
+        0.0,
+        0.013456,
+        0.1667,
+        0.106587,
+        0.0,
+        0.080171,
+        0.0,
+        0.000544,
+        0.189602,
+        0.03783,
+        0.0
+      ],
+      [
+        0.0,
+        0.011317,
+        0.152932,
+        0.028489,
+        0.016437,
+        0.051807,
+        0.050644,
+        0.036874,
+        0.178962,
+        0.029911,
+        0.00427,
+        0.171842,
+        0.022632,
+        0.0,
+        0.07274,
+        0.0,
+        0.0,
+        0.205176,
+        0.0,
+        0.121945,
+        0.021166,
+        0.149213,
+        0.070107,
+        1.0,
+        0.342297,
+        0.01979,
+        0.164321,
+        0.0,
+        0.102759,
+        0.139643,
+        0.049629,
+        0.001109,
+        0.021613,
+        0.044729,
+        0.008544,
+        0.235381,
+        0.0,
+        0.056825,
+        0.0,
+        0.005432,
+        0.0
+      ],
+      [
+        0.426151,
+        0.0,
+        0.030807,
+        0.0,
+        0.0,
+        0.008203,
+        0.0,
+        0.000382,
+        0.070923,
+        0.0,
+        0.0,
+        0.078256,
+        0.032319,
+        0.0,
+        0.036174,
+        0.006309,
+        0.0,
+        0.015023,
+        0.006554,
+        0.15318,
+        0.0,
+        0.16155,
+        0.0,
+        0.342297,
+        1.0,
+        0.099318,
+        0.0,
+        0.035889,
+        0.205609,
+        0.114024,
+        0.023275,
+        0.006605,
+        0.00778,
+        0.0,
+        0.078018,
+        0.331184,
+        0.015581,
+        0.012161,
+        0.0,
+        0.0,
+        0.025823
+      ],
+      [
+        0.031527,
+        0.016788,
+        0.004927,
+        0.206665,
+        0.081171,
+        0.212042,
+        0.058715,
+        0.003159,
+        0.001169,
+        0.069089,
+        0.022695,
+        0.185118,
+        0.233706,
+        0.053101,
+        0.041441,
+        0.005236,
+        0.008563,
+        0.012467,
+        0.023988,
+        0.065763,
+        0.006031,
+        0.069356,
+        0.088524,
+        0.01979,
+        0.099318,
+        1.0,
+        0.130339,
+        0.06628,
+        0.164659,
+        0.089362,
+        0.066883,
+        0.020206,
+        0.060802,
+        0.072209,
+        0.084372,
+        0.061518,
+        0.01293,
+        0.091658,
+        0.023412,
+        0.028868,
+        0.021431
+      ],
+      [
+        0.053476,
+        0.200002,
+        0.023649,
+        0.200054,
+        0.046248,
+        0.056293,
+        0.138166,
+        0.00304,
+        0.129472,
+        0.433372,
+        0.096718,
+        0.063653,
+        0.11236,
+        0.093915,
+        0.080638,
+        0.0,
+        0.041104,
+        0.27442,
+        0.195587,
+        0.0,
+        0.069695,
+        0.0,
+        0.132687,
+        0.164321,
+        0.0,
+        0.130339,
+        1.0,
+        0.105104,
+        0.058106,
+        0.195594,
+        0.188484,
+        0.062862,
+        0.022215,
+        0.052728,
+        0.187794,
+        0.044046,
+        0.0,
+        0.236688,
+        0.097267,
+        0.026968,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.072839,
+        0.121919,
+        0.089511,
+        0.018435,
+        0.0,
+        0.000858,
+        0.05155,
+        0.074402,
+        0.124094,
+        0.025427,
+        0.072629,
+        0.0,
+        0.057319,
+        0.014179,
+        0.239732,
+        0.033759,
+        0.014966,
+        0.196533,
+        0.0,
+        0.124231,
+        0.0,
+        0.0,
+        0.035889,
+        0.06628,
+        0.105104,
+        1.0,
+        0.012122,
+        0.0,
+        0.226074,
+        0.068609,
+        0.10792,
+        0.057116,
+        0.205269,
+        0.018968,
+        0.035013,
+        0.30068,
+        3.6e-05,
+        0.0,
+        0.058032
+      ],
+      [
+        0.0,
+        0.074842,
+        0.059986,
+        0.060742,
+        0.148136,
+        0.010437,
+        0.012347,
+        0.066062,
+        0.130223,
+        0.120152,
+        0.0,
+        0.365652,
+        0.010908,
+        0.030254,
+        0.100306,
+        0.002129,
+        0.096571,
+        0.201782,
+        0.03284,
+        0.079962,
+        0.042624,
+        0.084332,
+        0.0,
+        0.102759,
+        0.205609,
+        0.164659,
+        0.058106,
+        0.012122,
+        1.0,
+        0.12051,
+        0.11182,
+        0.038631,
+        0.002626,
+        0.095955,
+        0.063904,
+        0.090037,
+        0.005258,
+        0.083328,
+        0.059503,
+        0.025062,
+        0.243468
+      ],
+      [
+        0.0,
+        0.14567,
+        0.042786,
+        0.125857,
+        0.121637,
+        0.102586,
+        0.003219,
+        0.13782,
+        0.03596,
+        0.001622,
+        0.019077,
+        0.073429,
+        0.0,
+        0.179099,
+        0.066919,
+        0.0,
+        0.044132,
+        0.113001,
+        0.023825,
+        0.087994,
+        0.0,
+        0.208987,
+        0.452172,
+        0.139643,
+        0.114024,
+        0.089362,
+        0.195594,
+        0.0,
+        0.12051,
+        1.0,
+        0.049894,
+        0.096011,
+        0.146239,
+        0.111707,
+        0.050578,
+        0.059159,
+        0.0,
+        0.174947,
+        0.004215,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.160951,
+        0.210721,
+        0.05077,
+        0.116651,
+        0.099615,
+        0.170275,
+        0.007003,
+        0.143392,
+        0.0,
+        0.029233,
+        0.047102,
+        0.0,
+        0.169651,
+        0.009195,
+        0.0,
+        0.107208,
+        0.176276,
+        0.0,
+        0.030254,
+        0.108915,
+        0.0,
+        0.049629,
+        0.023275,
+        0.066883,
+        0.188484,
+        0.226074,
+        0.11182,
+        0.049894,
+        1.0,
+        0.051619,
+        0.011339,
+        0.276667,
+        0.269449,
+        0.012301,
+        0.022707,
+        0.127511,
+        0.024925,
+        0.0,
+        0.037635
+      ],
+      [
+        0.0,
+        0.098033,
+        0.003319,
+        0.187062,
+        0.086133,
+        0.018802,
+        0.069805,
+        0.087895,
+        0.072208,
+        0.021583,
+        0.035267,
+        0.173356,
+        0.024207,
+        0.168755,
+        0.024938,
+        0.002609,
+        0.0,
+        0.006213,
+        0.016669,
+        0.0,
+        0.0,
+        0.073193,
+        0.013456,
+        0.001109,
+        0.006605,
+        0.020206,
+        0.062862,
+        0.068609,
+        0.038631,
+        0.096011,
+        0.051619,
+        1.0,
+        0.005361,
+        0.007908,
+        0.036565,
+        0.111406,
+        0.006444,
+        0.168686,
+        0.005289,
+        0.002602,
+        0.01068
+      ],
+      [
+        0.0,
+        0.017173,
+        0.014729,
+        0.112747,
+        0.036559,
+        0.041088,
+        0.0,
+        0.017557,
+        0.035163,
+        0.006226,
+        0.102922,
+        0.030878,
+        0.059492,
+        0.083201,
+        0.151609,
+        0.213634,
+        0.0,
+        0.007318,
+        0.151867,
+        0.028431,
+        0.0,
+        0.310795,
+        0.1667,
+        0.021613,
+        0.00778,
+        0.060802,
+        0.022215,
+        0.10792,
+        0.002626,
+        0.146239,
+        0.011339,
+        0.005361,
+        1.0,
+        0.142385,
+        0.065376,
+        0.111262,
+        0.00759,
+        0.046741,
+        0.06575,
+        0.0105,
+        0.01258
+      ],
+      [
+        0.0,
+        0.02754,
+        0.223365,
+        0.038508,
+        0.158539,
+        0.111744,
+        0.031041,
+        0.056109,
+        0.158896,
+        0.05559,
+        0.013189,
+        0.099326,
+        0.069899,
+        0.070055,
+        0.203022,
+        0.066763,
+        0.0,
+        0.0,
+        0.124907,
+        0.08137,
+        0.166221,
+        0.030521,
+        0.106587,
+        0.044729,
+        0.0,
+        0.072209,
+        0.052728,
+        0.057116,
+        0.095955,
+        0.111707,
+        0.276667,
+        0.007908,
+        0.142385,
+        1.0,
+        0.119382,
+        0.0,
+        0.0,
+        0.084671,
+        0.083719,
+        0.190583,
+        0.263609
+      ],
+      [
+        0.073093,
+        0.001039,
+        0.112797,
+        0.070306,
+        0.215479,
+        0.006906,
+        0.0,
+        0.027001,
+        0.166104,
+        0.390569,
+        0.0,
+        0.114252,
+        0.088361,
+        0.16554,
+        0.093813,
+        0.005311,
+        0.0,
+        0.064703,
+        0.005517,
+        0.072526,
+        0.019895,
+        0.001832,
+        0.0,
+        0.008544,
+        0.078018,
+        0.084372,
+        0.187794,
+        0.205269,
+        0.063904,
+        0.050578,
+        0.269449,
+        0.036565,
+        0.065376,
+        0.119382,
+        1.0,
+        0.007105,
+        0.013116,
+        0.296417,
+        0.055324,
+        0.0,
+        0.021739
+      ],
+      [
+        0.0,
+        0.023525,
+        0.096734,
+        0.115807,
+        0.0,
+        0.023446,
+        0.071316,
+        0.075321,
+        0.106176,
+        0.0,
+        0.222817,
+        0.199133,
+        0.017081,
+        0.438654,
+        0.146145,
+        0.003335,
+        0.085851,
+        0.14333,
+        0.01852,
+        0.411639,
+        0.0,
+        0.281933,
+        0.080171,
+        0.235381,
+        0.331184,
+        0.061518,
+        0.044046,
+        0.018968,
+        0.090037,
+        0.059159,
+        0.012301,
+        0.111406,
+        0.111262,
+        0.0,
+        0.007105,
+        1.0,
+        0.13312,
+        0.006427,
+        0.064864,
+        0.0,
+        0.013648
+      ],
+      [
+        0.186276,
+        0.0,
+        0.178588,
+        0.0,
+        0.0,
+        0.02316,
+        0.0,
+        0.089129,
+        0.0786,
+        0.0,
+        0.05845,
+        0.011039,
+        0.03153,
+        0.051919,
+        0.007634,
+        0.006155,
+        0.0,
+        0.014656,
+        0.006394,
+        0.0,
+        0.180743,
+        0.0,
+        0.0,
+        0.0,
+        0.015581,
+        0.01293,
+        0.0,
+        0.035013,
+        0.005258,
+        0.0,
+        0.022707,
+        0.006444,
+        0.00759,
+        0.0,
+        0.013116,
+        0.13312,
+        1.0,
+        0.011864,
+        0.0,
+        0.0,
+        0.025193
+      ],
+      [
+        0.0,
+        0.031147,
+        0.130689,
+        0.254884,
+        0.123735,
+        0.041202,
+        0.000383,
+        0.085927,
+        0.071404,
+        0.231791,
+        0.000684,
+        0.008616,
+        0.024609,
+        0.057337,
+        0.248038,
+        0.004804,
+        0.0,
+        0.245576,
+        0.005279,
+        0.0,
+        0.041754,
+        0.110199,
+        0.000544,
+        0.056825,
+        0.012161,
+        0.091658,
+        0.236688,
+        0.30068,
+        0.083328,
+        0.174947,
+        0.127511,
+        0.168686,
+        0.046741,
+        0.084671,
+        0.296417,
+        0.006427,
+        0.011864,
+        1.0,
+        0.09175,
+        0.0,
+        0.019663
+      ],
+      [
+        0.117094,
+        0.021279,
+        0.038593,
+        0.105135,
+        0.174177,
+        0.0,
+        0.094233,
+        0.142018,
+        0.072921,
+        0.169004,
+        0.016,
+        0.015589,
+        0.0,
+        0.083993,
+        0.201788,
+        0.0,
+        0.181898,
+        0.0,
+        0.117097,
+        0.0,
+        0.202271,
+        0.107866,
+        0.189602,
+        0.0,
+        0.0,
+        0.023412,
+        0.097267,
+        3.6e-05,
+        0.059503,
+        0.004215,
+        0.024925,
+        0.005289,
+        0.06575,
+        0.083719,
+        0.055324,
+        0.064864,
+        0.0,
+        0.09175,
+        1.0,
+        0.367268,
+        0.0
+      ],
+      [
+        0.0,
+        0.052973,
+        0.0,
+        0.134473,
+        0.0,
+        0.053668,
+        0.007875,
+        0.0,
+        0.0,
+        0.007557,
+        0.010021,
+        0.017401,
+        0.053107,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.144454,
+        0.0,
+        0.112693,
+        0.0,
+        0.03783,
+        0.005432,
+        0.0,
+        0.028868,
+        0.026968,
+        0.0,
+        0.025062,
+        0.0,
+        0.0,
+        0.002602,
+        0.0105,
+        0.190583,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.367268,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.013264,
+        0.0,
+        0.000617,
+        0.107061,
+        0.0,
+        0.0,
+        0.172772,
+        0.052258,
+        0.0,
+        0.067338,
+        0.298462,
+        0.0,
+        0.024291,
+        0.010597,
+        0.0,
+        0.258612,
+        0.0,
+        0.0,
+        0.0,
+        0.025823,
+        0.021431,
+        0.0,
+        0.058032,
+        0.243468,
+        0.0,
+        0.037635,
+        0.01068,
+        0.01258,
+        0.263609,
+        0.021739,
+        0.013648,
+        0.025193,
+        0.019663,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "svd_cosine_matrix": [
+      [
+        1.0,
+        0.004933,
+        0.535728,
+        0.290535,
+        0.730239,
+        0.026019,
+        0.555179,
+        0.403292,
+        0.730496,
+        0.372856,
+        0.041466,
+        0.037592,
+        -0.132289,
+        0.306578,
+        0.267511,
+        -0.143475,
+        -0.312239,
+        -0.348479,
+        0.199679,
+        -0.002222,
+        0.61837,
+        0.041014,
+        -0.118415,
+        0.079925,
+        0.607345,
+        -0.003179,
+        -0.109827,
+        0.029551,
+        0.04145,
+        -0.091983,
+        0.374635,
+        0.214063,
+        -0.0616,
+        0.429731,
+        0.44771,
+        0.095168,
+        0.814859,
+        0.170978,
+        0.238591,
+        -0.012806,
+        -0.003214
+      ],
+      [
+        0.004933,
+        1.0,
+        0.5763,
+        0.467294,
+        0.314208,
+        0.088121,
+        0.343663,
+        0.721392,
+        0.48585,
+        0.454301,
+        0.299028,
+        0.490466,
+        0.321436,
+        0.279006,
+        0.686794,
+        0.678736,
+        0.500297,
+        0.558775,
+        0.358377,
+        0.04702,
+        0.584264,
+        0.054148,
+        0.175436,
+        0.373434,
+        -0.048296,
+        0.127098,
+        0.522521,
+        0.59695,
+        0.605629,
+        0.382313,
+        0.611743,
+        0.466269,
+        0.208236,
+        0.674737,
+        0.350985,
+        0.154852,
+        0.090909,
+        0.563847,
+        0.393645,
+        0.185626,
+        0.694314
+      ],
+      [
+        0.535728,
+        0.5763,
+        1.0,
+        0.197122,
+        0.246756,
+        0.001148,
+        0.550143,
+        0.9304,
+        0.555084,
+        0.123909,
+        0.385382,
+        0.198242,
+        -0.147566,
+        0.111117,
+        0.471512,
+        0.220215,
+        0.539637,
+        0.387313,
+        0.050913,
+        0.014318,
+        0.713314,
+        0.11564,
+        0.018717,
+        0.565206,
+        0.425825,
+        -0.137454,
+        0.070601,
+        0.334886,
+        0.374603,
+        0.192189,
+        0.482402,
+        0.185295,
+        -0.040309,
+        0.455333,
+        0.091548,
+        0.298708,
+        0.811081,
+        0.285652,
+        0.251463,
+        -0.070896,
+        0.277833
+      ],
+      [
+        0.290535,
+        0.467294,
+        0.197122,
+        1.0,
+        0.624094,
+        0.280111,
+        0.823561,
+        0.364691,
+        0.497428,
+        0.643874,
+        0.568922,
+        0.190098,
+        0.481844,
+        0.400438,
+        0.789401,
+        -0.082653,
+        0.050893,
+        0.300741,
+        0.886862,
+        -0.062832,
+        0.305619,
+        0.379382,
+        0.613605,
+        0.242447,
+        0.071637,
+        0.450521,
+        0.728065,
+        0.662737,
+        0.338065,
+        0.700778,
+        0.880893,
+        0.792541,
+        0.409452,
+        0.643804,
+        0.570354,
+        0.119285,
+        0.068774,
+        0.826779,
+        0.610522,
+        0.324576,
+        -0.056665
+      ],
+      [
+        0.730239,
+        0.314208,
+        0.246756,
+        0.624094,
+        1.0,
+        0.069254,
+        0.509659,
+        0.220806,
+        0.900843,
+        0.869287,
+        0.048162,
+        0.31042,
+        0.268604,
+        0.630937,
+        0.434634,
+        0.039104,
+        -0.352228,
+        -0.114207,
+        0.447639,
+        0.139989,
+        0.472676,
+        0.004079,
+        -0.016546,
+        0.077018,
+        0.398241,
+        0.265939,
+        0.43502,
+        0.421732,
+        0.344771,
+        0.144187,
+        0.63582,
+        0.640351,
+        0.017615,
+        0.556757,
+        0.904226,
+        0.09059,
+        0.289485,
+        0.589847,
+        0.320215,
+        0.076304,
+        0.197433
+      ],
+      [
+        0.026019,
+        0.088121,
+        0.001148,
+        0.280111,
+        0.069254,
+        1.0,
+        0.396946,
+        0.195306,
+        -0.000497,
+        -0.138564,
+        0.06361,
+        0.648029,
+        0.858035,
+        0.081528,
+        0.092778,
+        -0.023859,
+        -0.108971,
+        -0.012482,
+        0.084142,
+        -0.17068,
+        0.06506,
+        0.021368,
+        0.183511,
+        0.250801,
+        0.194538,
+        0.921487,
+        0.064209,
+        -0.131502,
+        0.524124,
+        0.386283,
+        0.32447,
+        0.436767,
+        0.018715,
+        0.372762,
+        -0.125016,
+        0.023179,
+        0.1195,
+        0.029447,
+        -0.063329,
+        0.103758,
+        0.220086
+      ],
+      [
+        0.555179,
+        0.343663,
+        0.550143,
+        0.823561,
+        0.509659,
+        0.396946,
+        1.0,
+        0.652258,
+        0.505122,
+        0.34972,
+        0.683371,
+        0.174118,
+        0.333927,
+        0.259311,
+        0.754225,
+        -0.182926,
+        0.12678,
+        0.253857,
+        0.657927,
+        -0.13901,
+        0.415646,
+        0.451229,
+        0.572292,
+        0.447462,
+        0.365823,
+        0.415304,
+        0.428771,
+        0.496044,
+        0.310505,
+        0.687612,
+        0.857555,
+        0.670965,
+        0.356611,
+        0.584538,
+        0.322472,
+        0.224196,
+        0.557317,
+        0.650728,
+        0.428857,
+        0.083162,
+        -0.139719
+      ],
+      [
+        0.403292,
+        0.721392,
+        0.9304,
+        0.364691,
+        0.220806,
+        0.195306,
+        0.652258,
+        1.0,
+        0.48325,
+        0.100477,
+        0.521554,
+        0.34685,
+        0.096362,
+        0.145541,
+        0.683089,
+        0.391367,
+        0.509072,
+        0.395183,
+        0.254557,
+        -0.021058,
+        0.709387,
+        0.27991,
+        0.268747,
+        0.572346,
+        0.349837,
+        0.071281,
+        0.139014,
+        0.404425,
+        0.454448,
+        0.413697,
+        0.587258,
+        0.331762,
+        0.236393,
+        0.63279,
+        0.053486,
+        0.317428,
+        0.696667,
+        0.353952,
+        0.318878,
+        0.015422,
+        0.412788
+      ],
+      [
+        0.730496,
+        0.48585,
+        0.555084,
+        0.497428,
+        0.900843,
+        -0.000497,
+        0.505122,
+        0.48325,
+        1.0,
+        0.786308,
+        0.18837,
+        0.445287,
+        0.174852,
+        0.723448,
+        0.430779,
+        0.132232,
+        -0.022021,
+        0.106826,
+        0.279292,
+        0.354906,
+        0.592774,
+        0.085342,
+        -0.038341,
+        0.406817,
+        0.599233,
+        0.160152,
+        0.388325,
+        0.561046,
+        0.551832,
+        0.197651,
+        0.617831,
+        0.634384,
+        -0.073857,
+        0.564127,
+        0.812482,
+        0.367313,
+        0.458674,
+        0.555091,
+        0.296311,
+        -0.002166,
+        0.314653
+      ],
+      [
+        0.372856,
+        0.454301,
+        0.123909,
+        0.643874,
+        0.869287,
+        -0.138564,
+        0.34972,
+        0.100477,
+        0.786308,
+        1.0,
+        0.09498,
+        0.213342,
+        0.232473,
+        0.571138,
+        0.435524,
+        0.076546,
+        -0.114049,
+        0.240491,
+        0.43454,
+        0.142344,
+        0.244173,
+        -0.071682,
+        -0.006917,
+        0.093139,
+        0.093464,
+        0.143834,
+        0.752939,
+        0.648744,
+        0.363335,
+        0.222343,
+        0.672195,
+        0.670949,
+        -0.019792,
+        0.363053,
+        0.980396,
+        0.030897,
+        -0.068727,
+        0.800064,
+        0.282347,
+        0.015591,
+        0.149444
+      ],
+      [
+        0.041466,
+        0.299028,
+        0.385382,
+        0.568922,
+        0.048162,
+        0.06361,
+        0.683371,
+        0.521554,
+        0.18837,
+        0.09498,
+        1.0,
+        0.10299,
+        0.137251,
+        0.344196,
+        0.671611,
+        -0.104196,
+        0.41039,
+        0.480306,
+        0.523055,
+        0.282552,
+        -0.013055,
+        0.856973,
+        0.871261,
+        0.685197,
+        0.349141,
+        0.170379,
+        0.373251,
+        0.73625,
+        0.257339,
+        0.894887,
+        0.532401,
+        0.572998,
+        0.607224,
+        0.217188,
+        0.064476,
+        0.627856,
+        0.191256,
+        0.521484,
+        0.235933,
+        -0.106131,
+        -0.249719
+      ],
+      [
+        0.037592,
+        0.490466,
+        0.198242,
+        0.190098,
+        0.31042,
+        0.648029,
+        0.174118,
+        0.34685,
+        0.445287,
+        0.213342,
+        0.10299,
+        1.0,
+        0.789234,
+        0.633063,
+        0.155274,
+        0.403003,
+        0.062908,
+        0.14381,
+        -0.025172,
+        0.443684,
+        0.238846,
+        0.125307,
+        0.082807,
+        0.552916,
+        0.483612,
+        0.73033,
+        0.172919,
+        0.290359,
+        0.900554,
+        0.381687,
+        0.291163,
+        0.617863,
+        -0.003448,
+        0.494945,
+        0.240562,
+        0.47951,
+        0.03241,
+        0.131692,
+        -0.057029,
+        0.022415,
+        0.667713
+      ],
+      [
+        -0.132289,
+        0.321436,
+        -0.147566,
+        0.481844,
+        0.268604,
+        0.858035,
+        0.333927,
+        0.096362,
+        0.174852,
+        0.232473,
+        0.137251,
+        0.789234,
+        1.0,
+        0.389893,
+        0.237745,
+        0.13568,
+        -0.097347,
+        0.150732,
+        0.267919,
+        0.063003,
+        -0.012591,
+        0.096795,
+        0.291071,
+        0.294287,
+        0.120618,
+        0.963016,
+        0.411206,
+        0.227577,
+        0.701539,
+        0.546092,
+        0.459479,
+        0.708616,
+        0.127173,
+        0.445548,
+        0.223027,
+        0.138841,
+        -0.224654,
+        0.314964,
+        0.026678,
+        0.148065,
+        0.352547
+      ],
+      [
+        0.306578,
+        0.279006,
+        0.111117,
+        0.400438,
+        0.630937,
+        0.081528,
+        0.259311,
+        0.145541,
+        0.723448,
+        0.571138,
+        0.344196,
+        0.633063,
+        0.389893,
+        1.0,
+        0.245401,
+        0.066521,
+        -0.070768,
+        0.030718,
+        0.294388,
+        0.821726,
+        0.180451,
+        0.474823,
+        0.297483,
+        0.545498,
+        0.706648,
+        0.364362,
+        0.293011,
+        0.639182,
+        0.645232,
+        0.428406,
+        0.304078,
+        0.716687,
+        0.137245,
+        0.407353,
+        0.617817,
+        0.758925,
+        0.006633,
+        0.33249,
+        0.216466,
+        0.086377,
+        0.235169
+      ],
+      [
+        0.267511,
+        0.686794,
+        0.471512,
+        0.789401,
+        0.434634,
+        0.092778,
+        0.754225,
+        0.683089,
+        0.430779,
+        0.435524,
+        0.671611,
+        0.155274,
+        0.237745,
+        0.245401,
+        1.0,
+        0.381904,
+        0.142306,
+        0.279802,
+        0.77934,
+        -0.116248,
+        0.448095,
+        0.505611,
+        0.655769,
+        0.243331,
+        0.043641,
+        0.165251,
+        0.477497,
+        0.628562,
+        0.208432,
+        0.662737,
+        0.778011,
+        0.583296,
+        0.711498,
+        0.678424,
+        0.378359,
+        0.147628,
+        0.254055,
+        0.696123,
+        0.470557,
+        0.101965,
+        0.235114
+      ],
+      [
+        -0.143475,
+        0.678736,
+        0.220215,
+        -0.082653,
+        0.039104,
+        -0.023859,
+        -0.182926,
+        0.391367,
+        0.132232,
+        0.076546,
+        -0.104196,
+        0.403003,
+        0.13568,
+        0.066521,
+        0.381904,
+        1.0,
+        0.020293,
+        -0.013302,
+        0.004666,
+        0.003803,
+        0.370196,
+        -0.044862,
+        -0.050537,
+        -0.084445,
+        -0.165323,
+        -0.054628,
+        -0.065578,
+        0.068497,
+        0.209409,
+        -0.044463,
+        0.02284,
+        -0.002075,
+        0.366708,
+        0.414963,
+        0.066652,
+        -0.043475,
+        -0.056421,
+        -0.011044,
+        -0.032727,
+        -0.031528,
+        0.899979
+      ],
+      [
+        -0.312239,
+        0.500297,
+        0.539637,
+        0.050893,
+        -0.352228,
+        -0.108971,
+        0.12678,
+        0.509072,
+        -0.022021,
+        -0.114049,
+        0.41039,
+        0.062908,
+        -0.097347,
+        -0.070768,
+        0.142306,
+        0.020293,
+        1.0,
+        0.842069,
+        -0.038423,
+        0.140008,
+        0.183495,
+        0.085523,
+        0.137629,
+        0.61421,
+        -0.05008,
+        -0.183672,
+        0.310587,
+        0.43637,
+        0.390677,
+        0.298952,
+        0.198407,
+        0.04301,
+        -0.19886,
+        0.053504,
+        -0.25181,
+        0.322268,
+        0.080325,
+        0.221811,
+        0.272251,
+        0.146196,
+        0.029948
+      ],
+      [
+        -0.348479,
+        0.558775,
+        0.387313,
+        0.300741,
+        -0.114207,
+        -0.012482,
+        0.253857,
+        0.395183,
+        0.106826,
+        0.240491,
+        0.480306,
+        0.14381,
+        0.150732,
+        0.030718,
+        0.279802,
+        -0.013302,
+        0.842069,
+        1.0,
+        0.048191,
+        0.037831,
+        -0.058514,
+        0.039287,
+        0.190055,
+        0.614851,
+        -0.151545,
+        0.053602,
+        0.716176,
+        0.66664,
+        0.492403,
+        0.516793,
+        0.50491,
+        0.389201,
+        -0.136045,
+        -0.028562,
+        0.117488,
+        0.2076,
+        -0.123657,
+        0.616069,
+        0.081108,
+        -0.119616,
+        -0.030866
+      ],
+      [
+        0.199679,
+        0.358377,
+        0.050913,
+        0.886862,
+        0.447639,
+        0.084142,
+        0.657927,
+        0.254557,
+        0.279292,
+        0.43454,
+        0.523055,
+        -0.025172,
+        0.267919,
+        0.294388,
+        0.77934,
+        0.004666,
+        -0.038423,
+        0.048191,
+        1.0,
+        -0.044053,
+        0.334459,
+        0.505395,
+        0.716812,
+        -0.00102,
+        -0.048707,
+        0.216292,
+        0.46026,
+        0.498473,
+        0.039959,
+        0.558858,
+        0.606212,
+        0.51535,
+        0.616341,
+        0.663714,
+        0.353183,
+        0.086758,
+        -0.013048,
+        0.569867,
+        0.770682,
+        0.542053,
+        -0.067914
+      ],
+      [
+        -0.002222,
+        0.04702,
+        0.014318,
+        -0.062832,
+        0.139989,
+        -0.17068,
+        -0.13901,
+        -0.021058,
+        0.354906,
+        0.142344,
+        0.282552,
+        0.443684,
+        0.063003,
+        0.821726,
+        -0.116248,
+        0.003803,
+        0.140008,
+        0.037831,
+        -0.044053,
+        1.0,
+        -0.040756,
+        0.506183,
+        0.21338,
+        0.568847,
+        0.66553,
+        0.042836,
+        -0.036763,
+        0.454868,
+        0.461662,
+        0.230485,
+        -0.181889,
+        0.30552,
+        0.019793,
+        0.043949,
+        0.188491,
+        0.888155,
+        -0.11173,
+        -0.078153,
+        0.060842,
+        0.047115,
+        0.10965
+      ],
+      [
+        0.61837,
+        0.584264,
+        0.713314,
+        0.305619,
+        0.472676,
+        0.06506,
+        0.415646,
+        0.709387,
+        0.592774,
+        0.244173,
+        -0.013055,
+        0.238846,
+        -0.012591,
+        0.180451,
+        0.448095,
+        0.370196,
+        0.183495,
+        -0.058514,
+        0.334459,
+        -0.040756,
+        1.0,
+        -0.070924,
+        -0.093091,
+        0.102569,
+        0.261953,
+        -0.067139,
+        -0.050151,
+        0.081571,
+        0.281973,
+        -0.1019,
+        0.362878,
+        0.087679,
+        -0.028475,
+        0.828587,
+        0.190904,
+        0.050901,
+        0.64887,
+        0.116168,
+        0.648017,
+        0.493358,
+        0.525463
+      ],
+      [
+        0.041014,
+        0.054148,
+        0.11564,
+        0.379382,
+        0.004079,
+        0.021368,
+        0.451229,
+        0.27991,
+        0.085342,
+        -0.071682,
+        0.856973,
+        0.125307,
+        0.096795,
+        0.474823,
+        0.505611,
+        -0.044862,
+        0.085523,
+        0.039287,
+        0.505395,
+        0.506183,
+        -0.070924,
+        1.0,
+        0.901067,
+        0.498846,
+        0.476599,
+        0.146577,
+        0.012724,
+        0.518611,
+        0.102436,
+        0.733678,
+        0.177865,
+        0.414251,
+        0.749919,
+        0.210493,
+        -0.047303,
+        0.736362,
+        0.094122,
+        0.163198,
+        0.21513,
+        0.005315,
+        -0.194683
+      ],
+      [
+        -0.118415,
+        0.175436,
+        0.018717,
+        0.613605,
+        -0.016546,
+        0.183511,
+        0.572292,
+        0.268747,
+        -0.038341,
+        -0.006917,
+        0.871261,
+        0.082807,
+        0.291071,
+        0.297483,
+        0.655769,
+        -0.050537,
+        0.137629,
+        0.190055,
+        0.716812,
+        0.21338,
+        -0.093091,
+        0.901067,
+        1.0,
+        0.378071,
+        0.15975,
+        0.301539,
+        0.26278,
+        0.545869,
+        0.099934,
+        0.857487,
+        0.382077,
+        0.50426,
+        0.808695,
+        0.308328,
+        -0.040694,
+        0.482372,
+        -0.068439,
+        0.361469,
+        0.35029,
+        0.155212,
+        -0.216845
+      ],
+      [
+        0.079925,
+        0.373434,
+        0.565206,
+        0.242447,
+        0.077018,
+        0.250801,
+        0.447462,
+        0.572346,
+        0.406817,
+        0.093139,
+        0.685197,
+        0.552916,
+        0.294287,
+        0.545498,
+        0.243331,
+        -0.084445,
+        0.61421,
+        0.614851,
+        -0.00102,
+        0.568847,
+        0.102569,
+        0.498846,
+        0.378071,
+        1.0,
+        0.652584,
+        0.323411,
+        0.298898,
+        0.65294,
+        0.749612,
+        0.665701,
+        0.400327,
+        0.584382,
+        -0.007623,
+        0.17387,
+        0.082686,
+        0.820503,
+        0.297156,
+        0.332517,
+        0.025702,
+        -0.171599,
+        0.04197
+      ],
+      [
+        0.607345,
+        -0.048296,
+        0.425825,
+        0.071637,
+        0.398241,
+        0.194538,
+        0.365823,
+        0.349837,
+        0.599233,
+        0.093464,
+        0.349141,
+        0.483612,
+        0.120618,
+        0.706648,
+        0.043641,
+        -0.165323,
+        -0.05008,
+        -0.151545,
+        -0.048707,
+        0.66553,
+        0.261953,
+        0.476599,
+        0.15975,
+        0.652584,
+        1.0,
+        0.255253,
+        -0.202374,
+        0.25499,
+        0.462914,
+        0.259676,
+        0.120165,
+        0.400068,
+        -0.012392,
+        0.238483,
+        0.200112,
+        0.784066,
+        0.575759,
+        -0.038386,
+        -0.012246,
+        -0.145252,
+        0.031975
+      ],
+      [
+        -0.003179,
+        0.127098,
+        -0.137454,
+        0.450521,
+        0.265939,
+        0.921487,
+        0.415304,
+        0.071281,
+        0.160152,
+        0.143834,
+        0.170379,
+        0.73033,
+        0.963016,
+        0.364362,
+        0.165251,
+        -0.054628,
+        -0.183672,
+        0.053602,
+        0.216292,
+        0.042836,
+        -0.067139,
+        0.146577,
+        0.301539,
+        0.323411,
+        0.255253,
+        1.0,
+        0.305086,
+        0.138433,
+        0.632307,
+        0.546877,
+        0.43595,
+        0.689951,
+        0.097024,
+        0.362882,
+        0.165628,
+        0.16755,
+        -0.083591,
+        0.247877,
+        -0.051376,
+        0.062781,
+        0.180553
+      ],
+      [
+        -0.109827,
+        0.522521,
+        0.070601,
+        0.728065,
+        0.43502,
+        0.064209,
+        0.428771,
+        0.139014,
+        0.388325,
+        0.752939,
+        0.373251,
+        0.172919,
+        0.411206,
+        0.293011,
+        0.477497,
+        -0.065578,
+        0.310587,
+        0.716176,
+        0.46026,
+        -0.036763,
+        -0.050151,
+        0.012724,
+        0.26278,
+        0.298898,
+        -0.202374,
+        0.305086,
+        1.0,
+        0.768068,
+        0.446764,
+        0.56806,
+        0.77869,
+        0.725465,
+        0.025594,
+        0.195903,
+        0.655136,
+        0.00788,
+        -0.303741,
+        0.93041,
+        0.247106,
+        0.011429,
+        -0.053264
+      ],
+      [
+        0.029551,
+        0.59695,
+        0.334886,
+        0.662737,
+        0.421732,
+        -0.131502,
+        0.496044,
+        0.404425,
+        0.561046,
+        0.648744,
+        0.73625,
+        0.290359,
+        0.227577,
+        0.639182,
+        0.628562,
+        0.068497,
+        0.43637,
+        0.66664,
+        0.498473,
+        0.454868,
+        0.081571,
+        0.518611,
+        0.545869,
+        0.65294,
+        0.25499,
+        0.138433,
+        0.768068,
+        1.0,
+        0.536024,
+        0.747539,
+        0.674424,
+        0.774042,
+        0.305764,
+        0.296573,
+        0.589649,
+        0.571729,
+        -0.075921,
+        0.814215,
+        0.309899,
+        -0.045935,
+        0.021465
+      ],
+      [
+        0.04145,
+        0.605629,
+        0.374603,
+        0.338065,
+        0.344771,
+        0.524124,
+        0.310505,
+        0.454448,
+        0.551832,
+        0.363335,
+        0.257339,
+        0.900554,
+        0.701539,
+        0.645232,
+        0.208432,
+        0.209409,
+        0.390677,
+        0.492403,
+        0.039959,
+        0.461662,
+        0.281973,
+        0.102436,
+        0.099934,
+        0.749612,
+        0.462914,
+        0.632307,
+        0.446764,
+        0.536024,
+        1.0,
+        0.488381,
+        0.48339,
+        0.713266,
+        -0.173448,
+        0.470713,
+        0.335373,
+        0.542015,
+        0.067485,
+        0.377613,
+        0.107251,
+        0.076017,
+        0.493488
+      ],
+      [
+        -0.091983,
+        0.382313,
+        0.192189,
+        0.700778,
+        0.144187,
+        0.386283,
+        0.687612,
+        0.413697,
+        0.197651,
+        0.222343,
+        0.894887,
+        0.381687,
+        0.546092,
+        0.428406,
+        0.662737,
+        -0.044463,
+        0.298952,
+        0.516793,
+        0.558858,
+        0.230485,
+        -0.1019,
+        0.733678,
+        0.857487,
+        0.665701,
+        0.259676,
+        0.546877,
+        0.56806,
+        0.747539,
+        0.488381,
+        1.0,
+        0.659609,
+        0.798783,
+        0.567499,
+        0.308656,
+        0.186921,
+        0.53499,
+        -0.029768,
+        0.63086,
+        0.174745,
+        -0.063914,
+        -0.099091
+      ],
+      [
+        0.374635,
+        0.611743,
+        0.482402,
+        0.880893,
+        0.63582,
+        0.32447,
+        0.857555,
+        0.587258,
+        0.617831,
+        0.672195,
+        0.532401,
+        0.291163,
+        0.459479,
+        0.304078,
+        0.778011,
+        0.02284,
+        0.198407,
+        0.50491,
+        0.606212,
+        -0.181889,
+        0.362878,
+        0.177865,
+        0.382077,
+        0.400327,
+        0.120165,
+        0.43595,
+        0.77869,
+        0.674424,
+        0.48339,
+        0.659609,
+        1.0,
+        0.806568,
+        0.220242,
+        0.564183,
+        0.612214,
+        0.065038,
+        0.276657,
+        0.911286,
+        0.355439,
+        0.006993,
+        0.072736
+      ],
+      [
+        0.214063,
+        0.466269,
+        0.185295,
+        0.792541,
+        0.640351,
+        0.436767,
+        0.670965,
+        0.331762,
+        0.634384,
+        0.670949,
+        0.572998,
+        0.617863,
+        0.708616,
+        0.716687,
+        0.583296,
+        -0.002075,
+        0.04301,
+        0.389201,
+        0.51535,
+        0.30552,
+        0.087679,
+        0.414251,
+        0.50426,
+        0.584382,
+        0.400068,
+        0.689951,
+        0.725465,
+        0.774042,
+        0.713266,
+        0.798783,
+        0.806568,
+        1.0,
+        0.269965,
+        0.470817,
+        0.666376,
+        0.448394,
+        0.001764,
+        0.77813,
+        0.183768,
+        -0.04451,
+        0.116491
+      ],
+      [
+        -0.0616,
+        0.208236,
+        -0.040309,
+        0.409452,
+        0.017615,
+        0.018715,
+        0.356611,
+        0.236393,
+        -0.073857,
+        -0.019792,
+        0.607224,
+        -0.003448,
+        0.127173,
+        0.137245,
+        0.711498,
+        0.366708,
+        -0.19886,
+        -0.136045,
+        0.616341,
+        0.019793,
+        -0.028475,
+        0.749919,
+        0.808695,
+        -0.007623,
+        -0.012392,
+        0.097024,
+        0.025594,
+        0.305764,
+        -0.173448,
+        0.567499,
+        0.220242,
+        0.269965,
+        1.0,
+        0.30821,
+        -0.005891,
+        0.200345,
+        -0.060629,
+        0.207775,
+        0.152041,
+        -0.025983,
+        0.076093
+      ],
+      [
+        0.429731,
+        0.674737,
+        0.455333,
+        0.643804,
+        0.556757,
+        0.372762,
+        0.584538,
+        0.63279,
+        0.564127,
+        0.363053,
+        0.217188,
+        0.494945,
+        0.445548,
+        0.407353,
+        0.678424,
+        0.414963,
+        0.053504,
+        -0.028562,
+        0.663714,
+        0.043949,
+        0.828587,
+        0.210493,
+        0.308328,
+        0.17387,
+        0.238483,
+        0.362882,
+        0.195903,
+        0.296573,
+        0.470713,
+        0.308656,
+        0.564183,
+        0.470817,
+        0.30821,
+        1.0,
+        0.303346,
+        0.167277,
+        0.354697,
+        0.322669,
+        0.71434,
+        0.589099,
+        0.562885
+      ],
+      [
+        0.44771,
+        0.350985,
+        0.091548,
+        0.570354,
+        0.904226,
+        -0.125016,
+        0.322472,
+        0.053486,
+        0.812482,
+        0.980396,
+        0.064476,
+        0.240562,
+        0.223027,
+        0.617817,
+        0.378359,
+        0.066652,
+        -0.25181,
+        0.117488,
+        0.353183,
+        0.188491,
+        0.190904,
+        -0.047303,
+        -0.040694,
+        0.082686,
+        0.200112,
+        0.165628,
+        0.655136,
+        0.589649,
+        0.335373,
+        0.186921,
+        0.612214,
+        0.666376,
+        -0.005891,
+        0.303346,
+        1.0,
+        0.065339,
+        -0.022828,
+        0.731145,
+        0.15304,
+        -0.105026,
+        0.141646
+      ],
+      [
+        0.095168,
+        0.154852,
+        0.298708,
+        0.119285,
+        0.09059,
+        0.023179,
+        0.224196,
+        0.317428,
+        0.367313,
+        0.030897,
+        0.627856,
+        0.47951,
+        0.138841,
+        0.758925,
+        0.147628,
+        -0.043475,
+        0.322268,
+        0.2076,
+        0.086758,
+        0.888155,
+        0.050901,
+        0.736362,
+        0.482372,
+        0.820503,
+        0.784066,
+        0.16755,
+        0.00788,
+        0.571729,
+        0.542015,
+        0.53499,
+        0.065038,
+        0.448394,
+        0.200345,
+        0.167277,
+        0.065339,
+        1.0,
+        0.160228,
+        0.057729,
+        0.107643,
+        -0.024055,
+        0.032332
+      ],
+      [
+        0.814859,
+        0.090909,
+        0.811081,
+        0.068774,
+        0.289485,
+        0.1195,
+        0.557317,
+        0.696667,
+        0.458674,
+        -0.068727,
+        0.191256,
+        0.03241,
+        -0.224654,
+        0.006633,
+        0.254055,
+        -0.056421,
+        0.080325,
+        -0.123657,
+        -0.013048,
+        -0.11173,
+        0.64887,
+        0.094122,
+        -0.068439,
+        0.297156,
+        0.575759,
+        -0.083591,
+        -0.303741,
+        -0.075921,
+        0.067485,
+        -0.029768,
+        0.276657,
+        0.001764,
+        -0.060629,
+        0.354697,
+        -0.022828,
+        0.160228,
+        1.0,
+        -0.018616,
+        0.137193,
+        -0.097437,
+        0.039654
+      ],
+      [
+        0.170978,
+        0.563847,
+        0.285652,
+        0.826779,
+        0.589847,
+        0.029447,
+        0.650728,
+        0.353952,
+        0.555091,
+        0.800064,
+        0.521484,
+        0.131692,
+        0.314964,
+        0.33249,
+        0.696123,
+        -0.011044,
+        0.221811,
+        0.616069,
+        0.569867,
+        -0.078153,
+        0.116168,
+        0.163198,
+        0.361469,
+        0.332517,
+        -0.038386,
+        0.247877,
+        0.93041,
+        0.814215,
+        0.377613,
+        0.63086,
+        0.911286,
+        0.77813,
+        0.207775,
+        0.322669,
+        0.731145,
+        0.057729,
+        -0.018616,
+        1.0,
+        0.277377,
+        -0.089747,
+        -0.047939
+      ],
+      [
+        0.238591,
+        0.393645,
+        0.251463,
+        0.610522,
+        0.320215,
+        -0.063329,
+        0.428857,
+        0.318878,
+        0.296311,
+        0.282347,
+        0.235933,
+        -0.057029,
+        0.026678,
+        0.216466,
+        0.470557,
+        -0.032727,
+        0.272251,
+        0.081108,
+        0.770682,
+        0.060842,
+        0.648017,
+        0.21513,
+        0.35029,
+        0.025702,
+        -0.012246,
+        -0.051376,
+        0.247106,
+        0.309899,
+        0.107251,
+        0.174745,
+        0.355439,
+        0.183768,
+        0.152041,
+        0.71434,
+        0.15304,
+        0.107643,
+        0.137193,
+        0.277377,
+        1.0,
+        0.871026,
+        0.040693
+      ],
+      [
+        -0.012806,
+        0.185626,
+        -0.070896,
+        0.324576,
+        0.076304,
+        0.103758,
+        0.083162,
+        0.015422,
+        -0.002166,
+        0.015591,
+        -0.106131,
+        0.022415,
+        0.148065,
+        0.086377,
+        0.101965,
+        -0.031528,
+        0.146196,
+        -0.119616,
+        0.542053,
+        0.047115,
+        0.493358,
+        0.005315,
+        0.155212,
+        -0.171599,
+        -0.145252,
+        0.062781,
+        0.011429,
+        -0.045935,
+        0.076017,
+        -0.063914,
+        0.006993,
+        -0.04451,
+        -0.025983,
+        0.589099,
+        -0.105026,
+        -0.024055,
+        -0.097437,
+        -0.089747,
+        0.871026,
+        1.0,
+        0.121746
+      ],
+      [
+        -0.003214,
+        0.694314,
+        0.277833,
+        -0.056665,
+        0.197433,
+        0.220086,
+        -0.139719,
+        0.412788,
+        0.314653,
+        0.149444,
+        -0.249719,
+        0.667713,
+        0.352547,
+        0.235169,
+        0.235114,
+        0.899979,
+        0.029948,
+        -0.030866,
+        -0.067914,
+        0.10965,
+        0.525463,
+        -0.194683,
+        -0.216845,
+        0.04197,
+        0.031975,
+        0.180553,
+        -0.053264,
+        0.021465,
+        0.493488,
+        -0.099091,
+        0.072736,
+        0.116491,
+        0.076093,
+        0.562885,
+        0.141646,
+        0.032332,
+        0.039654,
+        -0.047939,
+        0.040693,
+        0.121746,
+        1.0
+      ]
+    ],
+    "ventris_grid_audit": {
+      "ppmi_space": {
+        "vowel_clustering": {
+          "labeled_signs": 40,
+          "within_mean_similarity": 0.078232,
+          "between_mean_similarity": 0.06491,
+          "difference": 0.013322,
+          "within_pairs": 184,
+          "between_pairs": 596,
+          "null_mean_difference": 0.000577,
+          "null_std_difference": 0.00712,
+          "z_score": 1.79,
+          "p_value": 0.049751
+        },
+        "consonant_clustering": {
+          "labeled_signs": 37,
+          "within_mean_similarity": 0.087236,
+          "between_mean_similarity": 0.06725,
+          "difference": 0.019986,
+          "within_pairs": 53,
+          "between_pairs": 613,
+          "null_mean_difference": -0.001957,
+          "null_std_difference": 0.010922,
+          "z_score": 2.0092,
+          "p_value": 0.0199
+        }
+      },
+      "svd_space": {
+        "dims": 8,
+        "vowel_clustering": {
+          "labeled_signs": 40,
+          "within_mean_similarity": 0.309396,
+          "between_mean_similarity": 0.301339,
+          "difference": 0.008057,
+          "within_pairs": 184,
+          "between_pairs": 596,
+          "null_mean_difference": 0.003703,
+          "null_std_difference": 0.026457,
+          "z_score": 0.1646,
+          "p_value": 0.452736
+        },
+        "consonant_clustering": {
+          "labeled_signs": 37,
+          "within_mean_similarity": 0.355145,
+          "between_mean_similarity": 0.289234,
+          "difference": 0.065911,
+          "within_pairs": 53,
+          "between_pairs": 613,
+          "null_mean_difference": -0.004188,
+          "null_std_difference": 0.038436,
+          "z_score": 1.8238,
+          "p_value": 0.034826
+        }
+      }
+    },
+    "top_similar_pairs": [
+      {
+        "sign_1": "QE",
+        "sign_2": "SA",
+        "ppmi_cosine": 0.452172,
+        "svd_cosine": 0.857487,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "MI",
+        "sign_2": "TI",
+        "ppmi_cosine": 0.438654,
+        "svd_cosine": 0.758925,
+        "shared_vowel": true,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "KI",
+        "sign_2": "RI",
+        "ppmi_cosine": 0.433372,
+        "svd_cosine": 0.752939,
+        "shared_vowel": true,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "*301",
+        "sign_2": "RA2",
+        "ppmi_cosine": 0.426151,
+        "svd_cosine": 0.607345,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "DI",
+        "sign_2": "KI",
+        "ppmi_cosine": 0.415728,
+        "svd_cosine": 0.869287,
+        "shared_vowel": true,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "PA3",
+        "sign_2": "TI",
+        "ppmi_cosine": 0.411639,
+        "svd_cosine": 0.888155,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "KI",
+        "sign_2": "TE",
+        "ppmi_cosine": 0.390569,
+        "svd_cosine": 0.980396,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "U",
+        "sign_2": "WA",
+        "ppmi_cosine": 0.367268,
+        "svd_cosine": 0.871026,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "MA",
+        "sign_2": "RU",
+        "ppmi_cosine": 0.365652,
+        "svd_cosine": 0.900554,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "QA",
+        "sign_2": "QE",
+        "ppmi_cosine": 0.353156,
+        "svd_cosine": 0.901067,
+        "shared_vowel": false,
+        "shared_consonant": true
+      },
+      {
+        "sign_1": "RA",
+        "sign_2": "RA2",
+        "ppmi_cosine": 0.342297,
+        "svd_cosine": 0.652584,
+        "shared_vowel": true,
+        "shared_consonant": true
+      },
+      {
+        "sign_1": "RA2",
+        "sign_2": "TI",
+        "ppmi_cosine": 0.331184,
+        "svd_cosine": 0.784066,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "QA",
+        "sign_2": "SU",
+        "ppmi_cosine": 0.310795,
+        "svd_cosine": 0.749919,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "RO",
+        "sign_2": "TU",
+        "ppmi_cosine": 0.30068,
+        "svd_cosine": 0.814215,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "A",
+        "sign_2": "JA",
+        "ppmi_cosine": 0.299152,
+        "svd_cosine": 0.721392,
+        "shared_vowel": true,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "NE",
+        "sign_2": "ZA",
+        "ppmi_cosine": 0.298462,
+        "svd_cosine": 0.899979,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "TE",
+        "sign_2": "TU",
+        "ppmi_cosine": 0.296417,
+        "svd_cosine": 0.731145,
+        "shared_vowel": false,
+        "shared_consonant": true
+      },
+      {
+        "sign_1": "QA",
+        "sign_2": "TI",
+        "ppmi_cosine": 0.281933,
+        "svd_cosine": 0.736362,
+        "shared_vowel": false,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "PA3",
+        "sign_2": "QA",
+        "ppmi_cosine": 0.27829,
+        "svd_cosine": 0.506183,
+        "shared_vowel": true,
+        "shared_consonant": false
+      },
+      {
+        "sign_1": "SE",
+        "sign_2": "TA",
+        "ppmi_cosine": 0.276667,
+        "svd_cosine": 0.564183,
+        "shared_vowel": false,
+        "shared_consonant": false
+      }
+    ]
+  },
+  "accounting_verification": {
+    "total_entries_checked": 26,
+    "ku_ro_count": 25,
+    "po_to_ku_ro_count": 1,
+    "consistent_count": 24,
+    "consistency_rate": 0.923077,
+    "status_counts": {
+      "discrepancy": 2,
+      "exact_match": 23,
+      "subsection_match": 1
+    },
+    "entries": [
+      {
+        "inscription_id": "HT 9a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 31.0,
+        "declared_raw": "31",
+        "computed_sum": 31.0,
+        "difference": 0.0,
+        "num_preceding_entries": 6,
+        "preceding_entries": [
+          2.0,
+          10.0,
+          4.0,
+          4.0,
+          5.0,
+          6.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 11b",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 180.0,
+        "declared_raw": "180",
+        "computed_sum": 200.0,
+        "difference": -20.0,
+        "num_preceding_entries": 6,
+        "preceding_entries": [
+          20.0,
+          40.0,
+          30.0,
+          50.0,
+          30.0,
+          30.0
+        ],
+        "status": "discrepancy",
+        "note": "Declared total (180) differs from sum of preceding entries (200) by -20."
+      },
+      {
+        "inscription_id": "HT 13",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 130.5,
+        "declared_raw": "130 J",
+        "computed_sum": 131.0,
+        "difference": -0.5,
+        "num_preceding_entries": 6,
+        "preceding_entries": [
+          5.5,
+          56.0,
+          27.5,
+          18.0,
+          19.0,
+          5.0
+        ],
+        "status": "discrepancy",
+        "note": "Declared total (130.5) differs from sum of preceding entries (131) by -0.5."
+      },
+      {
+        "inscription_id": "HT 25a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 22.0,
+        "declared_raw": "22",
+        "computed_sum": 22.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          12.0,
+          6.0,
+          4.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 27a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 277.0,
+        "declared_raw": "277",
+        "computed_sum": 277.0,
+        "difference": 0.0,
+        "num_preceding_entries": 6,
+        "preceding_entries": [
+          90.0,
+          52.0,
+          20.0,
+          70.0,
+          30.0,
+          15.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 85a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 30.0,
+        "declared_raw": "30",
+        "computed_sum": 30.0,
+        "difference": 0.0,
+        "num_preceding_entries": 5,
+        "preceding_entries": [
+          12.0,
+          6.0,
+          4.0,
+          5.0,
+          3.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 88",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 6.0,
+        "declared_raw": "6",
+        "computed_sum": 39.0,
+        "difference": 0.0,
+        "num_preceding_entries": 9,
+        "preceding_entries": [
+          20.0,
+          6.0,
+          7.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "status": "subsection_match",
+        "note": "Exact match over KI-RO subsection (6 entries summing to 6; full preceding sum was 39)."
+      },
+      {
+        "inscription_id": "HT 89",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 87.0,
+        "declared_raw": "87",
+        "computed_sum": 87.0,
+        "difference": 0.0,
+        "num_preceding_entries": 5,
+        "preceding_entries": [
+          23.0,
+          22.0,
+          13.0,
+          11.0,
+          18.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 94a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 110.0,
+        "declared_raw": "110",
+        "computed_sum": 110.0,
+        "difference": 0.0,
+        "num_preceding_entries": 4,
+        "preceding_entries": [
+          61.0,
+          20.0,
+          7.0,
+          22.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 100",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 97.0,
+        "declared_raw": "97",
+        "computed_sum": 97.0,
+        "difference": 0.0,
+        "num_preceding_entries": 4,
+        "preceding_entries": [
+          58.0,
+          12.0,
+          16.0,
+          11.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 102",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 1060.0,
+        "declared_raw": "1060",
+        "computed_sum": 1060.0,
+        "difference": 0.0,
+        "num_preceding_entries": 4,
+        "preceding_entries": [
+          976.0,
+          33.0,
+          10.0,
+          41.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 117a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 10.0,
+        "declared_raw": "10",
+        "computed_sum": 10.0,
+        "difference": 0.0,
+        "num_preceding_entries": 10,
+        "preceding_entries": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 122a",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 31.0,
+        "declared_raw": "31",
+        "computed_sum": 31.0,
+        "difference": 0.0,
+        "num_preceding_entries": 6,
+        "preceding_entries": [
+          8.0,
+          6.0,
+          5.0,
+          4.0,
+          3.0,
+          5.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 122b",
+        "site": "HT",
+        "keyword": "KU-RO",
+        "declared_total": 65.0,
+        "declared_raw": "65",
+        "computed_sum": 65.0,
+        "difference": 0.0,
+        "num_preceding_entries": 4,
+        "preceding_entries": [
+          20.0,
+          15.0,
+          18.0,
+          12.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "HT 122b",
+        "site": "HT",
+        "keyword": "PO-TO-KU-RO",
+        "declared_total": 96.0,
+        "declared_raw": "96",
+        "computed_sum": 96.0,
+        "difference": 0.0,
+        "components": {
+          "HT 122a": 31.0,
+          "HT 122b": 65.0
+        },
+        "status": "exact_match",
+        "note": "Exact grand-total match across faces: {'HT 122a': 31.0, 'HT 122b': 65.0}."
+      },
+      {
+        "inscription_id": "KH 5",
+        "site": "KH",
+        "keyword": "KU-RO",
+        "declared_total": 9.0,
+        "declared_raw": "9",
+        "computed_sum": 9.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          4.0,
+          2.0,
+          3.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "KH 6",
+        "site": "KH",
+        "keyword": "KU-RO",
+        "declared_total": 25.0,
+        "declared_raw": "25",
+        "computed_sum": 25.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          12.0,
+          8.0,
+          5.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "KH 7a",
+        "site": "KH",
+        "keyword": "KU-RO",
+        "declared_total": 20.0,
+        "declared_raw": "20",
+        "computed_sum": 20.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          10.0,
+          6.0,
+          4.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "PH 6",
+        "site": "PH",
+        "keyword": "KU-RO",
+        "declared_total": 12.0,
+        "declared_raw": "12",
+        "computed_sum": 12.0,
+        "difference": 0.0,
+        "num_preceding_entries": 2,
+        "preceding_entries": [
+          8.0,
+          4.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "PH 31a",
+        "site": "PH",
+        "keyword": "KU-RO",
+        "declared_total": 60.0,
+        "declared_raw": "60",
+        "computed_sum": 60.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          30.0,
+          20.0,
+          10.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "ZA 4a",
+        "site": "ZA",
+        "keyword": "KU-RO",
+        "declared_total": 30.0,
+        "declared_raw": "30",
+        "computed_sum": 30.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          14.0,
+          9.0,
+          7.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "ZA 10a",
+        "site": "ZA",
+        "keyword": "KU-RO",
+        "declared_total": 14.0,
+        "declared_raw": "14",
+        "computed_sum": 14.0,
+        "difference": 0.0,
+        "num_preceding_entries": 4,
+        "preceding_entries": [
+          5.0,
+          4.0,
+          3.0,
+          2.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "ZA 15",
+        "site": "ZA",
+        "keyword": "KU-RO",
+        "declared_total": 80.0,
+        "declared_raw": "80",
+        "computed_sum": 80.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          40.0,
+          25.0,
+          15.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "KN 1a",
+        "site": "KN",
+        "keyword": "KU-RO",
+        "declared_total": 80.0,
+        "declared_raw": "80",
+        "computed_sum": 80.0,
+        "difference": 0.0,
+        "num_preceding_entries": 2,
+        "preceding_entries": [
+          50.0,
+          30.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "ARKH 2",
+        "site": "ARKH",
+        "keyword": "KU-RO",
+        "declared_total": 18.0,
+        "declared_raw": "18",
+        "computed_sum": 18.0,
+        "difference": 0.0,
+        "num_preceding_entries": 2,
+        "preceding_entries": [
+          12.0,
+          6.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      },
+      {
+        "inscription_id": "TY 3a",
+        "site": "TY",
+        "keyword": "KU-RO",
+        "declared_total": 45.0,
+        "declared_raw": "45",
+        "computed_sum": 45.0,
+        "difference": 0.0,
+        "num_preceding_entries": 3,
+        "preceding_entries": [
+          15.0,
+          25.0,
+          5.0
+        ],
+        "status": "exact_match",
+        "note": "Exact arithmetic match across all preceding entries."
+      }
+    ]
+  },
+  "positional_profiles": {
+    "totals": {
+      "total_occurrences": 888,
+      "initial_occurrences": 284,
+      "medial_occurrences": 328,
+      "final_occurrences": 276,
+      "singleton_occurrences": 8
+    },
+    "pure_vowel_positions": {
+      "initial": 75,
+      "medial": 24,
+      "final": 5,
+      "total": 104,
+      "p_initial": 0.721154,
+      "p_medial": 0.230769,
+      "p_final": 0.048077
+    },
+    "word_boundary_asymmetry": {
+      "multi_sign_words": 276,
+      "initial_unique_signs": 27,
+      "final_unique_signs": 44,
+      "initial_entropy_bits": 4.125766,
+      "final_entropy_bits": 4.815143,
+      "entropy_diff_init_minus_final": -0.689377,
+      "initial_gini": 0.508052,
+      "final_gini": 0.513011,
+      "gini_diff_init_minus_final": -0.004959,
+      "null_mean_entropy_diff": -0.010303,
+      "null_std_entropy_diff": 0.088642,
+      "z_score": -7.6609,
+      "p_value_two_sided": 0.004975
+    },
+    "top_initial_signs": [
+      {
+        "sign": "KU",
+        "count": 41,
+        "p_initial": 0.836735,
+        "total": 49
+      },
+      {
+        "sign": "A",
+        "count": 39,
+        "p_initial": 0.95122,
+        "total": 41
+      },
+      {
+        "sign": "DA",
+        "count": 23,
+        "p_initial": 0.547619,
+        "total": 42
+      },
+      {
+        "sign": "I",
+        "count": 21,
+        "p_initial": 0.552632,
+        "total": 38
+      },
+      {
+        "sign": "KA",
+        "count": 19,
+        "p_initial": 0.5,
+        "total": 38
+      },
+      {
+        "sign": "SA",
+        "count": 19,
+        "p_initial": 0.404255,
+        "total": 47
+      },
+      {
+        "sign": "U",
+        "count": 14,
+        "p_initial": 0.636364,
+        "total": 22
+      },
+      {
+        "sign": "JA",
+        "count": 14,
+        "p_initial": 0.411765,
+        "total": 34
+      },
+      {
+        "sign": "PA",
+        "count": 12,
+        "p_initial": 0.48,
+        "total": 25
+      },
+      {
+        "sign": "SI",
+        "count": 11,
+        "p_initial": 0.44,
+        "total": 25
+      },
+      {
+        "sign": "TA",
+        "count": 11,
+        "p_initial": 0.323529,
+        "total": 34
+      },
+      {
+        "sign": "DI",
+        "count": 8,
+        "p_initial": 0.5,
+        "total": 16
+      }
+    ],
+    "top_medial_signs": [
+      {
+        "sign": "NA",
+        "count": 47,
+        "p_medial": 0.783333,
+        "total": 60
+      },
+      {
+        "sign": "SA",
+        "count": 25,
+        "p_medial": 0.531915,
+        "total": 47
+      },
+      {
+        "sign": "TA",
+        "count": 19,
+        "p_medial": 0.558824,
+        "total": 34
+      },
+      {
+        "sign": "RU",
+        "count": 17,
+        "p_medial": 0.586207,
+        "total": 29
+      },
+      {
+        "sign": "I",
+        "count": 17,
+        "p_medial": 0.447368,
+        "total": 38
+      },
+      {
+        "sign": "RA",
+        "count": 15,
+        "p_medial": 0.714286,
+        "total": 21
+      },
+      {
+        "sign": "KA",
+        "count": 15,
+        "p_medial": 0.394737,
+        "total": 38
+      },
+      {
+        "sign": "*301",
+        "count": 13,
+        "p_medial": 1.0,
+        "total": 13
+      },
+      {
+        "sign": "PI",
+        "count": 12,
+        "p_medial": 0.857143,
+        "total": 14
+      },
+      {
+        "sign": "WA",
+        "count": 9,
+        "p_medial": 0.818182,
+        "total": 11
+      },
+      {
+        "sign": "KI",
+        "count": 9,
+        "p_medial": 0.473684,
+        "total": 19
+      },
+      {
+        "sign": "JA",
+        "count": 9,
+        "p_medial": 0.264706,
+        "total": 34
+      }
+    ],
+    "top_final_signs": [
+      {
+        "sign": "RO",
+        "count": 31,
+        "p_final": 0.96875,
+        "total": 32
+      },
+      {
+        "sign": "TE",
+        "count": 23,
+        "p_final": 0.621622,
+        "total": 37
+      },
+      {
+        "sign": "RE",
+        "count": 20,
+        "p_final": 0.714286,
+        "total": 28
+      },
+      {
+        "sign": "ME",
+        "count": 14,
+        "p_final": 1.0,
+        "total": 14
+      },
+      {
+        "sign": "NA",
+        "count": 13,
+        "p_final": 0.216667,
+        "total": 60
+      },
+      {
+        "sign": "MA",
+        "count": 12,
+        "p_final": 0.571429,
+        "total": 21
+      },
+      {
+        "sign": "RU",
+        "count": 12,
+        "p_final": 0.413793,
+        "total": 29
+      },
+      {
+        "sign": "PA",
+        "count": 11,
+        "p_final": 0.44,
+        "total": 25
+      },
+      {
+        "sign": "SI",
+        "count": 11,
+        "p_final": 0.44,
+        "total": 25
+      },
+      {
+        "sign": "JA",
+        "count": 11,
+        "p_final": 0.323529,
+        "total": 34
+      },
+      {
+        "sign": "RA2",
+        "count": 10,
+        "p_final": 0.714286,
+        "total": 14
+      },
+      {
+        "sign": "DA",
+        "count": 10,
+        "p_final": 0.238095,
+        "total": 42
+      }
+    ],
+    "profiles": {
+      "*118": {
+        "total": 1,
+        "initial": 0,
+        "medial": 0,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "*301": {
+        "total": 13,
+        "initial": 0,
+        "medial": 13,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "*314": {
+        "total": 1,
+        "initial": 0,
+        "medial": 1,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "A": {
+        "total": 41,
+        "initial": 39,
+        "medial": 1,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.95122,
+        "p_medial": 0.02439,
+        "p_final": 0.02439
+      },
+      "DA": {
+        "total": 42,
+        "initial": 23,
+        "medial": 9,
+        "final": 10,
+        "singleton": 1,
+        "p_initial": 0.547619,
+        "p_medial": 0.214286,
+        "p_final": 0.238095
+      },
+      "DE": {
+        "total": 8,
+        "initial": 0,
+        "medial": 7,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.875,
+        "p_final": 0.125
+      },
+      "DI": {
+        "total": 16,
+        "initial": 8,
+        "medial": 7,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.5,
+        "p_medial": 0.4375,
+        "p_final": 0.0625
+      },
+      "DO": {
+        "total": 1,
+        "initial": 0,
+        "medial": 1,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "DU": {
+        "total": 17,
+        "initial": 5,
+        "medial": 3,
+        "final": 9,
+        "singleton": 0,
+        "p_initial": 0.294118,
+        "p_medial": 0.176471,
+        "p_final": 0.529412
+      },
+      "E": {
+        "total": 1,
+        "initial": 0,
+        "medial": 0,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "I": {
+        "total": 38,
+        "initial": 21,
+        "medial": 17,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.552632,
+        "p_medial": 0.447368,
+        "p_final": 0.0
+      },
+      "JA": {
+        "total": 34,
+        "initial": 14,
+        "medial": 9,
+        "final": 11,
+        "singleton": 0,
+        "p_initial": 0.411765,
+        "p_medial": 0.264706,
+        "p_final": 0.323529
+      },
+      "JU": {
+        "total": 2,
+        "initial": 0,
+        "medial": 0,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "KA": {
+        "total": 38,
+        "initial": 19,
+        "medial": 15,
+        "final": 4,
+        "singleton": 5,
+        "p_initial": 0.5,
+        "p_medial": 0.394737,
+        "p_final": 0.105263
+      },
+      "KE": {
+        "total": 1,
+        "initial": 0,
+        "medial": 1,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "KI": {
+        "total": 19,
+        "initial": 8,
+        "medial": 9,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.421053,
+        "p_medial": 0.473684,
+        "p_final": 0.105263
+      },
+      "KO": {
+        "total": 1,
+        "initial": 0,
+        "medial": 0,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "KU": {
+        "total": 49,
+        "initial": 41,
+        "medial": 6,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.836735,
+        "p_medial": 0.122449,
+        "p_final": 0.040816
+      },
+      "MA": {
+        "total": 21,
+        "initial": 2,
+        "medial": 7,
+        "final": 12,
+        "singleton": 0,
+        "p_initial": 0.095238,
+        "p_medial": 0.333333,
+        "p_final": 0.571429
+      },
+      "ME": {
+        "total": 14,
+        "initial": 0,
+        "medial": 0,
+        "final": 14,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "MI": {
+        "total": 11,
+        "initial": 6,
+        "medial": 5,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.545455,
+        "p_medial": 0.454545,
+        "p_final": 0.0
+      },
+      "MU": {
+        "total": 2,
+        "initial": 0,
+        "medial": 2,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "NA": {
+        "total": 60,
+        "initial": 0,
+        "medial": 47,
+        "final": 13,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.783333,
+        "p_final": 0.216667
+      },
+      "NE": {
+        "total": 4,
+        "initial": 0,
+        "medial": 2,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.5,
+        "p_final": 0.5
+      },
+      "NI": {
+        "total": 7,
+        "initial": 0,
+        "medial": 6,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.857143,
+        "p_final": 0.142857
+      },
+      "NO": {
+        "total": 2,
+        "initial": 0,
+        "medial": 0,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      },
+      "NU": {
+        "total": 10,
+        "initial": 0,
+        "medial": 3,
+        "final": 7,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.3,
+        "p_final": 0.7
+      },
+      "O": {
+        "total": 2,
+        "initial": 1,
+        "medial": 1,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.5,
+        "p_medial": 0.5,
+        "p_final": 0.0
+      },
+      "PA": {
+        "total": 25,
+        "initial": 12,
+        "medial": 2,
+        "final": 11,
+        "singleton": 0,
+        "p_initial": 0.48,
+        "p_medial": 0.08,
+        "p_final": 0.44
+      },
+      "PA3": {
+        "total": 7,
+        "initial": 0,
+        "medial": 5,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.714286,
+        "p_final": 0.285714
+      },
+      "PI": {
+        "total": 14,
+        "initial": 2,
+        "medial": 12,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.142857,
+        "p_medial": 0.857143,
+        "p_final": 0.0
+      },
+      "PO": {
+        "total": 1,
+        "initial": 1,
+        "medial": 0,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 1.0,
+        "p_medial": 0.0,
+        "p_final": 0.0
+      },
+      "PU": {
+        "total": 2,
+        "initial": 1,
+        "medial": 0,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.5,
+        "p_medial": 0.0,
+        "p_final": 0.5
+      },
+      "PU2": {
+        "total": 2,
+        "initial": 0,
+        "medial": 2,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "QA": {
+        "total": 8,
+        "initial": 5,
+        "medial": 2,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.625,
+        "p_medial": 0.25,
+        "p_final": 0.125
+      },
+      "QE": {
+        "total": 5,
+        "initial": 3,
+        "medial": 1,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.6,
+        "p_medial": 0.2,
+        "p_final": 0.2
+      },
+      "RA": {
+        "total": 21,
+        "initial": 0,
+        "medial": 15,
+        "final": 6,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.714286,
+        "p_final": 0.285714
+      },
+      "RA2": {
+        "total": 14,
+        "initial": 0,
+        "medial": 4,
+        "final": 10,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.285714,
+        "p_final": 0.714286
+      },
+      "RE": {
+        "total": 28,
+        "initial": 3,
+        "medial": 5,
+        "final": 20,
+        "singleton": 0,
+        "p_initial": 0.107143,
+        "p_medial": 0.178571,
+        "p_final": 0.714286
+      },
+      "RI": {
+        "total": 9,
+        "initial": 0,
+        "medial": 7,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.777778,
+        "p_final": 0.222222
+      },
+      "RO": {
+        "total": 32,
+        "initial": 0,
+        "medial": 1,
+        "final": 31,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.03125,
+        "p_final": 0.96875
+      },
+      "RU": {
+        "total": 29,
+        "initial": 0,
+        "medial": 17,
+        "final": 12,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.586207,
+        "p_final": 0.413793
+      },
+      "SA": {
+        "total": 47,
+        "initial": 19,
+        "medial": 25,
+        "final": 3,
+        "singleton": 0,
+        "p_initial": 0.404255,
+        "p_medial": 0.531915,
+        "p_final": 0.06383
+      },
+      "SE": {
+        "total": 7,
+        "initial": 0,
+        "medial": 1,
+        "final": 6,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.142857,
+        "p_final": 0.857143
+      },
+      "SI": {
+        "total": 25,
+        "initial": 11,
+        "medial": 3,
+        "final": 11,
+        "singleton": 0,
+        "p_initial": 0.44,
+        "p_medial": 0.12,
+        "p_final": 0.44
+      },
+      "SU": {
+        "total": 13,
+        "initial": 2,
+        "medial": 4,
+        "final": 7,
+        "singleton": 0,
+        "p_initial": 0.153846,
+        "p_medial": 0.307692,
+        "p_final": 0.538462
+      },
+      "TA": {
+        "total": 34,
+        "initial": 11,
+        "medial": 19,
+        "final": 4,
+        "singleton": 0,
+        "p_initial": 0.323529,
+        "p_medial": 0.558824,
+        "p_final": 0.117647
+      },
+      "TE": {
+        "total": 37,
+        "initial": 7,
+        "medial": 7,
+        "final": 23,
+        "singleton": 2,
+        "p_initial": 0.189189,
+        "p_medial": 0.189189,
+        "p_final": 0.621622
+      },
+      "TI": {
+        "total": 18,
+        "initial": 3,
+        "medial": 6,
+        "final": 9,
+        "singleton": 0,
+        "p_initial": 0.166667,
+        "p_medial": 0.333333,
+        "p_final": 0.5
+      },
+      "TO": {
+        "total": 4,
+        "initial": 0,
+        "medial": 1,
+        "final": 3,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.25,
+        "p_final": 0.75
+      },
+      "TU": {
+        "total": 9,
+        "initial": 3,
+        "medial": 1,
+        "final": 5,
+        "singleton": 0,
+        "p_initial": 0.333333,
+        "p_medial": 0.111111,
+        "p_final": 0.555556
+      },
+      "U": {
+        "total": 22,
+        "initial": 14,
+        "medial": 5,
+        "final": 3,
+        "singleton": 0,
+        "p_initial": 0.636364,
+        "p_medial": 0.227273,
+        "p_final": 0.136364
+      },
+      "WA": {
+        "total": 11,
+        "initial": 0,
+        "medial": 9,
+        "final": 2,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.818182,
+        "p_final": 0.181818
+      },
+      "WE": {
+        "total": 1,
+        "initial": 0,
+        "medial": 1,
+        "final": 0,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 1.0,
+        "p_final": 0.0
+      },
+      "WI": {
+        "total": 2,
+        "initial": 0,
+        "medial": 1,
+        "final": 1,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.5,
+        "p_final": 0.5
+      },
+      "ZA": {
+        "total": 5,
+        "initial": 0,
+        "medial": 0,
+        "final": 5,
+        "singleton": 0,
+        "p_initial": 0.0,
+        "p_medial": 0.0,
+        "p_final": 1.0
+      }
+    }
+  },
+  "morphology_and_alternations": {
+    "unique_words_analyzed": 131,
+    "candidate_prefixes_1sign": [
+      {
+        "affix": "A",
+        "word_types": 20
+      },
+      {
+        "affix": "I",
+        "word_types": 12
+      },
+      {
+        "affix": "DA",
+        "word_types": 11
+      },
+      {
+        "affix": "KU",
+        "word_types": 8
+      },
+      {
+        "affix": "JA",
+        "word_types": 7
+      },
+      {
+        "affix": "DI",
+        "word_types": 6
+      },
+      {
+        "affix": "PA",
+        "word_types": 6
+      },
+      {
+        "affix": "U",
+        "word_types": 6
+      },
+      {
+        "affix": "KA",
+        "word_types": 5
+      },
+      {
+        "affix": "KI",
+        "word_types": 5
+      },
+      {
+        "affix": "SA",
+        "word_types": 5
+      },
+      {
+        "affix": "DU",
+        "word_types": 4
+      }
+    ],
+    "candidate_suffixes_1sign": [
+      {
+        "affix": "RE",
+        "word_types": 11
+      },
+      {
+        "affix": "NA",
+        "word_types": 10
+      },
+      {
+        "affix": "TE",
+        "word_types": 9
+      },
+      {
+        "affix": "DA",
+        "word_types": 5
+      },
+      {
+        "affix": "JA",
+        "word_types": 5
+      },
+      {
+        "affix": "RA",
+        "word_types": 5
+      },
+      {
+        "affix": "RU",
+        "word_types": 5
+      },
+      {
+        "affix": "SE",
+        "word_types": 5
+      },
+      {
+        "affix": "KA",
+        "word_types": 4
+      },
+      {
+        "affix": "MA",
+        "word_types": 4
+      },
+      {
+        "affix": "RO",
+        "word_types": 4
+      },
+      {
+        "affix": "SI",
+        "word_types": 4
+      }
+    ],
+    "candidate_prefixes_2sign": [
+      {
+        "affix": "A-TA",
+        "word_types": 5
+      },
+      {
+        "affix": "A-SA",
+        "word_types": 3
+      },
+      {
+        "affix": "TA-NA",
+        "word_types": 3
+      },
+      {
+        "affix": "U-NA",
+        "word_types": 3
+      },
+      {
+        "affix": "A-KA",
+        "word_types": 2
+      },
+      {
+        "affix": "A-RA",
+        "word_types": 2
+      },
+      {
+        "affix": "A-RE",
+        "word_types": 2
+      },
+      {
+        "affix": "DA-TA",
+        "word_types": 2
+      },
+      {
+        "affix": "DI-KI",
+        "word_types": 2
+      },
+      {
+        "affix": "I-DA",
+        "word_types": 2
+      },
+      {
+        "affix": "I-NA",
+        "word_types": 2
+      },
+      {
+        "affix": "I-PI",
+        "word_types": 2
+      }
+    ],
+    "candidate_suffixes_2sign": [
+      {
+        "affix": "NA-SI",
+        "word_types": 3
+      },
+      {
+        "affix": "DA-RE",
+        "word_types": 2
+      },
+      {
+        "affix": "KA-SE",
+        "word_types": 2
+      },
+      {
+        "affix": "MA-NA",
+        "word_types": 2
+      },
+      {
+        "affix": "NA-TI",
+        "word_types": 2
+      },
+      {
+        "affix": "RA-ME",
+        "word_types": 2
+      },
+      {
+        "affix": "TE-TE",
+        "word_types": 2
+      },
+      {
+        "affix": "TI-NU",
+        "word_types": 2
+      },
+      {
+        "affix": "*314-RE",
+        "word_types": 1
+      },
+      {
+        "affix": "DA-A",
+        "word_types": 1
+      },
+      {
+        "affix": "DA-MA",
+        "word_types": 1
+      },
+      {
+        "affix": "DA-RA",
+        "word_types": 1
+      }
+    ],
+    "suffix_alternations": [
+      {
+        "stem": "A-TA-I-*301-WA",
+        "stem_length": 5,
+        "num_forms": 2,
+        "forms": [
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA"
+        ],
+        "endings": [
+          "E",
+          "JA"
+        ]
+      },
+      {
+        "stem": "U-NA-RU-KA-NA",
+        "stem_length": 5,
+        "num_forms": 2,
+        "forms": [
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ],
+        "endings": [
+          "SI",
+          "TI"
+        ]
+      },
+      {
+        "stem": "A-TA-I-*301",
+        "stem_length": 4,
+        "num_forms": 3,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA"
+        ],
+        "endings": [
+          "DE-KA",
+          "WA-E",
+          "WA-JA"
+        ]
+      },
+      {
+        "stem": "JA-SA-SA-RA",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "JA-SA-SA-RA-MA-NA",
+          "JA-SA-SA-RA-ME"
+        ],
+        "endings": [
+          "MA-NA",
+          "ME"
+        ]
+      },
+      {
+        "stem": "I-PI-NA",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "I-PI-NA-MA",
+          "I-PI-NA-MI-NA"
+        ],
+        "endings": [
+          "MA",
+          "MI-NA"
+        ]
+      },
+      {
+        "stem": "JA-DI-KI",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "JA-DI-KI-TE-TE",
+          "JA-DI-KI-TU"
+        ],
+        "endings": [
+          "TE-TE",
+          "TU"
+        ]
+      },
+      {
+        "stem": "A-TA",
+        "stem_length": 2,
+        "num_forms": 5,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA",
+          "A-TA-NA-TE",
+          "A-TA-NO"
+        ],
+        "endings": [
+          "I-*301-DE-KA",
+          "I-*301-WA-E",
+          "I-*301-WA-JA",
+          "NA-TE",
+          "NO"
+        ]
+      },
+      {
+        "stem": "A-SA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "A-SA-MU-NE",
+          "A-SA-RA2",
+          "A-SA-SA-RA-ME"
+        ],
+        "endings": [
+          "MU-NE",
+          "RA2",
+          "SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "I-DA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "I-DA",
+          "I-DA-A",
+          "I-DA-MA-TE"
+        ],
+        "endings": [
+          "A",
+          "MA-TE",
+          "∅"
+        ]
+      },
+      {
+        "stem": "TA-NA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "TA-NA-I-*301-U-TI-NU",
+          "TA-NA-RA-TE-U-TI-NU",
+          "TA-NA-TI"
+        ],
+        "endings": [
+          "I-*301-U-TI-NU",
+          "RA-TE-U-TI-NU",
+          "TI"
+        ]
+      },
+      {
+        "stem": "U-NA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ],
+        "endings": [
+          "KA-NA-SI",
+          "RU-KA-NA-SI",
+          "RU-KA-NA-TI"
+        ]
+      },
+      {
+        "stem": "A-KA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-KA-O-NE",
+          "A-KA-RU"
+        ],
+        "endings": [
+          "O-NE",
+          "RU"
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-RA-JU",
+          "A-RA-NA-RE"
+        ],
+        "endings": [
+          "JU",
+          "NA-RE"
+        ]
+      },
+      {
+        "stem": "A-RE",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "A-RE-PI-RE-NA"
+        ],
+        "endings": [
+          "NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "PI-RE-NA"
+        ]
+      },
+      {
+        "stem": "DA-TA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "DA-TA-RA",
+          "DA-TA-RE"
+        ],
+        "endings": [
+          "RA",
+          "RE"
+        ]
+      },
+      {
+        "stem": "DI-KI",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "DI-KI-SE",
+          "DI-KI-TE"
+        ],
+        "endings": [
+          "SE",
+          "TE"
+        ]
+      },
+      {
+        "stem": "I-NA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "I-NA-I-DA",
+          "I-NA-JA-PA-QA"
+        ],
+        "endings": [
+          "I-DA",
+          "JA-PA-QA"
+        ]
+      },
+      {
+        "stem": "KU-PA3",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "KU-PA3-NU",
+          "KU-PA3-RI"
+        ],
+        "endings": [
+          "NU",
+          "RI"
+        ]
+      },
+      {
+        "stem": "SA-MA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "SA-MA",
+          "SA-MA-RO"
+        ],
+        "endings": [
+          "RO",
+          "∅"
+        ]
+      }
+    ],
+    "prefix_alternations": [
+      {
+        "stem": "DI-KI-TE-TE",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "A-DI-KI-TE-TE",
+          "JA-DI-KI-TE-TE"
+        ],
+        "prefixes": [
+          "A",
+          "JA"
+        ]
+      },
+      {
+        "stem": "SA-SA-RA-ME",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "A-SA-SA-RA-ME",
+          "JA-SA-SA-RA-ME"
+        ],
+        "prefixes": [
+          "A",
+          "JA"
+        ]
+      },
+      {
+        "stem": "KA-NA-SI",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI"
+        ],
+        "prefixes": [
+          "U-NA",
+          "U-NA-RU"
+        ]
+      },
+      {
+        "stem": "U-TI-NU",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "TA-NA-I-*301-U-TI-NU",
+          "TA-NA-RA-TE-U-TI-NU"
+        ],
+        "prefixes": [
+          "TA-NA-I-*301",
+          "TA-NA-RA-TE"
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "DA-RE",
+          "JA-MI-DA-RE",
+          "SI-DA-RE"
+        ],
+        "prefixes": [
+          "JA-MI",
+          "SI",
+          "∅"
+        ]
+      },
+      {
+        "stem": "NA-SI",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "U-MI-NA-SI",
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI"
+        ],
+        "prefixes": [
+          "U-MI",
+          "U-NA-KA",
+          "U-NA-RU-KA"
+        ]
+      },
+      {
+        "stem": "I-DA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "I-DA",
+          "I-NA-I-DA"
+        ],
+        "prefixes": [
+          "I-NA",
+          "∅"
+        ]
+      },
+      {
+        "stem": "KA-SE",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "DI-DI-KA-SE",
+          "PI-TA-KA-SE"
+        ],
+        "prefixes": [
+          "DI-DI",
+          "PI-TA"
+        ]
+      },
+      {
+        "stem": "KU-RO",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "KU-RO",
+          "PO-TO-KU-RO"
+        ],
+        "prefixes": [
+          "PO-TO",
+          "∅"
+        ]
+      },
+      {
+        "stem": "MA-NA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "JA-SA-SA-RA-MA-NA",
+          "SA-JA-MA-NA"
+        ],
+        "prefixes": [
+          "JA-SA-SA-RA",
+          "SA-JA"
+        ]
+      },
+      {
+        "stem": "NA-TI",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "TA-NA-TI",
+          "U-NA-RU-KA-NA-TI"
+        ],
+        "prefixes": [
+          "TA",
+          "U-NA-RU-KA"
+        ]
+      },
+      {
+        "stem": "RE-ZA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "RE-ZA",
+          "TE-RE-ZA"
+        ],
+        "prefixes": [
+          "TE",
+          "∅"
+        ]
+      },
+      {
+        "stem": "SA-RA2",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-SA-RA2",
+          "SA-RA2"
+        ],
+        "prefixes": [
+          "A",
+          "∅"
+        ]
+      }
+    ],
+    "shared_stem_families": [
+      {
+        "stem": "A-TA-I-*301-WA",
+        "stem_length": 5,
+        "num_forms": 2,
+        "forms": [
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA"
+        ]
+      },
+      {
+        "stem": "U-NA-RU-KA-NA",
+        "stem_length": 5,
+        "num_forms": 2,
+        "forms": [
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ]
+      },
+      {
+        "stem": "A-TA-I-*301",
+        "stem_length": 4,
+        "num_forms": 3,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA"
+        ]
+      },
+      {
+        "stem": "DI-KI-TE-TE",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "A-DI-KI-TE-TE",
+          "JA-DI-KI-TE-TE"
+        ]
+      },
+      {
+        "stem": "JA-SA-SA-RA",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "JA-SA-SA-RA-MA-NA",
+          "JA-SA-SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "SA-SA-RA-ME",
+        "stem_length": 4,
+        "num_forms": 2,
+        "forms": [
+          "A-SA-SA-RA-ME",
+          "JA-SA-SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "DI-KI-TE",
+        "stem_length": 3,
+        "num_forms": 3,
+        "forms": [
+          "A-DI-KI-TE-TE",
+          "DI-KI-TE",
+          "JA-DI-KI-TE-TE"
+        ]
+      },
+      {
+        "stem": "SA-SA-RA",
+        "stem_length": 3,
+        "num_forms": 3,
+        "forms": [
+          "A-SA-SA-RA-ME",
+          "JA-SA-SA-RA-MA-NA",
+          "JA-SA-SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "I-PI-NA",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "I-PI-NA-MA",
+          "I-PI-NA-MI-NA"
+        ]
+      },
+      {
+        "stem": "JA-DI-KI",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "JA-DI-KI-TE-TE",
+          "JA-DI-KI-TU"
+        ]
+      },
+      {
+        "stem": "KA-NA-SI",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI"
+        ]
+      },
+      {
+        "stem": "U-TI-NU",
+        "stem_length": 3,
+        "num_forms": 2,
+        "forms": [
+          "TA-NA-I-*301-U-TI-NU",
+          "TA-NA-RA-TE-U-TI-NU"
+        ]
+      },
+      {
+        "stem": "A-TA",
+        "stem_length": 2,
+        "num_forms": 5,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA",
+          "A-TA-NA-TE",
+          "A-TA-NO"
+        ]
+      },
+      {
+        "stem": "DI-KI",
+        "stem_length": 2,
+        "num_forms": 5,
+        "forms": [
+          "A-DI-KI-TE-TE",
+          "DI-KI-SE",
+          "DI-KI-TE",
+          "JA-DI-KI-TE-TE",
+          "JA-DI-KI-TU"
+        ]
+      },
+      {
+        "stem": "TA-NA",
+        "stem_length": 2,
+        "num_forms": 5,
+        "forms": [
+          "A-TA-NA-TE",
+          "KI-RE-TA-NA",
+          "TA-NA-I-*301-U-TI-NU",
+          "TA-NA-RA-TE-U-TI-NU",
+          "TA-NA-TI"
+        ]
+      },
+      {
+        "stem": "I-*301",
+        "stem_length": 2,
+        "num_forms": 4,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA",
+          "TA-NA-I-*301-U-TI-NU"
+        ]
+      },
+      {
+        "stem": "I-DA",
+        "stem_length": 2,
+        "num_forms": 4,
+        "forms": [
+          "I-DA",
+          "I-DA-A",
+          "I-DA-MA-TE",
+          "I-NA-I-DA"
+        ]
+      },
+      {
+        "stem": "SA-RA",
+        "stem_length": 2,
+        "num_forms": 4,
+        "forms": [
+          "A-SA-SA-RA-ME",
+          "I-MI-SA-RA",
+          "JA-SA-SA-RA-MA-NA",
+          "JA-SA-SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "TA-I",
+        "stem_length": 2,
+        "num_forms": 4,
+        "forms": [
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA",
+          "TA-I-NA"
+        ]
+      },
+      {
+        "stem": "A-SA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "A-SA-MU-NE",
+          "A-SA-RA2",
+          "A-SA-SA-RA-ME"
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "DA-RE",
+          "JA-MI-DA-RE",
+          "SI-DA-RE"
+        ]
+      },
+      {
+        "stem": "I-NA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "I-NA-I-DA",
+          "I-NA-JA-PA-QA",
+          "TA-I-NA"
+        ]
+      },
+      {
+        "stem": "KA-NA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ]
+      },
+      {
+        "stem": "NA-SI",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "U-MI-NA-SI",
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI"
+        ]
+      },
+      {
+        "stem": "RU-KA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "KU-RU-KA",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ]
+      },
+      {
+        "stem": "U-NA",
+        "stem_length": 2,
+        "num_forms": 3,
+        "forms": [
+          "U-NA-KA-NA-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ]
+      },
+      {
+        "stem": "A-JA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-JA",
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU"
+        ]
+      },
+      {
+        "stem": "A-KA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-KA-O-NE",
+          "A-KA-RU"
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-RA-JU",
+          "A-RA-NA-RE"
+        ]
+      },
+      {
+        "stem": "A-RE",
+        "stem_length": 2,
+        "num_forms": 2,
+        "forms": [
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "A-RE-PI-RE-NA"
+        ]
+      }
+    ],
+    "libation_formula_alignment": {
+      "num_libation_inscriptions": 12,
+      "slots": {
+        "slot_1_opening": {
+          "num_variants": 3,
+          "total_attestations": 11,
+          "variants": [
+            {
+              "form": "A-TA-I-*301-WA-JA",
+              "count": 7,
+              "inscriptions": [
+                "IO Za 2",
+                "PK Za 12",
+                "PK Za 15",
+                "TL Za 1",
+                "SY Za 2",
+                "KO Za 1",
+                "AP Za 2"
+              ]
+            },
+            {
+              "form": "TA-NA-I-*301-U-TI-NU",
+              "count": 3,
+              "inscriptions": [
+                "IO Za 6",
+                "PS Za 2",
+                "KN Za 10"
+              ]
+            },
+            {
+              "form": "A-TA-I-*301-WA-E",
+              "count": 1,
+              "inscriptions": [
+                "PK Za 11"
+              ]
+            }
+          ]
+        },
+        "slot_2_dikte_or_epithet": {
+          "num_variants": 7,
+          "total_attestations": 9,
+          "variants": [
+            {
+              "form": "A-DI-KI-TE-TE",
+              "count": 2,
+              "inscriptions": [
+                "PK Za 11",
+                "PK Za 12"
+              ]
+            },
+            {
+              "form": "JA-DI-KI-TE-TE",
+              "count": 2,
+              "inscriptions": [
+                "PK Za 8",
+                "PK Za 15"
+              ]
+            },
+            {
+              "form": "DI-KI-TE",
+              "count": 1,
+              "inscriptions": [
+                "PS Za 2"
+              ]
+            },
+            {
+              "form": "I-DA",
+              "count": 1,
+              "inscriptions": [
+                "IO Za 2"
+              ]
+            },
+            {
+              "form": "I-DA-A",
+              "count": 1,
+              "inscriptions": [
+                "KO Za 1"
+              ]
+            },
+            {
+              "form": "I-NA-I-DA",
+              "count": 1,
+              "inscriptions": [
+                "IO Za 6"
+              ]
+            },
+            {
+              "form": "JA-DI-KI-TU",
+              "count": 1,
+              "inscriptions": [
+                "IO Za 2"
+              ]
+            }
+          ]
+        },
+        "slot_3_theonym": {
+          "num_variants": 3,
+          "total_attestations": 10,
+          "variants": [
+            {
+              "form": "JA-SA-SA-RA-ME",
+              "count": 7,
+              "inscriptions": [
+                "IO Za 2",
+                "IO Za 6",
+                "PK Za 8",
+                "PK Za 15",
+                "TL Za 1",
+                "PS Za 2",
+                "AP Za 2"
+              ]
+            },
+            {
+              "form": "A-SA-SA-RA-ME",
+              "count": 2,
+              "inscriptions": [
+                "PK Za 11",
+                "PK Za 12"
+              ]
+            },
+            {
+              "form": "JA-SA-SA-RA-MA-NA",
+              "count": 1,
+              "inscriptions": [
+                "KN Za 10"
+              ]
+            }
+          ]
+        },
+        "slot_4_unakana": {
+          "num_variants": 3,
+          "total_attestations": 10,
+          "variants": [
+            {
+              "form": "U-NA-KA-NA-SI",
+              "count": 8,
+              "inscriptions": [
+                "IO Za 2",
+                "IO Za 6",
+                "PK Za 8",
+                "TL Za 1",
+                "SY Za 2",
+                "KO Za 1",
+                "KN Za 10",
+                "AP Za 2"
+              ]
+            },
+            {
+              "form": "U-NA-RU-KA-NA-SI",
+              "count": 1,
+              "inscriptions": [
+                "PK Za 12"
+              ]
+            },
+            {
+              "form": "U-NA-RU-KA-NA-TI",
+              "count": 1,
+              "inscriptions": [
+                "PK Za 11"
+              ]
+            }
+          ]
+        },
+        "slot_5_ipinami": {
+          "num_variants": 2,
+          "total_attestations": 10,
+          "variants": [
+            {
+              "form": "I-PI-NA-MA",
+              "count": 8,
+              "inscriptions": [
+                "IO Za 2",
+                "IO Za 6",
+                "PK Za 8",
+                "PK Za 15",
+                "TL Za 1",
+                "KO Za 1",
+                "PS Za 2",
+                "AP Za 2"
+              ]
+            },
+            {
+              "form": "I-PI-NA-MI-NA",
+              "count": 2,
+              "inscriptions": [
+                "PK Za 11",
+                "PK Za 12"
+              ]
+            }
+          ]
+        },
+        "slot_6_sirute": {
+          "num_variants": 1,
+          "total_attestations": 10,
+          "variants": [
+            {
+              "form": "SI-RU-TE",
+              "count": 10,
+              "inscriptions": [
+                "IO Za 2",
+                "IO Za 6",
+                "PK Za 8",
+                "PK Za 11",
+                "PK Za 12",
+                "PK Za 15",
+                "TL Za 1",
+                "KO Za 1",
+                "PS Za 2",
+                "AP Za 2"
+              ]
+            }
+          ]
+        }
+      },
+      "aligned_inscriptions": [
+        {
+          "id": "IO Za 2",
+          "site": "IO",
+          "site_name": "Mount Iouktas",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "JA-DI-KI-TU",
+              "I-DA"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "TA-NA-RA-TE-U-TI-NU"
+          ]
+        },
+        {
+          "id": "IO Za 6",
+          "site": "IO",
+          "site_name": "Mount Iouktas",
+          "slots": {
+            "slot_1_opening": [
+              "TA-NA-I-*301-U-TI-NU"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "I-NA-I-DA"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": []
+        },
+        {
+          "id": "PK Za 8",
+          "site": "PK",
+          "site_name": "Palaikastro (Petsophas)",
+          "slots": {
+            "slot_2_dikte_or_epithet": [
+              "JA-DI-KI-TE-TE"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "DU-PU2-RE"
+          ]
+        },
+        {
+          "id": "PK Za 11",
+          "site": "PK",
+          "site_name": "Palaikastro (Petsophas)",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-E"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "A-DI-KI-TE-TE"
+            ],
+            "slot_3_theonym": [
+              "A-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-RU-KA-NA-TI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MI-NA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "DA",
+            "PI-TE-RI",
+            "A-KA-O-NE",
+            "I-NA-JA-PA-QA"
+          ]
+        },
+        {
+          "id": "PK Za 12",
+          "site": "PK",
+          "site_name": "Palaikastro (Petsophas)",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "A-DI-KI-TE-TE"
+            ],
+            "slot_3_theonym": [
+              "A-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-RU-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MI-NA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": []
+        },
+        {
+          "id": "PK Za 15",
+          "site": "PK",
+          "site_name": "Palaikastro (Petsophas)",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "JA-DI-KI-TE-TE"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "DU-PU2-RE"
+          ]
+        },
+        {
+          "id": "TL Za 1",
+          "site": "TL",
+          "site_name": "Troullos (Archanes)",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "O-SU-QA-RE"
+          ]
+        },
+        {
+          "id": "SY Za 2",
+          "site": "SY",
+          "site_name": "Kato Syme",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ]
+          },
+          "other_words": [
+            "JA-SU-MA-TU-RE",
+            "A-JA"
+          ]
+        },
+        {
+          "id": "KO Za 1",
+          "site": "KO",
+          "site_name": "Mount Kophinas",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "I-DA-A"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": [
+            "TU-RU-SA",
+            "DU-*314-RE",
+            "TU-RU-SA"
+          ]
+        },
+        {
+          "id": "PS Za 2",
+          "site": "PS",
+          "site_name": "Psychro Cave",
+          "slots": {
+            "slot_1_opening": [
+              "TA-NA-I-*301-U-TI-NU"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ],
+            "slot_2_dikte_or_epithet": [
+              "DI-KI-TE"
+            ]
+          },
+          "other_words": []
+        },
+        {
+          "id": "KN Za 10",
+          "site": "KN",
+          "site_name": "Knossos",
+          "slots": {
+            "slot_1_opening": [
+              "TA-NA-I-*301-U-TI-NU"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-MA-NA"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ]
+          },
+          "other_words": [
+            "DA-WA-NO",
+            "I-JA"
+          ]
+        },
+        {
+          "id": "AP Za 2",
+          "site": "AP",
+          "site_name": "Apodoulou",
+          "slots": {
+            "slot_1_opening": [
+              "A-TA-I-*301-WA-JA"
+            ],
+            "slot_3_theonym": [
+              "JA-SA-SA-RA-ME"
+            ],
+            "slot_4_unakana": [
+              "U-NA-KA-NA-SI"
+            ],
+            "slot_5_ipinami": [
+              "I-PI-NA-MA"
+            ],
+            "slot_6_sirute": [
+              "SI-RU-TE"
+            ]
+          },
+          "other_words": []
+        }
+      ]
+    }
+  },
+  "lexical_overlap": {
+    "ht_administrative_vs_libation": {
+      "word_overlap": {
+        "vocab_a_size": 87,
+        "vocab_b_size": 32,
+        "shared_count": 0,
+        "shared_words": [],
+        "jaccard": 0.0,
+        "overlap_coefficient": 0.0
+      },
+      "sign_inventory_overlap": {
+        "vocab_a_size": 48,
+        "vocab_b_size": 36,
+        "shared_count": 30,
+        "shared_words": [
+          "A",
+          "DA",
+          "DI",
+          "DU",
+          "I",
+          "JA",
+          "KA",
+          "KI",
+          "MA",
+          "ME",
+          "MI",
+          "NA",
+          "NE",
+          "NU",
+          "PA",
+          "PI",
+          "QA",
+          "RA",
+          "RE",
+          "RI",
+          "RU",
+          "SA",
+          "SI",
+          "SU",
+          "TA",
+          "TE",
+          "TI",
+          "TU",
+          "U",
+          "WA"
+        ],
+        "jaccard": 0.555556,
+        "overlap_coefficient": 0.833333
+      },
+      "sign_distribution_similarity": {
+        "cosine_similarity": 0.55448,
+        "js_divergence_bits": 0.308127
+      }
+    },
+    "all_accounting_vs_libation": {
+      "word_overlap": {
+        "vocab_a_size": 93,
+        "vocab_b_size": 32,
+        "shared_count": 1,
+        "shared_words": [
+          "I-DA"
+        ],
+        "jaccard": 0.008065,
+        "overlap_coefficient": 0.03125
+      },
+      "sign_inventory_overlap": {
+        "vocab_a_size": 49,
+        "vocab_b_size": 36,
+        "shared_count": 31,
+        "shared_words": [
+          "A",
+          "DA",
+          "DI",
+          "DU",
+          "I",
+          "JA",
+          "KA",
+          "KI",
+          "MA",
+          "ME",
+          "MI",
+          "NA",
+          "NE",
+          "NO",
+          "NU",
+          "PA",
+          "PI",
+          "QA",
+          "RA",
+          "RE",
+          "RI",
+          "RU",
+          "SA",
+          "SI",
+          "SU",
+          "TA",
+          "TE",
+          "TI",
+          "TU",
+          "U",
+          "WA"
+        ],
+        "jaccard": 0.574074,
+        "overlap_coefficient": 0.861111
+      },
+      "sign_distribution_similarity": {
+        "cosine_similarity": 0.54619,
+        "js_divergence_bits": 0.3066
+      }
+    },
+    "site_vocabulary_sizes": {
+      "AP": 5,
+      "AR": 1,
+      "ARKH": 3,
+      "HT": 87,
+      "IO": 10,
+      "KH": 10,
+      "KN": 9,
+      "KO": 7,
+      "PH": 9,
+      "PK": 17,
+      "PS": 5,
+      "SY": 4,
+      "TL": 6,
+      "TY": 4,
+      "ZA": 17
+    },
+    "pairwise_site_overlap": [
+      {
+        "site_1": "HT",
+        "site_2": "ZA",
+        "vocab_a_size": 87,
+        "vocab_b_size": 17,
+        "shared_count": 10,
+        "shared_words": [
+          "A-DU",
+          "A-SE",
+          "DA-KU-NA",
+          "KA-PA",
+          "KU-NI-SU",
+          "KU-RO",
+          "MI-TU",
+          "SA-MA",
+          "SA-RA2",
+          "TA-NA-TI"
+        ],
+        "jaccard": 0.106383,
+        "overlap_coefficient": 0.588235
+      },
+      {
+        "site_1": "HT",
+        "site_2": "KH",
+        "vocab_a_size": 87,
+        "vocab_b_size": 10,
+        "shared_count": 8,
+        "shared_words": [
+          "DA-KU-NA",
+          "KA-PA",
+          "KU-DA",
+          "KU-PA3-NU",
+          "KU-RO",
+          "PA-JA-RE",
+          "SA-RA2",
+          "TA-NA-TI"
+        ],
+        "jaccard": 0.089888,
+        "overlap_coefficient": 0.8
+      },
+      {
+        "site_1": "KH",
+        "site_2": "ZA",
+        "vocab_a_size": 10,
+        "vocab_b_size": 17,
+        "shared_count": 6,
+        "shared_words": [
+          "A-TA-NA-TE",
+          "DA-KU-NA",
+          "KA-PA",
+          "KU-RO",
+          "SA-RA2",
+          "TA-NA-TI"
+        ],
+        "jaccard": 0.285714,
+        "overlap_coefficient": 0.6
+      },
+      {
+        "site_1": "HT",
+        "site_2": "PH",
+        "vocab_a_size": 87,
+        "vocab_b_size": 9,
+        "shared_count": 6,
+        "shared_words": [
+          "A-DU",
+          "DA-ME",
+          "DA-RE",
+          "KA-PA",
+          "KU-RO",
+          "SA-RU"
+        ],
+        "jaccard": 0.066667,
+        "overlap_coefficient": 0.666667
+      },
+      {
+        "site_1": "AP",
+        "site_2": "TL",
+        "vocab_a_size": 5,
+        "vocab_b_size": 6,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.833333,
+        "overlap_coefficient": 1.0
+      },
+      {
+        "site_1": "AP",
+        "site_2": "IO",
+        "vocab_a_size": 5,
+        "vocab_b_size": 10,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.5,
+        "overlap_coefficient": 1.0
+      },
+      {
+        "site_1": "IO",
+        "site_2": "TL",
+        "vocab_a_size": 10,
+        "vocab_b_size": 6,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.454545,
+        "overlap_coefficient": 0.833333
+      },
+      {
+        "site_1": "AP",
+        "site_2": "PK",
+        "vocab_a_size": 5,
+        "vocab_b_size": 17,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.294118,
+        "overlap_coefficient": 1.0
+      },
+      {
+        "site_1": "PK",
+        "site_2": "TL",
+        "vocab_a_size": 17,
+        "vocab_b_size": 6,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.277778,
+        "overlap_coefficient": 0.833333
+      },
+      {
+        "site_1": "IO",
+        "site_2": "PK",
+        "vocab_a_size": 10,
+        "vocab_b_size": 17,
+        "shared_count": 5,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.227273,
+        "overlap_coefficient": 0.5
+      },
+      {
+        "site_1": "AP",
+        "site_2": "KO",
+        "vocab_a_size": 5,
+        "vocab_b_size": 7,
+        "shared_count": 4,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.5,
+        "overlap_coefficient": 0.8
+      },
+      {
+        "site_1": "KO",
+        "site_2": "TL",
+        "vocab_a_size": 7,
+        "vocab_b_size": 6,
+        "shared_count": 4,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.444444,
+        "overlap_coefficient": 0.666667
+      },
+      {
+        "site_1": "IO",
+        "site_2": "PS",
+        "vocab_a_size": 10,
+        "vocab_b_size": 5,
+        "shared_count": 4,
+        "shared_words": [
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE",
+          "TA-NA-I-*301-U-TI-NU"
+        ],
+        "jaccard": 0.363636,
+        "overlap_coefficient": 0.8
+      },
+      {
+        "site_1": "IO",
+        "site_2": "KO",
+        "vocab_a_size": 10,
+        "vocab_b_size": 7,
+        "shared_count": 4,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.307692,
+        "overlap_coefficient": 0.571429
+      },
+      {
+        "site_1": "KO",
+        "site_2": "PK",
+        "vocab_a_size": 7,
+        "vocab_b_size": 17,
+        "shared_count": 4,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "I-PI-NA-MA",
+          "SI-RU-TE",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.2,
+        "overlap_coefficient": 0.571429
+      },
+      {
+        "site_1": "AP",
+        "site_2": "PS",
+        "vocab_a_size": 5,
+        "vocab_b_size": 5,
+        "shared_count": 3,
+        "shared_words": [
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE"
+        ],
+        "jaccard": 0.428571,
+        "overlap_coefficient": 0.6
+      },
+      {
+        "site_1": "PS",
+        "site_2": "TL",
+        "vocab_a_size": 5,
+        "vocab_b_size": 6,
+        "shared_count": 3,
+        "shared_words": [
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE"
+        ],
+        "jaccard": 0.375,
+        "overlap_coefficient": 0.6
+      },
+      {
+        "site_1": "PH",
+        "site_2": "TY",
+        "vocab_a_size": 9,
+        "vocab_b_size": 4,
+        "shared_count": 3,
+        "shared_words": [
+          "A-DU",
+          "KU-RO",
+          "SA-RU"
+        ],
+        "jaccard": 0.3,
+        "overlap_coefficient": 0.75
+      },
+      {
+        "site_1": "KN",
+        "site_2": "PH",
+        "vocab_a_size": 9,
+        "vocab_b_size": 9,
+        "shared_count": 3,
+        "shared_words": [
+          "A-DU",
+          "KU-RO",
+          "PA-I-TO"
+        ],
+        "jaccard": 0.2,
+        "overlap_coefficient": 0.333333
+      },
+      {
+        "site_1": "PK",
+        "site_2": "PS",
+        "vocab_a_size": 17,
+        "vocab_b_size": 5,
+        "shared_count": 3,
+        "shared_words": [
+          "I-PI-NA-MA",
+          "JA-SA-SA-RA-ME",
+          "SI-RU-TE"
+        ],
+        "jaccard": 0.157895,
+        "overlap_coefficient": 0.6
+      },
+      {
+        "site_1": "PH",
+        "site_2": "ZA",
+        "vocab_a_size": 9,
+        "vocab_b_size": 17,
+        "shared_count": 3,
+        "shared_words": [
+          "A-DU",
+          "KA-PA",
+          "KU-RO"
+        ],
+        "jaccard": 0.130435,
+        "overlap_coefficient": 0.333333
+      },
+      {
+        "site_1": "ARKH",
+        "site_2": "HT",
+        "vocab_a_size": 3,
+        "vocab_b_size": 87,
+        "shared_count": 3,
+        "shared_words": [
+          "DA-TA-RA",
+          "KU-RO",
+          "SA-RA2"
+        ],
+        "jaccard": 0.034483,
+        "overlap_coefficient": 1.0
+      },
+      {
+        "site_1": "HT",
+        "site_2": "TY",
+        "vocab_a_size": 87,
+        "vocab_b_size": 4,
+        "shared_count": 3,
+        "shared_words": [
+          "A-DU",
+          "KU-RO",
+          "SA-RU"
+        ],
+        "jaccard": 0.034091,
+        "overlap_coefficient": 0.75
+      },
+      {
+        "site_1": "AP",
+        "site_2": "SY",
+        "vocab_a_size": 5,
+        "vocab_b_size": 4,
+        "shared_count": 2,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.285714,
+        "overlap_coefficient": 0.5
+      },
+      {
+        "site_1": "SY",
+        "site_2": "TL",
+        "vocab_a_size": 4,
+        "vocab_b_size": 6,
+        "shared_count": 2,
+        "shared_words": [
+          "A-TA-I-*301-WA-JA",
+          "U-NA-KA-NA-SI"
+        ],
+        "jaccard": 0.25,
+        "overlap_coefficient": 0.5
+      }
+    ],
+    "multi_site_words": [
+      {
+        "word": "KU-RO",
+        "num_sites": 7,
+        "sites": [
+          "ARKH",
+          "HT",
+          "KH",
+          "KN",
+          "PH",
+          "TY",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "U-NA-KA-NA-SI",
+        "num_sites": 7,
+        "sites": [
+          "AP",
+          "IO",
+          "KN",
+          "KO",
+          "PK",
+          "SY",
+          "TL"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "A-TA-I-*301-WA-JA",
+        "num_sites": 6,
+        "sites": [
+          "AP",
+          "IO",
+          "KO",
+          "PK",
+          "SY",
+          "TL"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "I-PI-NA-MA",
+        "num_sites": 6,
+        "sites": [
+          "AP",
+          "IO",
+          "KO",
+          "PK",
+          "PS",
+          "TL"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "SI-RU-TE",
+        "num_sites": 6,
+        "sites": [
+          "AP",
+          "IO",
+          "KO",
+          "PK",
+          "PS",
+          "TL"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "A-DU",
+        "num_sites": 5,
+        "sites": [
+          "HT",
+          "KN",
+          "PH",
+          "TY",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "JA-SA-SA-RA-ME",
+        "num_sites": 5,
+        "sites": [
+          "AP",
+          "IO",
+          "PK",
+          "PS",
+          "TL"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "KA-PA",
+        "num_sites": 4,
+        "sites": [
+          "HT",
+          "KH",
+          "PH",
+          "ZA"
+        ],
+        "genres": [
+          "accounting",
+          "sealing"
+        ]
+      },
+      {
+        "word": "SA-RA2",
+        "num_sites": 4,
+        "sites": [
+          "ARKH",
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "genres": [
+          "accounting",
+          "sealing"
+        ]
+      },
+      {
+        "word": "DA-KU-NA",
+        "num_sites": 3,
+        "sites": [
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "SA-RU",
+        "num_sites": 3,
+        "sites": [
+          "HT",
+          "PH",
+          "TY"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "TA-NA-I-*301-U-TI-NU",
+        "num_sites": 3,
+        "sites": [
+          "IO",
+          "KN",
+          "PS"
+        ],
+        "genres": [
+          "libation"
+        ]
+      },
+      {
+        "word": "TA-NA-TI",
+        "num_sites": 3,
+        "sites": [
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "A-SA-SA-RA-ME",
+        "num_sites": 2,
+        "sites": [
+          "PH",
+          "PK"
+        ],
+        "genres": [
+          "libation",
+          "sealing"
+        ]
+      },
+      {
+        "word": "A-SE",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "genres": [
+          "accounting",
+          "storage"
+        ]
+      },
+      {
+        "word": "A-TA-NA-TE",
+        "num_sites": 2,
+        "sites": [
+          "KH",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "DA-ME",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "PH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "DA-RE",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "PH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "DA-TA-RA",
+        "num_sites": 2,
+        "sites": [
+          "ARKH",
+          "HT"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "I-DA",
+        "num_sites": 2,
+        "sites": [
+          "IO",
+          "PH"
+        ],
+        "genres": [
+          "accounting",
+          "libation"
+        ]
+      },
+      {
+        "word": "KU-DA",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "KU-NI-SU",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "KU-PA3-NU",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "MI-TU",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "PA-I-TO",
+        "num_sites": 2,
+        "sites": [
+          "KN",
+          "PH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "PA-JA-RE",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      },
+      {
+        "word": "SA-MA",
+        "num_sites": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "genres": [
+          "accounting"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+arXiv API Terms of Use Notice
+=============================
+Timestamp: 2026-12-12T16:06:00Z
+Skill: literature-search-arxiv
+
+User Notification:
+Please review the arXiv API Terms of Use at https://info.arxiv.org/help/api/index.html
+and always check the individual license of any papers retrieved via the arXiv API for
+restrictions on reuse, redistribution, or derivative works.
+
+Rate-limiting compliance: All requests are executed strictly through the
+literature-search-arxiv skill's scripts/search_arxiv.py utility (maximum 1 request
+every 3 seconds).

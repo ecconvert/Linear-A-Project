@@ -1,0 +1,331 @@
+{
+  "source": "arXiv API via literature-search-arxiv skill (scripts/search_arxiv.py)",
+  "terms_of_use": "https://info.arxiv.org/help/api/index.html",
+  "retrieved_at": "2026-12-12T16:08:00Z",
+  "count": 18,
+  "papers": [
+    {
+      "id": "1906.06718v1",
+      "title": "Neural Decipherment via Minimum-Cost Flow: from Ugaritic to Linear B",
+      "authors": [
+        "Jiaming Luo",
+        "Yuan Cao",
+        "Regina Barzilay"
+      ],
+      "published": "2019-06-16T15:37:54Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/1906.06718v1",
+      "pdf_url": "https://arxiv.org/pdf/1906.06718v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "aegean_and_neural_decipherment",
+      "summary": "In this paper we propose a novel neural approach for automatic decipherment of lost languages. To compensate for the lack of strong supervision signal, our model design is informed by patterns in language change documented in historical linguistics. The model utilizes an expressive sequence-to-sequence model to capture character-level correspondences between cognates. To effectively train the model in an unsupervised manner, we innovate the training procedure by formalizing it as a minimum-cost flow problem. When applied to the decipherment of Ugaritic, we achieve a 5.5% absolute improvement over state-of-the-art results. We also report the first automatic results in deciphering Linear B, a syllabic language related to ancient Greek, where our model correctly translates 67.3% of cognates.",
+      "relevance": "Core benchmark: first neural automatic decipherment of Linear B (67.3% cognate accuracy with Ancient Greek) via minimum-cost flow; establishes how historical sound-change priors can be formalized for Aegean syllabaries."
+    },
+    {
+      "id": "2010.11054v1",
+      "title": "Deciphering Undersegmented Ancient Scripts Using Phonetic Prior",
+      "authors": [
+        "Jiaming Luo",
+        "Frederik Hartmann",
+        "Enrico Santus",
+        "Yuan Cao",
+        "Regina Barzilay"
+      ],
+      "published": "2020-10-21T15:03:52Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2010.11054v1",
+      "pdf_url": "https://arxiv.org/pdf/2010.11054v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "aegean_and_neural_decipherment",
+      "summary": "Most undeciphered lost languages exhibit two characteristics that pose significant decipherment challenges: (1) the scripts are not fully segmented into words; (2) the closest known language is not determined. We propose a decipherment model that handles both of these challenges by building on rich linguistic constraints reflecting consistent patterns in historical sound change. We capture the natural phonological geometry by learning character embeddings based on the International Phonetic Alphabet (IPA). The resulting generative framework jointly models word segmentation and cognate alignment, informed by phonological constraints. We evaluate the model on both deciphered languages (Gothic, Ugaritic) and an undeciphered one (Iberian). The experiments show that incorporating phonetic geometry leads to clear and consistent gains. Additionally, we propose a measure for language closeness which correctly identifies related languages for Gothic and Ugaritic. For Iberian, the method does not show strong evidence supporting Basque as a related language, concurring with the favored position by the current scholarship.",
+      "relevance": "Directly applicable to Linear A: handles both unsegmented scripts and unknown language family using IPA-based phonological geometry and a quantitative language-closeness metric (demonstrated on Gothic, Ugaritic, and undeciphered Iberian)."
+    },
+    {
+      "id": "2409.02393v2",
+      "title": "Determination of language families using deep learning",
+      "authors": [
+        "Peter B. Lerner"
+      ],
+      "published": "2024-09-04T02:41:44Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2409.02393v2",
+      "pdf_url": "https://arxiv.org/pdf/2409.02393v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "aegean_and_neural_decipherment",
+      "summary": "We use a c-GAN (convolutional generative adversarial) neural network to analyze transliterated text fragments of extant, dead comprehensible, and one dead non-deciphered (Cypro-Minoan) language to establish linguistic affinities. The paper is agnostic with respect to translation and/or deciphering. However, there is hope that the proposed approach can be useful for decipherment with more sophisticated neural network techniques.",
+      "relevance": "Directly studies Cypro-Minoan (a sister Aegean undeciphered script) using deep learning (c-GAN) on transliterated text fragments to test language-family affinities without requiring prior translation."
+    },
+    {
+      "id": "0901.3017v1",
+      "title": "Statistical analysis of the Indus script using $n$-grams",
+      "authors": [
+        "Nisha Yadav",
+        "Hrishikesh Joglekar",
+        "Rajesh P. N. Rao",
+        "M. N. Vahia",
+        "Iravatham Mahadevan",
+        "R. Adhikari"
+      ],
+      "published": "2009-01-20T12:55:55Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/0901.3017v1",
+      "pdf_url": "https://arxiv.org/pdf/0901.3017v1",
+      "doi": "10.1371/journal.pone.0009506",
+      "journal_ref": null,
+      "theme": "statistical_and_distributional",
+      "summary": "The Indus script is one of the major undeciphered scripts of the ancient world. The small size of the corpus, the absence of bilingual texts, and the lack of definite knowledge of the underlying language has frustrated efforts at decipherment since the discovery of the remains of the Indus civilisation. Recently, some researchers have questioned the premise that the Indus script encodes spoken language. Building on previous statistical approaches, we apply the tools of statistical language processing, specifically $n$-gram Markov chains, to analyse the Indus script for syntax. Our main results are that the script has well-defined signs which begin and end texts, that there is directionality and strong correlations in the sign order, and that there are groups of signs which appear to have identical syntactic function. All these require no {\\it a priori} suppositions regarding the syntactic or semantic content of the signs, but follow directly from the statistical analysis. Using information theoretic measures, we find the information in the script to be intermediate between that of a completely random and a completely fixed ordering of signs. Our study reveals that the Indus script is a structured sign system showing features of a formal language, but, at present, cannot conclusively establish that it encodes {\\it natural} language. Our $n$-gram Markov model is useful for predicting signs which are missing or illegible in a corpus of Indus texts. This work forms the basis for the development of a stochastic grammar which can be used to explore the syntax of the Indus script in greater detail.",
+      "relevance": "Foundational n-gram Markov chain methodology for small-corpus undeciphered scripts: identifies text-initial/final boundary signs, syntactic sign equivalence classes, conditional entropy, and missing-sign restoration."
+    },
+    {
+      "id": "1005.4997v1",
+      "title": "Network analysis of a corpus of undeciphered Indus civilization inscriptions indicates syntactic organization",
+      "authors": [
+        "Sitabhra Sinha",
+        "Md Izhar Ashraf",
+        "Raj Kumar Pan",
+        "Bryan Kenneth Wells"
+      ],
+      "published": "2010-05-27T07:24:29Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/1005.4997v1",
+      "pdf_url": "https://arxiv.org/pdf/1005.4997v1",
+      "doi": "10.1016/j.csl.2010.05.007",
+      "journal_ref": "Computer Speech and Language, 25 (2011) 639-654",
+      "theme": "statistical_and_distributional",
+      "summary": "Archaeological excavations in the sites of the Indus Valley civilization (2500-1900 BCE) in Pakistan and northwestern India have unearthed a large number of artifacts with inscriptions made up of hundreds of distinct signs. To date there is no generally accepted decipherment of these sign sequences and there have been suggestions that the signs could be non-linguistic. Here we apply complex network analysis techniques to a database of available Indus inscriptions, with the aim of detecting patterns indicative of syntactic organization. Our results show the presence of patterns, e.g., recursive structures in the segmentation trees of the sequences, that suggest the existence of a grammar underlying these inscriptions.",
+      "relevance": "Complex network and recursive segmentation-tree analysis for detecting syntactic/grammatical organization in short undeciphered inscriptions without prior phonetic assumptions."
+    },
+    {
+      "id": "1509.09121v2",
+      "title": "The \"handedness\" of language: Directional symmetry breaking of sign usage in words",
+      "authors": [
+        "Md Izhar Ashraf",
+        "Sitabhra Sinha"
+      ],
+      "published": "2015-09-30T10:59:24Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/1509.09121v2",
+      "pdf_url": "https://arxiv.org/pdf/1509.09121v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "statistical_and_distributional",
+      "summary": "Language, which allows complex ideas to be communicated through symbolic sequences, is a characteristic feature of our species and manifested in a multitude of forms. Using large written corpora for many different languages and scripts, we show that the occurrence probability distributions of signs at the left and right ends of words have a distinct heterogeneous nature. Characterizing this asymmetry using quantitative inequality measures, viz. information entropy and the Gini index, we show that the beginning of a word is less restrictive in sign usage than the end. This property is not simply attributable to the use of common affixes as it is seen even when only word roots are considered. We use the existence of this asymmetry to infer the direction of writing in undeciphered inscriptions that agrees with the archaeological evidence. Unlike traditional investigations of phonotactic constraints which focus on language-specific patterns, our study reveals a property valid across languages and writing systems. As both language and writing are unique aspects of our species, this universal signature may reflect an innate feature of the human cognitive phenomenon.",
+      "relevance": "Quantifies universal word-boundary asymmetry (initial vs. final sign entropy and Gini index); useful for validating word segmentation, affixation directionality (prefix vs. suffix dominance), and writing direction in Linear A."
+    },
+    {
+      "id": "1812.00049v1",
+      "title": "The Indus Script and Economics. A Role for Indus Seals and Tablets in Rationing and Administration of Labor",
+      "authors": [
+        "Rajesh P. N. Rao"
+      ],
+      "published": "2018-11-28T23:34:06Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/1812.00049v1",
+      "pdf_url": "https://arxiv.org/pdf/1812.00049v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "statistical_and_distributional",
+      "summary": "The Indus script remains one of the last major undeciphered scripts of the ancient world. We focus here on Indus inscriptions on a group of miniature tablets discovered by Meadow and Kenoyer in Harappa in 1997. By drawing parallels with proto-Elamite and proto-Cuneiform inscriptions, we explore how these miniature tablets may have been used to record rations allocated to porters or laborers. We then show that similar inscriptions are found on stamp seals, leading to the potentially provocative conclusion that rather than simply indicating ownership of property, Indus seals may have been used for generating tokens, tablets and sealings for repetitive economic transactions such as rations and exchange of canonical amounts of goods, grains, animals, and labor in a barter-based economy.",
+      "relevance": "Analyzes economic/administrative tablets and rationing parallels (proto-Elamite, proto-Cuneiform, Indus), providing a comparative framework for Linear A's predominantly accounting corpus (e.g., Hagia Triada tablets)."
+    },
+    {
+      "id": "0808.2904v1",
+      "title": "Investigation of the Zipf-plot of the extinct Meroitic language",
+      "authors": [
+        "Reginald D. Smith"
+      ],
+      "published": "2008-08-21T10:54:54Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/0808.2904v1",
+      "pdf_url": "https://arxiv.org/pdf/0808.2904v1",
+      "doi": null,
+      "journal_ref": "Glottometrics 15, 2007, 53-61",
+      "theme": "statistical_and_distributional",
+      "summary": "The ancient and extinct language Meroitic is investigated using Zipf's Law. In particular, since Meroitic is still undeciphered, the Zipf law analysis allows us to assess the quality of current texts and possible avenues for future investigation using statistical techniques.",
+      "relevance": "Applies Zipf's Law analysis to an undeciphered extinct corpus (Meroitic) to assess corpus completeness, vocabulary scaling, and suitability for statistical decipherment."
+    },
+    {
+      "id": "0808.3616v3",
+      "title": "Constructing word similarities in Meroitic as an aid to decipherment",
+      "authors": [
+        "Reginald D. Smith"
+      ],
+      "published": "2008-08-27T02:02:40Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/0808.3616v3",
+      "pdf_url": "https://arxiv.org/pdf/0808.3616v3",
+      "doi": null,
+      "journal_ref": "British Museum Studies in Ancient Egypt and Sudan, 12, 1-10 (2009)",
+      "theme": "statistical_and_distributional",
+      "summary": "Meroitic is the still undeciphered language of the ancient civilization of Kush. Over the years, various techniques for decipherment such as finding a bilingual text or cognates from modern or other ancient languages in the Sudan and surrounding areas has not been successful. Using techniques borrowed from information theory and natural language statistics, similar words are paired and attempts are made to use currently defined words to extract at least partial meaning from unknown words.",
+      "relevance": "Uses distributional word-similarity pairing anchored on a small set of known words to infer partial semantics of unknown words — directly parallel to anchoring Linear A analysis on KU-RO, PO-TO-KU-RO, and libation vocabulary."
+    },
+    {
+      "id": "2010.14697v2",
+      "title": "Character Entropy in Modern and Historical Texts: Comparison Metrics for an Undeciphered Manuscript",
+      "authors": [
+        "Luke Lindemann",
+        "Claire Bowern"
+      ],
+      "published": "2020-10-28T01:53:59Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2010.14697v2",
+      "pdf_url": "https://arxiv.org/pdf/2010.14697v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "statistical_and_distributional",
+      "summary": "This paper outlines the creation of three corpora for multilingual comparison and analysis of the Voynich manuscript: a corpus of Voynich texts partitioned by Currier language, scribal hand, and transcription system, a corpus of 294 language samples compiled from Wikipedia, and a corpus of eighteen transcribed historical texts in eight languages. These corpora will be utilized in subsequent work by the Voynich Working Group at Yale University.   We demonstrate the utility of these corpora for studying characteristics of the Voynich script and language, with an analysis of conditional character entropy in Voynichese. We discuss the interaction between character entropy and language, script size and type, glyph compositionality, scribal conventions and abbreviations, positional character variants, and bigram frequency.   This analysis characterizes the interaction between script compositionality, character size, and predictability. We show that substantial manipulations of glyph composition are not sufficient to align conditional entropy levels with natural languages. The unusually predictable nature of the Voynichese script is not attributable to a particular script or transcription system, underlying language, or substitution cipher. Voynichese is distinct from every comparison text in our corpora because character placement is highly constrained within the word, and this may indicate the loss of phonemic distinctions from the underlying language.",
+      "relevance": "Establishes cross-linguistic conditional character entropy (H2) benchmarks across 294 modern and 18 historical texts, controlling for inventory size, script type, and glyph compositionality — essential calibration for Linear A syllabogram entropy."
+    },
+    {
+      "id": "2608.02999v1",
+      "title": "On the Non-Specificity of Statistical Measures Used in Script Decipherment",
+      "authors": [
+        "Nikhil Raghavendra"
+      ],
+      "published": "2026-08-04T01:33:02Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2608.02999v1",
+      "pdf_url": "https://arxiv.org/pdf/2608.02999v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "methodological_audits_and_null_models",
+      "summary": "Statistical regularities are routinely offered as evidence that undeciphered sign systems encode language; the Indus script debate is the canonical example. Any such inference rests on specificity: the reported outcome must be unusual among plausible structured non-languages. We test that premise constructively with SIGIL, a purpose-built generative emblem system whose 3,000-text core corpus carries explicit compositional meanings although no sign has a phonological value. A literature registry compiled in advance of evaluation records 54 methods and admits a method to exact scoring when both the published Indus outcome and a source-defined decision rule can be reproduced. SIGIL receives the same category as the Indus corpus on every criterion scored this way, across repetition, directional-asymmetry, and lexical-distribution tests. Declared reconstructions of entropy, frequency, positional, predictive, classifier, and network measures reproduce the familiar Indus-like signatures as well. A sequential decipherment stress test then reaches high dictionary coverage for English, Sanskrit, and Tamil on the same corpus, while grouped held-out declines and unstable keys reveal how little that coverage identifies. The construction does not decide what the Indus signs encode: it shows that the evaluated measures detect organization without being specific to language, and therefore cannot, on their own, establish encoded speech.",
+      "relevance": "Critical 2026 methodological audit showing that standard entropy, directional-asymmetry, network, and dictionary-coverage measures can be non-specific; mandates grouped held-out validation and structured non-linguistic null baselines in our pipeline."
+    },
+    {
+      "id": "2610.34499v2",
+      "title": "Can Statistics Tell Whether an Undeciphered Text Is Language? Calibrated Tests on the Voynich Manuscript",
+      "authors": [
+        "Xin Zhang",
+        "Victor S. Sheng"
+      ],
+      "published": "2026-10-25T18:55:32Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2610.34499v2",
+      "pdf_url": "https://arxiv.org/pdf/2610.34499v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "methodological_audits_and_null_models",
+      "summary": "Statistics are often the only evidence of whether a text in an unread script records a language, but meaningless text shares many of them. A test means little until it is run on texts whose answer is known. We build such tests and apply them to the Voynich manuscript, whose text may be meaningless copying or a language hidden by a cipher. We write both accounts as programs, fit them with the same search budget and check them on held-out statistics. The copying process of Timm and Schinner predicts these statistics better than any cipher with one key, but ciphers with two keys, or that encode only the word classes of a real text, do equally well. A trace of language that needs no decipherment says more. In 28 texts in 16 natural languages the same word pairs keep sharing a line, and the manuscript shows this at half the strength of the weakest. Word codes fall to this level only with heavy miscopying or a plaintext whose word pairs recur weakly, such as abbreviated Latin. Solvers that read enciphered controls find nothing readable in the manuscript under letter ciphers, word codes or codes with one word per letter or syllable. One cipher remains, a nomenclator with two keys, which writes frequent words whole and spells the rest, and whose scribe miscopies more than half of the words. Our tests exclude it in all languages but Arabic and Hebrew. Planted messages show that a short message could still hide.",
+      "relevance": "Demonstrates calibrated statistical testing against known-answer language and non-language controls (28 texts in 16 languages) using held-out statistics and line-level word-pair recurrence."
+    },
+    {
+      "id": "2607.00185v2",
+      "title": "Structural Pattern Mining in Inka Khipus: An Audit of Clustering and Provenance Classification in the Open Khipu Repository",
+      "authors": [
+        "Maria Contreras"
+      ],
+      "published": "2026-06-30T21:06:38Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2607.00185v2",
+      "pdf_url": "https://arxiv.org/pdf/2607.00185v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "methodological_audits_and_null_models",
+      "summary": "Khipus -- knotted cord devices -- were the primary recording medium of the Inka Empire (c. 1400-1532 CE), yet their system remains undeciphered. We audit what unsupervised and supervised learning can say about them, using the Open Khipu Repository (OKR v2.1.0; 619 khipus, 27 structural features). UMAP and HDBSCAN yield three clusters (17/159/443; silhouette 0.82 in the embedding but 0.06 in feature space), and a provenance classifier reaches a weighted F1 of 0.46 under stratified cross-validation. Both track how khipus were recorded rather than how they were made. Cord-level twist coding splits the clusters into three regimes (blank, unspecified/Z, S), and a depth-two tree on documentation indicators predicts cluster membership (accuracy 0.914 against a 0.716 majority baseline). In feature space, a permutation null is not rejected on the full corpus (p = 0.949), after removing empty records (n = 612, p = 0.823), or on a clean subset (n = 430, p = 0.926). The only rejection occurs in an intermediate two-cluster subset (n = 467, p = 0.009; not significant in UMAP space, p = 0.103), and it disappears when 37 records uploaded under one OKR contributor account are removed. All 18 Inka Late Horizon labels belong to one museum and one cataloger prefix; 14 of them are empty or knotless records, and a classifier on structural features recovers exactly those 14 (F1 = 0.82), so the label cannot be evaluated as an imperial signature. A recount of the recto/verso pattern of six Santa Valley khipus from the same transcriptions reproduces the pattern reported by Medrano and Urton (2018), but is not independent evidence. We release exclusion lists, null-model tables and code, and argue that structural claims about khipus need explicit controls for missingness and record provenance.",
+      "relevance": "Audits unsupervised clustering (UMAP/HDBSCAN) and provenance classification on an undeciphered recording system (Inka khipus), showing how embedding silhouettes inflate structure and requiring permutation null tests and edition/provenance artifact controls."
+    },
+    {
+      "id": "2612.17262v1",
+      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+      "authors": [
+        "Per E. Kummervold"
+      ],
+      "published": "2026-12-10T18:34:50Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2612.17262v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17262v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "methodological_audits_and_null_models",
+      "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although five scribal hands and two statistical dialects have been distinguished, computational analyses remain divided because word-frequency scaling and character entropies resemble natural language whereas decipherments fail. Here, an analysis of a locked single-codex partition leaving 125 of 226 indexed pages (55.3%) unopened shows that the script reduces to eleven functional sign classes governed by a shared two-dimensional transition graph, yet its scribes systematically overwrite the remaining word-distinguishing slots to satisfy physical page layout. Unsupervised distributional clustering retains 91.9% of within-word spelling predictability at eleven classes (88.1% blind test), and a 24-link planar topology accounts for 98.3% of recurring vocabulary on unseen validation pages (97.8% blind test), unifying all five scribes along one routing gradient (P = 2.2 x 10^-9). Across page-top headroom, wrapped right margins (38.5-fold enrichment versus 0.97-fold across 108,836 medieval Latin manuscript words), vertically alternating left margins and pre-drawn illustration outlines, scribes alter or truncate load-bearing word positions without contextual recoverability, and word-boundary memory resets across every line break in all five hands. These findings indicate rule-governed visual composition rather than conservation of an encoded linguistic text.",
+      "relevance": "Illustrates rigorous locked blind-test partitioning and unsupervised distributional sign-class clustering with transition-graph modeling on an undeciphered corpus."
+    },
+    {
+      "id": "1910.06262v1",
+      "title": "Restoring ancient text using deep learning: a case study on Greek epigraphy",
+      "authors": [
+        "Yannis Assael",
+        "Thea Sommerschield",
+        "Jonathan Prag"
+      ],
+      "published": "2019-10-14T16:43:00Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/1910.06262v1",
+      "pdf_url": "https://arxiv.org/pdf/1910.06262v1",
+      "doi": null,
+      "journal_ref": "Empirical Methods in Natural Language Processing (EMNLP) 2019",
+      "theme": "epigraphic_restoration_and_ai",
+      "summary": "Ancient history relies on disciplines such as epigraphy, the study of ancient inscribed texts, for evidence of the recorded past. However, these texts, \"inscriptions\", are often damaged over the centuries, and illegible parts of the text must be restored by specialists, known as epigraphists. This work presents Pythia, the first ancient text restoration model that recovers missing characters from a damaged text input using deep neural networks. Its architecture is carefully designed to handle long-term context information, and deal efficiently with missing or corrupted character and word representations. To train it, we wrote a non-trivial pipeline to convert PHI, the largest digital corpus of ancient Greek inscriptions, to machine actionable text, which we call PHI-ML. On PHI-ML, Pythia's predictions achieve a 30.1% character error rate, compared to the 57.3% of human epigraphists. Moreover, in 73.5% of cases the ground-truth sequence was among the Top-20 hypotheses of Pythia, which effectively demonstrates the impact of this assistive method on the field of digital epigraphy, and sets the state-of-the-art in ancient text restoration.",
+      "relevance": "Introduces Pythia, a deep neural character/word restoration model for damaged ancient Greek inscriptions (PHI-ML); provides an architectural blueprint for restoring lacunae in fragmentary Linear A tablets."
+    },
+    {
+      "id": "2012.15229v2",
+      "title": "Can Sequence-to-Sequence Models Crack Substitution Ciphers?",
+      "authors": [
+        "Nada Aldarrab",
+        "Jonathan May"
+      ],
+      "published": "2020-12-30T17:16:33Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2012.15229v2",
+      "pdf_url": "https://arxiv.org/pdf/2012.15229v2",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "epigraphic_restoration_and_ai",
+      "summary": "Decipherment of historical ciphers is a challenging problem. The language of the target plaintext might be unknown, and ciphertext can have a lot of noise. State-of-the-art decipherment methods use beam search and a neural language model to score candidate plaintext hypotheses for a given cipher, assuming the plaintext language is known. We propose an end-to-end multilingual model for solving simple substitution ciphers. We test our model on synthetic and real historical ciphers and show that our proposed method can decipher text without explicit language identification while still being robust to noise.",
+      "relevance": "Shows end-to-end multilingual seq2seq models can solve noisy substitution ciphers without explicit target-language identification, informing noise-tolerant sign-value hypothesis testing."
+    },
+    {
+      "id": "2501.17785v1",
+      "title": "Reasoning Over the Glyphs: Evaluation of LLM's Decipherment of Rare Scripts",
+      "authors": [
+        "Yu-Fei Shih",
+        "Zheng-Lin Lin",
+        "Shu-Kai Hsieh"
+      ],
+      "published": "2025-01-29T17:24:19Z",
+      "primary_category": "cs.CL",
+      "url": "https://arxiv.org/abs/2501.17785v1",
+      "pdf_url": "https://arxiv.org/pdf/2501.17785v1",
+      "doi": null,
+      "journal_ref": null,
+      "theme": "epigraphic_restoration_and_ai",
+      "summary": "We explore the capabilities of LVLMs and LLMs in deciphering rare scripts not encoded in Unicode. We introduce a novel approach to construct a multimodal dataset of linguistic puzzles involving such scripts, utilizing a tokenization method for language glyphs. Our methods include the Picture Method for LVLMs and the Description Method for LLMs, enabling these models to tackle these challenges. We conduct experiments using prominent models, GPT-4o, Gemini, and Claude 3.5 Sonnet, on linguistic puzzles. Our findings reveal the strengths and limitations of current AI methods in linguistic decipherment, highlighting the impact of Unicode encoding on model performance and the challenges of modeling visual language tokens through descriptions. Our study advances understanding of AI's potential in linguistic decipherment and underscores the need for further research.",
+      "relevance": "Evaluates LLMs/LVLMs on rare non-Unicode script decipherment puzzles, documenting both glyph tokenization pitfalls and description-vs-visual tradeoffs relevant to Linear A sign inventories."
+    },
+    {
+      "id": "2607.17849v1",
+      "title": "AlphaOracle: Oracle bone script decipherment via human-workflow-inspired deep learning",
+      "authors": [
+        "Yuliang Liu",
+        "Haisu Guan",
+        "Pengjie Wang",
+        "Xinyu Wang",
+        "Jinpeng Wan",
+        "Kaile Zhang",
+        "Handong Zheng",
+        "Xingchen Liu",
+        "Zhebin Kuang",
+        "Huanxin Yang",
+        "Bang Li",
+        "Yongge Liu",
+        "Lianwen Jin",
+        "Xiang Bai"
+      ],
+      "published": "2026-07-20T11:46:00Z",
+      "primary_category": "cs.HC",
+      "url": "https://arxiv.org/abs/2607.17849v1",
+      "pdf_url": "https://arxiv.org/pdf/2607.17849v1",
+      "doi": "10.1016/j.xinn.2026.101462",
+      "journal_ref": "The Innovation 7(11), 101462, 2026",
+      "theme": "epigraphic_restoration_and_ai",
+      "summary": "Approximately 3,000 of the 4,500 oracle bone script (OBS) characters remain undeciphered due to fragmentary inscriptions and sparse evidence. Current AI approaches fail to replicate expert workflows that integrate form analysis, contextual semantics, and philological reasoning. We introduce AlphaOracle, a human-workflow-inspired framework that systematizes OBS decipherment using the largest digitized corpus to date. Its multi-stage pipeline comprises: (i) rubbing parsing; (ii) radical-based morphological analysis with diachronic modeling; (iii) contextual retrieval with semantic alignment; and (iv) philological validation against classical sources. Each stage generates explicit, confidence-weighted evidence chains, culminating in interpretable reports for scholarly verification. Across multiple test characters, AlphaOracle's readings strongly agreed with expert interpretations. In a study of 86 domain specialists, it reduced analysis time by 64% and 79% of participants rated it highly useful. Notably, AlphaOracle resolves the character \"Lao\" as a toponymic or clan designation, offering concrete revisions to Shang administrative and social interpretations. These results suggest that computational methods aligned with philological practice can facilitate OBS research and provide a conceptual reference for studies of other undeciphered scripts.",
+      "relevance": "Proposes human-workflow-inspired multi-stage decipherment (morphological decomposition, contextual retrieval, philological validation with confidence-weighted evidence chains) — a model for transparent, falsifiable Linear A computational tooling."
+    }
+  ]
+}
