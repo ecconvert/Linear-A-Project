@@ -8,6 +8,8 @@ See [the Appendix B experiment](appendix-b-experiment.md) for investigator and r
 
 For a tablet you can inspect directly, see [HT 118 and its 3D viewer](ht118-control.md). It shows why two interleaved lists cannot be treated as one, and why better grouping does not erase a written mismatch.
 
+The [PH 1 crosswalk](ph1-crosswalk.md) shows how a museum and edition record can fill a missing object findspot without overwriting separate face readings.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.
