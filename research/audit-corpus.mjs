@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
-function audit(corpus) {
+export function audit(corpus, policy) {
+  if (!Array.isArray(policy?.groupTogether) || !Array.isArray(policy?.excludePendingReview))
+    throw new Error("Invalid split policy");
   const ids = Object.keys(corpus);
   const parent = new Map();
   const root = id => {
@@ -34,11 +36,37 @@ function audit(corpus) {
     if (row.sources.includes("sigla")) siglaRows++;
     if (row.conflicts && Object.keys(row.conflicts).length) conflictRows++;
   }
+  const preliminarySplitGroups = new Set(ids.map(root)).size;
+  const reviewFamily = family => {
+    if (!Array.isArray(family.ids) || family.ids.length < 2 ||
+        new Set(family.ids).size !== family.ids.length)
+      throw new Error("Invalid split family: " + JSON.stringify(family));
+    for (const id of family.ids) {
+      if (!Object.hasOwn(corpus, id)) throw new Error("Unknown split record: " + id);
+    }
+  };
+  let newlyConnectedFamilies = 0;
+  for (const family of policy.groupTogether) {
+    reviewFamily(family);
+    if (!family.relation || !family.sources?.length) throw new Error("Unsourced split family");
+    if (new Set(family.ids.map(root)).size > 1) newlyConnectedFamilies++;
+    for (const id of family.ids.slice(1)) join(family.ids[0], id);
+  }
+  // Quarantine entire connected components, not just the listed witnesses.
+  const excluded = new Set();
+  for (const family of policy.excludePendingReview) {
+    reviewFamily(family);
+    for (const id of family.ids) excluded.add(root(id));
+  }
   return {
     rows: ids.length, faceRows, namedParentGroups: aliases.size,
     parentIdsAlsoRecords: [...aliases].filter(id => Object.hasOwn(corpus, id)).length,
     joinRows, danglingJoinMembers, siglaRows, conflictRows,
-    preliminarySplitGroups: new Set(ids.map(root)).size,
+    preliminarySplitGroups,
+    reviewedSplitGroups: new Set(ids.map(root)).size,
+    newlyConnectedFamilies,
+    quarantinedRows: ids.filter(id => excluded.has(root(id))).sort(),
+    reviewedFamiliesTogether: policy.groupTogether.every(family => new Set(family.ids.map(root)).size === 1),
     ht9FacesTogether: Object.hasOwn(corpus, "HT 9a") &&
       Object.hasOwn(corpus, "HT 9b") && root("HT 9a") === root("HT 9b")
   };
@@ -47,4 +75,11 @@ if (process.argv.length !== 3) {
   console.error("Usage: node research/audit-corpus.mjs <corpus.json>");
   process.exit(2);
 }
-console.log(JSON.stringify(audit(JSON.parse(readFileSync(process.argv[2], "utf8"))), null, 2));
+const policy = JSON.parse(readFileSync(new URL("./split-policy.json", import.meta.url), "utf8"));
+const result = audit(JSON.parse(readFileSync(process.argv[2], "utf8")), policy);
+console.log(JSON.stringify(result, null, 2));
+const expected = JSON.parse(readFileSync(new URL("./coverage.json", import.meta.url), "utf8"));
+if (JSON.stringify(result) !== JSON.stringify(expected)) {
+  console.error("Corpus audit disagrees with the pinned snapshot; review the input and split policy.");
+  process.exitCode = 1;
+}

@@ -1,0 +1,69 @@
+{
+  "groupTogether": [
+    {
+      "ids": [
+        "HT 123a",
+        "HT 123b",
+        "HT 123+124a",
+        "HT 123+124b"
+      ],
+      "relation": "overlapping-transcriptions",
+      "sources": [
+        "https://sigla.phis.me/document/HT%20123a/",
+        "https://lineara.eu/words/ki-ta-i/"
+      ],
+      "note": "GORILA I p. 210; overlapping ordered readings on both faces. This grouping does not adjudicate the siglum or signs."
+    },
+    {
+      "ids": [
+        "KH 68",
+        "KH 68+71"
+      ],
+      "relation": "reported-fragment-join",
+      "sources": [
+        "https://discovery.ucl.ac.uk/id/eprint/10098748/1/out.pdf#page=152",
+        "https://lineara.eu/sites/khania/"
+      ],
+      "note": "Conservative split grouping; the mirror flags uncertainty about the joined siglum."
+    },
+    {
+      "ids": [
+        "KH 79",
+        "KH 79+89"
+      ],
+      "relation": "published-fragment-join",
+      "sources": [
+        "https://sigla.phis.me/document/KH%2079%2B89/"
+      ],
+      "note": "The short witness's final AB03–AB01 sequence occurs in the joined witness; not a new collation."
+    },
+    {
+      "ids": [
+        "SKO Zc 1",
+        "SKO Zc 2"
+      ],
+      "relation": "shared-inscribed-support",
+      "sources": [
+        "https://lineara.eu/documents/SKO-Zc-2/"
+      ],
+      "note": "RILA-S1 inventory Sko 187; overlap of the digital transcriptions remains unresolved."
+    }
+  ],
+  "excludePendingReview": [
+    {
+      "ids": [
+        "HT Wa 1733",
+        "HT Wa 1845+1733"
+      ],
+      "note": "Review against GORILA II p. 58 and V p. 14 before assigning a relation."
+    },
+    {
+      "ids": [
+        "HT Zd 156",
+        "HT Zd 157",
+        "HT Zd 157+156"
+      ],
+      "note": "Verify how the plaster-graffiti reconstruction relates to the separate editions."
+    }
+  ]
+}
