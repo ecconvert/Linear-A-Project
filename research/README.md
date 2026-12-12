@@ -6,6 +6,8 @@ Start with [the source manifest](sources.tsv), [coverage audit](coverage.json), 
 
 See [the Appendix B experiment](appendix-b-experiment.md) for investigator and reviewer prompts and the first falsification run. Strict screening yields nine rows from Hagia Triada (eight parent keys); only the development example HT 88 separates the two rules. This is not a cross-site or held-out result.
 
+For a tablet you can inspect directly, see [HT 118 and its 3D viewer](ht118-control.md). It shows why two interleaved lists cannot be treated as one, and why better grouping does not erase a written mismatch.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.

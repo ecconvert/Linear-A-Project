@@ -5,3 +5,5 @@ rila_s1_count	https://www.cnr.it/en/news/13529	2025 announcement	1534 inscriptio
 sigla	https://sigla.phis.me/about.html	consulted 2026-12-12	palaeographic witness by Salgarella and Castellan, derived data CC BY-NC-SA 4.0
 mirror_web	https://lineara.eu/about/	2026-12-02 web build	discovery and comparison, not independent witness
 mirror_json	https://github.com/Navarre-AI/linear-a/blob/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corpus.json	f787aebaefc328be5ae04bc4f53a538a5e7530b4	pinned machine input, mixed CC BY 4.0 and CC BY-NC-SA 4.0, upstream only
+inscribe_ht118	https://www.inscribercproject.com/Clay_tablet_HT_118.php	HT 118; inventory 83734; GORILA I pp. 200–201	artifact locator and edition-based transcription; link only, no model or image copied
+paito_ht118	https://www.paitoproject.it/tavolette/	HT 118 in Haghia Triada tablet catalogue	published segmentation/interpretation; link only
