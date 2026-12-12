@@ -10,6 +10,8 @@ For a tablet you can inspect directly, see [HT 118 and its 3D viewer](ht118-cont
 
 The [PH 1 crosswalk](ph1-crosswalk.md) shows how a museum and edition record can fill a missing object findspot without overwriting separate face readings.
 
+For the first [evidence-labeled English reading](ht85-english-reading.md), start with HT 85. It shows which parts can be rendered now and which proposed meanings still need a test.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.
