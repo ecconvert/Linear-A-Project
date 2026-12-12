@@ -4,7 +4,7 @@ Goal: inventory published Linear A inscriptions, preserve editorial uncertainty,
 
 Start with [the source manifest](sources.tsv), [coverage audit](coverage.json), [HT 9 control](ht9-control.md), and [masked-test protocol](masked-test.md). The upstream JSON is linked, not redistributed. No copyrighted plates, tracings, private data or raw research transcripts are included.
 
-See [the Appendix B experiment](appendix-b-experiment.md) for investigator and reviewer prompts and the first falsification run.
+See [the Appendix B experiment](appendix-b-experiment.md) for investigator and reviewer prompts and the first falsification run. Strict screening yields nine rows from Hagia Triada (eight parent keys); only the development example HT 88 separates the two rules. This is not a cross-site or held-out result.
 
 ## Reproduce the inventory audit
 
