@@ -1,0 +1,1885 @@
+{
+  "undeciphered_signs": {
+    "n_undeciphered_attested": 3,
+    "inferences": [
+      {
+        "id": "AB118",
+        "sign": "*118",
+        "corpus_count": 1,
+        "attested_words": [
+          "DA-SI-*118"
+        ],
+        "minimal_pair_substitutions": [],
+        "top_distributional_neighbors": [
+          {
+            "sign": "RU",
+            "cosine_similarity": 0.4822,
+            "consonant": "r",
+            "vowel": "u",
+            "corpus_count": 29
+          },
+          {
+            "sign": "DI",
+            "cosine_similarity": 0.192,
+            "consonant": "d",
+            "vowel": "i",
+            "corpus_count": 16
+          },
+          {
+            "sign": "RO",
+            "cosine_similarity": 0.1424,
+            "consonant": "r",
+            "vowel": "o",
+            "corpus_count": 32
+          },
+          {
+            "sign": "ME",
+            "cosine_similarity": 0.1301,
+            "consonant": "m",
+            "vowel": "e",
+            "corpus_count": 14
+          },
+          {
+            "sign": "JU",
+            "cosine_similarity": 0.1286,
+            "consonant": "j",
+            "vowel": "u",
+            "corpus_count": 2
+          },
+          {
+            "sign": "E",
+            "cosine_similarity": 0.1226,
+            "consonant": null,
+            "vowel": "e",
+            "corpus_count": 1
+          }
+        ],
+        "neighbor_vowel_votes": {
+          "u": 0.6108,
+          "o": 0.2616,
+          "e": 0.2527,
+          "i": 0.192,
+          "a": 0.1036
+        },
+        "neighbor_consonant_votes": {
+          "r": 0.6246,
+          "d": 0.192,
+          "m": 0.1301,
+          "j": 0.1286,
+          "n": 0.1192
+        },
+        "bayesian_vowel_model": {
+          "observed_left_vowels": {
+            "i": 1
+          },
+          "observed_right_vowels": {},
+          "vowel_posteriors": {
+            "a": 0.5896,
+            "e": 0.0656,
+            "i": 0.1557,
+            "o": 0.0127,
+            "u": 0.1765
+          },
+          "predicted_vowel": "a"
+        }
+      },
+      {
+        "id": "A301",
+        "sign": "*301",
+        "corpus_count": 13,
+        "attested_words": [
+          "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+          "A-TA-I-*301-DE-KA",
+          "A-TA-I-*301-WA-E",
+          "A-TA-I-*301-WA-JA",
+          "TA-NA-I-*301-U-TI-NU"
+        ],
+        "minimal_pair_substitutions": [
+          {
+            "type": "frame_alignment",
+            "target_word": "TA-NA-I-*301-U-TI-NU",
+            "parallel_word": "TA-NA-RA-TE-U-TI-NU",
+            "target_segment": "I-*301",
+            "aligned_segment": "RA-TE",
+            "shared_prefix": "TA-NA",
+            "shared_suffix": "U-TI-NU"
+          }
+        ],
+        "top_distributional_neighbors": [
+          {
+            "sign": "RA2",
+            "cosine_similarity": 0.4186,
+            "consonant": "r",
+            "vowel": "a",
+            "corpus_count": 14
+          },
+          {
+            "sign": "PI",
+            "cosine_similarity": 0.219,
+            "consonant": "p",
+            "vowel": "i",
+            "corpus_count": 14
+          },
+          {
+            "sign": "KI",
+            "cosine_similarity": 0.2026,
+            "consonant": "k",
+            "vowel": "i",
+            "corpus_count": 19
+          },
+          {
+            "sign": "DI",
+            "cosine_similarity": 0.1911,
+            "consonant": "d",
+            "vowel": "i",
+            "corpus_count": 16
+          },
+          {
+            "sign": "TO",
+            "cosine_similarity": 0.1833,
+            "consonant": "t",
+            "vowel": "o",
+            "corpus_count": 4
+          },
+          {
+            "sign": "I",
+            "cosine_similarity": 0.1237,
+            "consonant": null,
+            "vowel": "i",
+            "corpus_count": 38
+          }
+        ],
+        "neighbor_vowel_votes": {
+          "i": 0.7364,
+          "a": 0.5315,
+          "o": 0.1833,
+          "u": 0.1161
+        },
+        "neighbor_consonant_votes": {
+          "r": 0.4186,
+          "d": 0.304,
+          "p": 0.219,
+          "k": 0.2026,
+          "t": 0.1833
+        },
+        "bayesian_vowel_model": {
+          "observed_left_vowels": {
+            "i": 13
+          },
+          "observed_right_vowels": {
+            "a": 8,
+            "u": 3,
+            "e": 1,
+            "i": 1
+          },
+          "vowel_posteriors": {
+            "a": 0.9994,
+            "e": 0.0,
+            "i": 0.0004,
+            "o": 0.0,
+            "u": 0.0002
+          },
+          "predicted_vowel": "a"
+        }
+      },
+      {
+        "id": "A314",
+        "sign": "*314",
+        "corpus_count": 1,
+        "attested_words": [
+          "DU-*314-RE"
+        ],
+        "minimal_pair_substitutions": [
+          {
+            "type": "exact_1_to_1",
+            "target_word": "DU-*314-RE",
+            "parallel_word": "DU-PU2-RE",
+            "position": 1,
+            "aligned_segment": "PU2",
+            "shared_prefix": "DU",
+            "shared_suffix": "RE"
+          }
+        ],
+        "top_distributional_neighbors": [
+          {
+            "sign": "PU2",
+            "cosine_similarity": 1.0,
+            "consonant": "p",
+            "vowel": "u",
+            "corpus_count": 2
+          },
+          {
+            "sign": "WI",
+            "cosine_similarity": 0.5355,
+            "consonant": "w",
+            "vowel": "i",
+            "corpus_count": 2
+          },
+          {
+            "sign": "JA",
+            "cosine_similarity": 0.3247,
+            "consonant": "j",
+            "vowel": "a",
+            "corpus_count": 34
+          },
+          {
+            "sign": "NE",
+            "cosine_similarity": 0.2996,
+            "consonant": "n",
+            "vowel": "e",
+            "corpus_count": 4
+          },
+          {
+            "sign": "DA",
+            "cosine_similarity": 0.2455,
+            "consonant": "d",
+            "vowel": "a",
+            "corpus_count": 42
+          },
+          {
+            "sign": "MA",
+            "cosine_similarity": 0.2049,
+            "consonant": "m",
+            "vowel": "a",
+            "corpus_count": 21
+          }
+        ],
+        "neighbor_vowel_votes": {
+          "u": 1.1404,
+          "a": 0.892,
+          "i": 0.5355,
+          "e": 0.2996
+        },
+        "neighbor_consonant_votes": {
+          "p": 1.0,
+          "w": 0.5355,
+          "j": 0.3247,
+          "n": 0.2996,
+          "d": 0.2455
+        },
+        "bayesian_vowel_model": {
+          "observed_left_vowels": {
+            "u": 1
+          },
+          "observed_right_vowels": {
+            "e": 1
+          },
+          "vowel_posteriors": {
+            "a": 0.657,
+            "e": 0.1174,
+            "i": 0.077,
+            "o": 0.0621,
+            "u": 0.0865
+          },
+          "predicted_vowel": "a"
+        }
+      }
+    ]
+  },
+  "administrative_roles": {
+    "n_accounting_inscriptions": 33,
+    "n_words_analyzed": 30,
+    "role_distribution": {
+      "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)": 15,
+      "COMMODITY_QUALIFIER_OR_HEADER": 7,
+      "TABLET_HEADER / TRANSACTION_OR_PLACE": 4,
+      "TOTAL_KEYWORD (known: 'total')": 1,
+      "DEFICIT_KEYWORD (known: 'deficit / owed')": 1,
+      "TOPONYM (known: Phaistos)": 1,
+      "ADMINISTRATIVE_TERM / PHRASE_COMPONENT": 1
+    },
+    "decoded_words": [
+      {
+        "word": "KU-RO",
+        "count": 25,
+        "sites": [
+          "ARKH",
+          "HT",
+          "KH",
+          "KN",
+          "PH",
+          "TY",
+          "ZA"
+        ],
+        "inferred_role": "TOTAL_KEYWORD (known: 'total')",
+        "confidence": 1.0,
+        "anchor_similarities": {
+          "KU-RO": 1.0,
+          "KI-RO": 0.5774,
+          "PA-I-TO": 0.3333
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0,
+          "near_tablet_end": 1.0
+        },
+        "evidence": [
+          "Established epigraphic anchor in GORILA / Linear A scholarship"
+        ]
+      },
+      {
+        "word": "A-DU",
+        "count": 9,
+        "sites": [
+          "HT",
+          "KN",
+          "PH",
+          "TY",
+          "ZA"
+        ],
+        "inferred_role": "TABLET_HEADER / TRANSACTION_OR_PLACE",
+        "confidence": 0.817,
+        "anchor_similarities": {
+          "KU-RO": 0.4815,
+          "KI-RO": 0.417,
+          "PA-I-TO": 0.9629
+        },
+        "slot_profile": {
+          "tablet_initial": 0.667,
+          "line_initial": 1.0,
+          "before_logogram": 0.778,
+          "before_word": 0.222,
+          "near_tablet_end": 0.222
+        },
+        "evidence": [
+          "Tablet-initial in 67% of occurrences (6/9)",
+          "Directly precedes commodity logogram 78% of the time",
+          "Introduces following entry word 22% of the time"
+        ]
+      },
+      {
+        "word": "KA-PA",
+        "count": 8,
+        "sites": [
+          "HT",
+          "KH",
+          "PH",
+          "ZA"
+        ],
+        "inferred_role": "TABLET_HEADER / TRANSACTION_OR_PLACE",
+        "confidence": 0.75,
+        "anchor_similarities": {
+          "KU-RO": 0.4315,
+          "KI-RO": 0.3322,
+          "PA-I-TO": 0.9589
+        },
+        "slot_profile": {
+          "tablet_initial": 0.5,
+          "line_initial": 1.0,
+          "before_logogram": 1.0,
+          "near_tablet_end": 0.125
+        },
+        "evidence": [
+          "Tablet-initial in 50% of occurrences (4/8)",
+          "Directly precedes commodity logogram 100% of the time"
+        ]
+      },
+      {
+        "word": "SA-RA2",
+        "count": 7,
+        "sites": [
+          "ARKH",
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.8,
+        "anchor_similarities": {
+          "KU-RO": 0.6729,
+          "KI-RO": 0.3885,
+          "PA-I-TO": 0.8412
+        },
+        "slot_profile": {
+          "tablet_initial": 0.286,
+          "line_initial": 1.0,
+          "before_numeral": 0.143,
+          "before_logogram": 0.857,
+          "near_tablet_end": 0.571
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 86% of occurrences"
+        ]
+      },
+      {
+        "word": "SA-RU",
+        "count": 6,
+        "sites": [
+          "HT",
+          "PH",
+          "TY"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.675,
+        "anchor_similarities": {
+          "KU-RO": 0.8724,
+          "KI-RO": 0.6181,
+          "PA-I-TO": 0.6344
+        },
+        "slot_profile": {
+          "line_initial": 0.833,
+          "before_numeral": 0.5,
+          "before_logogram": 0.5,
+          "after_word": 0.167,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 50% of occurrences"
+        ]
+      },
+      {
+        "word": "TA-NA-TI",
+        "count": 6,
+        "sites": [
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.733,
+        "anchor_similarities": {
+          "KU-RO": 0.7647,
+          "KI-RO": 0.6623,
+          "PA-I-TO": 0.6882
+        },
+        "slot_profile": {
+          "tablet_initial": 0.167,
+          "line_initial": 1.0,
+          "before_numeral": 0.667,
+          "before_logogram": 0.333
+        },
+        "evidence": [
+          "Immediately precedes numeral in 67% of occurrences",
+          "Attested across multiple sites: ['HT', 'KH', 'ZA']"
+        ]
+      },
+      {
+        "word": "DA-RE",
+        "count": 5,
+        "sites": [
+          "HT",
+          "PH"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.78,
+        "anchor_similarities": {
+          "KU-RO": 0.9701,
+          "KI-RO": 0.6301,
+          "PA-I-TO": 0.4851
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.8,
+          "before_logogram": 0.2,
+          "near_tablet_end": 0.6
+        },
+        "evidence": [
+          "Immediately precedes numeral in 80% of occurrences",
+          "Attested across multiple sites: ['HT', 'PH']"
+        ]
+      },
+      {
+        "word": "KA",
+        "count": 5,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.8893,
+          "KI-RO": 0.7001,
+          "PA-I-TO": 0.4042
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0,
+          "near_tablet_end": 0.2
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "KU-NI-SU",
+        "count": 5,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.64,
+        "anchor_similarities": {
+          "KU-RO": 0.8321,
+          "KI-RO": 0.6405,
+          "PA-I-TO": 0.6472
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.6,
+          "before_logogram": 0.4,
+          "near_tablet_end": 0.2
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 40% of occurrences"
+        ]
+      },
+      {
+        "word": "PA-JA-RE",
+        "count": 5,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.78,
+        "anchor_similarities": {
+          "KU-RO": 0.9364,
+          "KI-RO": 0.6635,
+          "PA-I-TO": 0.5108
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.8,
+          "before_logogram": 0.2,
+          "near_tablet_end": 0.4
+        },
+        "evidence": [
+          "Immediately precedes numeral in 80% of occurrences",
+          "Attested across multiple sites: ['HT', 'KH']"
+        ]
+      },
+      {
+        "word": "DA-ME",
+        "count": 4,
+        "sites": [
+          "HT",
+          "PH"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.675,
+        "anchor_similarities": {
+          "KU-RO": 0.8616,
+          "KI-RO": 0.6396,
+          "PA-I-TO": 0.6155
+        },
+        "slot_profile": {
+          "line_initial": 0.75,
+          "before_numeral": 0.5,
+          "before_logogram": 0.5,
+          "after_word": 0.25,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 50% of occurrences"
+        ]
+      },
+      {
+        "word": "KI-RO",
+        "count": 4,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "DEFICIT_KEYWORD (known: 'deficit / owed')",
+        "confidence": 1.0,
+        "anchor_similarities": {
+          "KU-RO": 0.5774,
+          "KI-RO": 1.0,
+          "PA-I-TO": 0.2887
+        },
+        "slot_profile": {
+          "line_initial": 0.5,
+          "before_numeral": 0.5,
+          "before_word": 0.5,
+          "after_word": 0.5
+        },
+        "evidence": [
+          "Established epigraphic anchor in GORILA / Linear A scholarship"
+        ]
+      },
+      {
+        "word": "KU-DA",
+        "count": 4,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.762,
+        "anchor_similarities": {
+          "KU-RO": 0.7926,
+          "KI-RO": 0.6864,
+          "PA-I-TO": 0.5661
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.75,
+          "before_logogram": 0.25
+        },
+        "evidence": [
+          "Immediately precedes numeral in 75% of occurrences",
+          "Attested across multiple sites: ['HT', 'KH']"
+        ]
+      },
+      {
+        "word": "DA-KU-NA",
+        "count": 3,
+        "sites": [
+          "HT",
+          "KH",
+          "ZA"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.733,
+        "anchor_similarities": {
+          "KU-RO": 0.8427,
+          "KI-RO": 0.417,
+          "PA-I-TO": 0.6019
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.333,
+          "before_logogram": 0.667,
+          "near_tablet_end": 1.0
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 67% of occurrences"
+        ]
+      },
+      {
+        "word": "DI-DE-RU",
+        "count": 3,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.733,
+        "anchor_similarities": {
+          "KU-RO": 0.9526,
+          "KI-RO": 0.5893,
+          "PA-I-TO": 0.5443
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.667,
+          "before_logogram": 0.333,
+          "near_tablet_end": 0.667
+        },
+        "evidence": [
+          "Immediately precedes numeral in 67% of occurrences"
+        ]
+      },
+      {
+        "word": "KU-PA3-NU",
+        "count": 3,
+        "sites": [
+          "HT",
+          "KH"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.733,
+        "anchor_similarities": {
+          "KU-RO": 0.6963,
+          "KI-RO": 0.7538,
+          "PA-I-TO": 0.6963
+        },
+        "slot_profile": {
+          "tablet_initial": 0.333,
+          "line_initial": 0.667,
+          "before_numeral": 0.667,
+          "before_logogram": 0.333,
+          "after_word": 0.333
+        },
+        "evidence": [
+          "Immediately precedes numeral in 67% of occurrences",
+          "Attested across multiple sites: ['HT', 'KH']"
+        ]
+      },
+      {
+        "word": "MI-NU-TE",
+        "count": 3,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.733,
+        "anchor_similarities": {
+          "KU-RO": 0.8944,
+          "KI-RO": 0.6455,
+          "PA-I-TO": 0.5963
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.667,
+          "before_logogram": 0.333,
+          "near_tablet_end": 0.333
+        },
+        "evidence": [
+          "Immediately precedes numeral in 67% of occurrences"
+        ]
+      },
+      {
+        "word": "PA-I-TO",
+        "count": 3,
+        "sites": [
+          "KN",
+          "PH"
+        ],
+        "inferred_role": "TOPONYM (known: Phaistos)",
+        "confidence": 1.0,
+        "anchor_similarities": {
+          "KU-RO": 0.3333,
+          "KI-RO": 0.2887,
+          "PA-I-TO": 1.0
+        },
+        "slot_profile": {
+          "tablet_initial": 1.0,
+          "line_initial": 1.0,
+          "before_logogram": 1.0
+        },
+        "evidence": [
+          "Established epigraphic anchor in GORILA / Linear A scholarship"
+        ]
+      },
+      {
+        "word": "RE-ZA",
+        "count": 3,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.8165,
+          "KI-RO": 0.7071,
+          "PA-I-TO": 0.4082
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "A-TA-NA-TE",
+        "count": 2,
+        "sites": [
+          "KH",
+          "ZA"
+        ],
+        "inferred_role": "TABLET_HEADER / TRANSACTION_OR_PLACE",
+        "confidence": 0.75,
+        "anchor_similarities": {
+          "KU-RO": 0.5477,
+          "KI-RO": 0.3162,
+          "PA-I-TO": 0.9129
+        },
+        "slot_profile": {
+          "tablet_initial": 0.5,
+          "line_initial": 1.0,
+          "before_logogram": 1.0,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Tablet-initial in 50% of occurrences (1/2)",
+          "Directly precedes commodity logogram 100% of the time"
+        ]
+      },
+      {
+        "word": "DA-RI-DA",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.9623,
+          "KI-RO": 0.6667,
+          "PA-I-TO": 0.3849
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "DA-TA-RA",
+        "count": 2,
+        "sites": [
+          "ARKH",
+          "HT"
+        ],
+        "inferred_role": "TABLET_HEADER / TRANSACTION_OR_PLACE",
+        "confidence": 0.75,
+        "anchor_similarities": {
+          "KU-RO": 0.4364,
+          "KI-RO": 0.5669,
+          "PA-I-TO": 0.8729
+        },
+        "slot_profile": {
+          "tablet_initial": 0.5,
+          "line_initial": 1.0,
+          "before_logogram": 0.5,
+          "before_word": 0.5
+        },
+        "evidence": [
+          "Tablet-initial in 50% of occurrences (1/2)",
+          "Directly precedes commodity logogram 50% of the time",
+          "Introduces following entry word 50% of the time"
+        ]
+      },
+      {
+        "word": "MI-TU",
+        "count": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.675,
+        "anchor_similarities": {
+          "KU-RO": 0.7071,
+          "KI-RO": 0.6124,
+          "PA-I-TO": 0.7071
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.5,
+          "before_logogram": 0.5
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 50% of occurrences"
+        ]
+      },
+      {
+        "word": "QA-RA2-WA",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.8165,
+          "KI-RO": 0.7071,
+          "PA-I-TO": 0.4082
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "QE-RA2-U",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.9623,
+          "KI-RO": 0.6667,
+          "PA-I-TO": 0.3849
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "SA-MA",
+        "count": 2,
+        "sites": [
+          "HT",
+          "ZA"
+        ],
+        "inferred_role": "COMMODITY_QUALIFIER_OR_HEADER",
+        "confidence": 0.675,
+        "anchor_similarities": {
+          "KU-RO": 0.9129,
+          "KI-RO": 0.4743,
+          "PA-I-TO": 0.5477
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 0.5,
+          "before_logogram": 0.5,
+          "near_tablet_end": 1.0
+        },
+        "evidence": [
+          "Immediately precedes a logogram in 50% of occurrences"
+        ]
+      },
+      {
+        "word": "TE",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ADMINISTRATIVE_TERM / PHRASE_COMPONENT",
+        "confidence": 0.5,
+        "anchor_similarities": {
+          "KU-RO": 0.2887,
+          "KI-RO": 0.5,
+          "PA-I-TO": 0.0
+        },
+        "slot_profile": {
+          "line_final": 0.5,
+          "before_numeral": 0.5,
+          "after_logogram": 0.5,
+          "after_word": 0.5
+        },
+        "evidence": [
+          "Mixed syntactic slots (before_word=0%, before_num=50%)"
+        ]
+      },
+      {
+        "word": "TE-KI",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.8165,
+          "KI-RO": 0.7071,
+          "PA-I-TO": 0.4082
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "TE-TU",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.9623,
+          "KI-RO": 0.6667,
+          "PA-I-TO": 0.3849
+        },
+        "slot_profile": {
+          "line_initial": 1.0,
+          "before_numeral": 1.0,
+          "near_tablet_end": 0.5
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      },
+      {
+        "word": "U-SU",
+        "count": 2,
+        "sites": [
+          "HT"
+        ],
+        "inferred_role": "ACCOUNT_ENTRY (PERSONAL_NAME / RECIPIENT / ITEM)",
+        "confidence": 0.85,
+        "anchor_similarities": {
+          "KU-RO": 0.7071,
+          "KI-RO": 0.8165,
+          "PA-I-TO": 0.2357
+        },
+        "slot_profile": {
+          "line_initial": 0.5,
+          "before_numeral": 1.0,
+          "after_word": 0.5
+        },
+        "evidence": [
+          "Immediately precedes numeral in 100% of occurrences"
+        ]
+      }
+    ]
+  },
+  "libation_grammar": {
+    "n_libation_inscriptions": 12,
+    "grammar_slots": [
+      {
+        "slot": "SLOT_1_OPENING_DEDICATION",
+        "total_occurrences": 12,
+        "variants": {
+          "A-TA-I-*301-WA-JA": 7,
+          "TA-NA-I-*301-U-TI-NU": 3,
+          "TA-NA-RA-TE-U-TI-NU": 1,
+          "A-TA-I-*301-WA-E": 1
+        },
+        "internal_structural_evidence": "Clause-initial formulaic opener; alternates prefix A-/JA-/TA-NA- and ending -WA-JA / -WA-E / -DE-KA / -U-TI-NU",
+        "hypothetical_gloss": "Dedicatory verb or offering phrase ('dedicated / offered [this] to...') [HYPOTHETICAL]"
+      },
+      {
+        "slot": "SLOT_2_LOCATIVE_OR_EPITHET",
+        "total_occurrences": 11,
+        "variants": {
+          "JA-DI-KI-TE-TE": 2,
+          "DU-PU2-RE": 2,
+          "A-DI-KI-TE-TE": 2,
+          "JA-DI-KI-TU": 1,
+          "I-DA": 1,
+          "I-NA-I-DA": 1,
+          "DU-*314-RE": 1,
+          "DI-KI-TE": 1
+        },
+        "internal_structural_evidence": "Follows Slot 1; contains Cretan mountain toponyms DI-KI-TE (Mt. Dikte) / I-DA (Mt. Ida) and title DU-PU2-RE",
+        "hypothetical_gloss": "Sanctuary locative / divine epithet ('of/at Mt. Dikte, master/lord?') [PARTIALLY ANCHORED BY TOPONYMS]"
+      },
+      {
+        "slot": "SLOT_3_THEONYM",
+        "total_occurrences": 10,
+        "variants": {
+          "JA-SA-SA-RA-ME": 7,
+          "A-SA-SA-RA-ME": 2,
+          "JA-SA-SA-RA-MA-NA": 1
+        },
+        "internal_structural_evidence": "Core recurring stem SA-SA-RA with prefix alternation JA-/A- and suffix -ME / -MA-NA",
+        "hypothetical_gloss": "Primary Minoan deity name or title ('Lady / Goddess Asasarame') [WIDELY HYPOTHESIZED]"
+      },
+      {
+        "slot": "SLOT_4_RITUAL_CLAUSE_A",
+        "total_occurrences": 10,
+        "variants": {
+          "U-NA-KA-NA-SI": 8,
+          "U-NA-RU-KA-NA-TI": 1,
+          "U-NA-RU-KA-NA-SI": 1
+        },
+        "internal_structural_evidence": "Recurring clause U-NA-KA-NA-SI with infixed/extended variant U-NA-RU-KA-NA-TI (-SI / -TI alternation)",
+        "hypothetical_gloss": "Ritual action, benediction, or dative-plural recipient clause [HYPOTHETICAL]"
+      },
+      {
+        "slot": "SLOT_5_RITUAL_CLAUSE_B",
+        "total_occurrences": 10,
+        "variants": {
+          "I-PI-NA-MA": 8,
+          "I-PI-NA-MI-NA": 2
+        },
+        "internal_structural_evidence": "Tightly coupled with Slot 4 & 6; alternates I-PI-NA-MA / I-PI-NA-MI-NA (-MA / -MI-NA)",
+        "hypothetical_gloss": "Paired ritual verb or votive object/blessing [HYPOTHETICAL]"
+      },
+      {
+        "slot": "SLOT_6_CLOSING_FORMULA",
+        "total_occurrences": 10,
+        "variants": {
+          "SI-RU-TE": 10
+        },
+        "internal_structural_evidence": "Invariant clause-final word across 10/12 libation vessels (0 morphological variation in corpus)",
+        "hypothetical_gloss": "Closing ritual verb, imperative, or benediction ('for well-being / accept / amen-like closer') [HYPOTHETICAL]"
+      }
+    ],
+    "paradigmatic_alternations": [
+      {
+        "phenomenon": "Initial A- / JA- alternation",
+        "examples": [
+          "A-SA-SA-RA-ME ~ JA-SA-SA-RA-ME",
+          "A-DI-KI-TE-TE ~ JA-DI-KI-TE-TE"
+        ],
+        "structural_note": "Glide epenthesis or prefixing particle (j-glide before a- or grammatical prefix)"
+      },
+      {
+        "phenomenon": "Final -JA / -E alternation (Slot 1)",
+        "examples": [
+          "A-TA-I-*301-WA-JA ~ A-TA-I-*301-WA-E"
+        ],
+        "structural_note": "Inflectional ending contrast (e.g., case, number, or verb tense/person)"
+      },
+      {
+        "phenomenon": "Final -TE / -TU alternation (Slot 2 toponym)",
+        "examples": [
+          "JA-DI-KI-TE-TE ~ JA-DI-KI-TU"
+        ],
+        "structural_note": "Case or derivational suffix on the toponym stem DI-KI-T- (Mt. Dikte)"
+      },
+      {
+        "phenomenon": "Final -MA / -MI-NA alternation (Slot 5)",
+        "examples": [
+          "I-PI-NA-MA ~ I-PI-NA-MI-NA"
+        ],
+        "structural_note": "Suffixal extension (-NA) accompanied by stem vowel shift (-MA -> -MI-)"
+      },
+      {
+        "phenomenon": "Slot 2 sign substitution *314 ~ PU2",
+        "examples": [
+          "DU-*314-RE (KO Za 1) ~ DU-PU2-RE (PK Za 8, PK Za 15)"
+        ],
+        "structural_note": "Direct minimal-pair substitution suggesting *314 shares phonetic/allographic value with PU2"
+      }
+    ],
+    "parsed_inscriptions": [
+      {
+        "id": "IO Za 2",
+        "site": "IO",
+        "site_name": "Mount Iouktas",
+        "n_words": 8,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA",
+            "TA-NA-RA-TE-U-TI-NU"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "JA-DI-KI-TU",
+            "I-DA"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "IO Za 6",
+        "site": "IO",
+        "site_name": "Mount Iouktas",
+        "n_words": 6,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "TA-NA-I-*301-U-TI-NU"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "I-NA-I-DA"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "PK Za 8",
+        "site": "PK",
+        "site_name": "Palaikastro (Petsophas)",
+        "n_words": 6,
+        "slots": {
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "JA-DI-KI-TE-TE",
+            "DU-PU2-RE"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "PK Za 11",
+        "site": "PK",
+        "site_name": "Palaikastro (Petsophas)",
+        "n_words": 10,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-E"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "A-DI-KI-TE-TE"
+          ],
+          "SLOT_3_THEONYM": [
+            "A-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-RU-KA-NA-TI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MI-NA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": [
+          "DA",
+          "PI-TE-RI",
+          "A-KA-O-NE",
+          "I-NA-JA-PA-QA"
+        ]
+      },
+      {
+        "id": "PK Za 12",
+        "site": "PK",
+        "site_name": "Palaikastro (Petsophas)",
+        "n_words": 6,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "A-DI-KI-TE-TE"
+          ],
+          "SLOT_3_THEONYM": [
+            "A-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-RU-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MI-NA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "PK Za 15",
+        "site": "PK",
+        "site_name": "Palaikastro (Petsophas)",
+        "n_words": 6,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "JA-DI-KI-TE-TE",
+            "DU-PU2-RE"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "TL Za 1",
+        "site": "TL",
+        "site_name": "Troullos (Archanes)",
+        "n_words": 6,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": [
+          "O-SU-QA-RE"
+        ]
+      },
+      {
+        "id": "SY Za 2",
+        "site": "SY",
+        "site_name": "Kato Syme",
+        "n_words": 4,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ]
+        },
+        "other_words": [
+          "JA-SU-MA-TU-RE",
+          "A-JA"
+        ]
+      },
+      {
+        "id": "KO Za 1",
+        "site": "KO",
+        "site_name": "Mount Kophinas",
+        "n_words": 8,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "DU-*314-RE"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": [
+          "TU-RU-SA",
+          "I-DA-A",
+          "TU-RU-SA"
+        ]
+      },
+      {
+        "id": "PS Za 2",
+        "site": "PS",
+        "site_name": "Psychro Cave",
+        "n_words": 5,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "TA-NA-I-*301-U-TI-NU"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ],
+          "SLOT_2_LOCATIVE_OR_EPITHET": [
+            "DI-KI-TE"
+          ]
+        },
+        "other_words": []
+      },
+      {
+        "id": "KN Za 10",
+        "site": "KN",
+        "site_name": "Knossos",
+        "n_words": 5,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "TA-NA-I-*301-U-TI-NU"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-MA-NA"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ]
+        },
+        "other_words": [
+          "DA-WA-NO",
+          "I-JA"
+        ]
+      },
+      {
+        "id": "AP Za 2",
+        "site": "AP",
+        "site_name": "Apodoulou",
+        "n_words": 5,
+        "slots": {
+          "SLOT_1_OPENING_DEDICATION": [
+            "A-TA-I-*301-WA-JA"
+          ],
+          "SLOT_3_THEONYM": [
+            "JA-SA-SA-RA-ME"
+          ],
+          "SLOT_4_RITUAL_CLAUSE_A": [
+            "U-NA-KA-NA-SI"
+          ],
+          "SLOT_5_RITUAL_CLAUSE_B": [
+            "I-PI-NA-MA"
+          ],
+          "SLOT_6_CLOSING_FORMULA": [
+            "SI-RU-TE"
+          ]
+        },
+        "other_words": []
+      }
+    ]
+  },
+  "language_family_test": {
+    "n_anchors": 8,
+    "n_permutations": 500,
+    "seed": 42,
+    "typological_profile": {
+      "vowel_shares": {
+        "a": 0.4674,
+        "i": 0.1821,
+        "u": 0.1798,
+        "e": 0.1214,
+        "o": 0.0493
+      },
+      "a_i_u_combined_share": 0.8293,
+      "e_o_combined_share": 0.1707,
+      "note": "Linear A strongly favors a/i/u over e/o (especially low o-series), which typologically resembles 3-vowel Semitic/Hurrian/Anatolian inventories more than 5-vowel Mycenaean Greek, but is non-diagnostic on its own."
+    },
+    "family_rankings": [
+      {
+        "family": "Hurro-Urartian",
+        "proponents": "Onofrio Carruba, Peter van Soesbergen, Simon Davis",
+        "observed_mean_similarity": 0.5965,
+        "high_confidence_anchor_similarity": 0.6439,
+        "null_mean": 0.4739,
+        "null_std": 0.0335,
+        "z_score": 3.653,
+        "p_value": 0.002,
+        "significant_at_0_05": true,
+        "pair_alignments": [
+          {
+            "concept": "total_all",
+            "linear_a": "KU-RO",
+            "linear_a_phon": "kuro",
+            "candidate_form": "suwe",
+            "similarity": 0.59,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "grand_total",
+            "linear_a": "PO-TO-KU-RO",
+            "linear_a_phon": "potokuro",
+            "candidate_form": "talawusuwe",
+            "similarity": 0.5417,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "deficit_owed",
+            "linear_a": "KI-RO",
+            "linear_a_phon": "kiro",
+            "candidate_form": "kiri",
+            "similarity": 0.8,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "emmer_wheat",
+            "linear_a": "KU-NI-SU",
+            "linear_a_phon": "kunisu",
+            "candidate_form": "kade",
+            "similarity": 0.5092,
+            "anchor_tier": "medium (co-occurs with GRA)"
+          },
+          {
+            "concept": "lady_goddess",
+            "linear_a": "JA-SA-SA-RA-ME",
+            "linear_a_phon": "jasasarame",
+            "candidate_form": "allai",
+            "similarity": 0.514,
+            "anchor_tier": "medium (libation theonym)"
+          },
+          {
+            "concept": "lord_master",
+            "linear_a": "DU-PU2-RE",
+            "linear_a_phon": "dupure",
+            "candidate_form": "ewri",
+            "similarity": 0.4817,
+            "anchor_tier": "low-medium (libation title)"
+          },
+          {
+            "concept": "dedicate_offer",
+            "linear_a": "A-TA-I-*301-WA-JA",
+            "linear_a_phon": "ataiwaja",
+            "candidate_form": "aruse",
+            "similarity": 0.4683,
+            "anchor_tier": "low-medium (libation opener)"
+          },
+          {
+            "concept": "ritual_closer",
+            "linear_a": "SI-RU-TE",
+            "linear_a_phon": "sirute",
+            "candidate_form": "sirate",
+            "similarity": 0.8667,
+            "anchor_tier": "low (invariant libation closer)"
+          }
+        ]
+      },
+      {
+        "family": "Northwest Semitic (Akkadian / Ugaritic / Phoenician)",
+        "proponents": "Cyrus Gordon, Jan Best",
+        "observed_mean_similarity": 0.6366,
+        "high_confidence_anchor_similarity": 0.6852,
+        "null_mean": 0.5133,
+        "null_std": 0.0351,
+        "z_score": 3.51,
+        "p_value": 0.004,
+        "significant_at_0_05": true,
+        "pair_alignments": [
+          {
+            "concept": "total_all",
+            "linear_a": "KU-RO",
+            "linear_a_phon": "kuro",
+            "candidate_form": "kullu",
+            "similarity": 0.79,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "grand_total",
+            "linear_a": "PO-TO-KU-RO",
+            "linear_a_phon": "potokuro",
+            "candidate_form": "rabukullu",
+            "similarity": 0.7231,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "deficit_owed",
+            "linear_a": "KI-RO",
+            "linear_a_phon": "kiro",
+            "candidate_form": "xasaru",
+            "similarity": 0.5425,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "emmer_wheat",
+            "linear_a": "KU-NI-SU",
+            "linear_a_phon": "kunisu",
+            "candidate_form": "kunasu",
+            "similarity": 0.9,
+            "anchor_tier": "medium (co-occurs with GRA)"
+          },
+          {
+            "concept": "lady_goddess",
+            "linear_a": "JA-SA-SA-RA-ME",
+            "linear_a_phon": "jasasarame",
+            "candidate_form": "asiratu",
+            "similarity": 0.5457,
+            "anchor_tier": "medium (libation theonym)"
+          },
+          {
+            "concept": "lord_master",
+            "linear_a": "DU-PU2-RE",
+            "linear_a_phon": "dupure",
+            "candidate_form": "baalu",
+            "similarity": 0.4278,
+            "anchor_tier": "low-medium (libation title)"
+          },
+          {
+            "concept": "dedicate_offer",
+            "linear_a": "A-TA-I-*301-WA-JA",
+            "linear_a_phon": "ataiwaja",
+            "candidate_form": "jatana",
+            "similarity": 0.6044,
+            "anchor_tier": "low-medium (libation opener)"
+          },
+          {
+            "concept": "ritual_closer",
+            "linear_a": "SI-RU-TE",
+            "linear_a_phon": "sirute",
+            "candidate_form": "salamu",
+            "similarity": 0.5594,
+            "anchor_tier": "low (invariant libation closer)"
+          }
+        ]
+      },
+      {
+        "family": "Anatolian / Luwian (Indo-European)",
+        "proponents": "Leonard Palmer, Margalit Finkelberg, Edwin Brown",
+        "observed_mean_similarity": 0.5761,
+        "high_confidence_anchor_similarity": 0.48,
+        "null_mean": 0.4828,
+        "null_std": 0.0297,
+        "z_score": 3.144,
+        "p_value": 0.002,
+        "significant_at_0_05": true,
+        "pair_alignments": [
+          {
+            "concept": "total_all",
+            "linear_a": "KU-RO",
+            "linear_a_phon": "kuro",
+            "candidate_form": "tanima",
+            "similarity": 0.3842,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "grand_total",
+            "linear_a": "PO-TO-KU-RO",
+            "linear_a_phon": "potokuro",
+            "candidate_form": "uratanima",
+            "similarity": 0.4557,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "deficit_owed",
+            "linear_a": "KI-RO",
+            "linear_a_phon": "kiro",
+            "candidate_form": "kars",
+            "similarity": 0.6,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "emmer_wheat",
+            "linear_a": "KU-NI-SU",
+            "linear_a_phon": "kunisu",
+            "candidate_form": "xalki",
+            "similarity": 0.4414,
+            "anchor_tier": "medium (co-occurs with GRA)"
+          },
+          {
+            "concept": "lady_goddess",
+            "linear_a": "JA-SA-SA-RA-ME",
+            "linear_a_phon": "jasasarame",
+            "candidate_form": "axassara",
+            "similarity": 0.6695,
+            "anchor_tier": "medium (libation theonym)"
+          },
+          {
+            "concept": "lord_master",
+            "linear_a": "DU-PU2-RE",
+            "linear_a_phon": "dupure",
+            "candidate_form": "tapara",
+            "similarity": 0.6642,
+            "anchor_tier": "low-medium (libation title)"
+          },
+          {
+            "concept": "dedicate_offer",
+            "linear_a": "A-TA-I-*301-WA-JA",
+            "linear_a_phon": "ataiwaja",
+            "candidate_form": "piwaja",
+            "similarity": 0.7458,
+            "anchor_tier": "low-medium (libation opener)"
+          },
+          {
+            "concept": "ritual_closer",
+            "linear_a": "SI-RU-TE",
+            "linear_a_phon": "sirute",
+            "candidate_form": "sarla",
+            "similarity": 0.6483,
+            "anchor_tier": "low (invariant libation closer)"
+          }
+        ]
+      },
+      {
+        "family": "Mycenaean / Ancient Greek (Indo-European control)",
+        "proponents": "Vladimir Georgiev, Gregory Nagy (substrate/loanword control)",
+        "observed_mean_similarity": 0.5641,
+        "high_confidence_anchor_similarity": 0.6033,
+        "null_mean": 0.496,
+        "null_std": 0.0321,
+        "z_score": 2.124,
+        "p_value": 0.016,
+        "significant_at_0_05": true,
+        "pair_alignments": [
+          {
+            "concept": "total_all",
+            "linear_a": "KU-RO",
+            "linear_a_phon": "kuro",
+            "candidate_form": "toson",
+            "similarity": 0.6647,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "grand_total",
+            "linear_a": "PO-TO-KU-RO",
+            "linear_a_phon": "potokuro",
+            "candidate_form": "panton",
+            "similarity": 0.5785,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "deficit_owed",
+            "linear_a": "KI-RO",
+            "linear_a_phon": "kiro",
+            "candidate_form": "operon",
+            "similarity": 0.5667,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "emmer_wheat",
+            "linear_a": "KU-NI-SU",
+            "linear_a_phon": "kunisu",
+            "candidate_form": "sitos",
+            "similarity": 0.4797,
+            "anchor_tier": "medium (co-occurs with GRA)"
+          },
+          {
+            "concept": "lady_goddess",
+            "linear_a": "JA-SA-SA-RA-ME",
+            "linear_a_phon": "jasasarame",
+            "candidate_form": "potnija",
+            "similarity": 0.469,
+            "anchor_tier": "medium (libation theonym)"
+          },
+          {
+            "concept": "lord_master",
+            "linear_a": "DU-PU2-RE",
+            "linear_a_phon": "dupure",
+            "candidate_form": "wanaka",
+            "similarity": 0.4169,
+            "anchor_tier": "low-medium (libation title)"
+          },
+          {
+            "concept": "dedicate_offer",
+            "linear_a": "A-TA-I-*301-WA-JA",
+            "linear_a_phon": "ataiwaja",
+            "candidate_form": "aneteke",
+            "similarity": 0.6254,
+            "anchor_tier": "low-medium (libation opener)"
+          },
+          {
+            "concept": "ritual_closer",
+            "linear_a": "SI-RU-TE",
+            "linear_a_phon": "sirute",
+            "candidate_form": "xairete",
+            "similarity": 0.7119,
+            "anchor_tier": "low (invariant libation closer)"
+          }
+        ]
+      },
+      {
+        "family": "Tyrsenian / Etruscan",
+        "proponents": "Giulio Facchetti, Mario Negri",
+        "observed_mean_similarity": 0.4563,
+        "high_confidence_anchor_similarity": 0.4257,
+        "null_mean": 0.4433,
+        "null_std": 0.029,
+        "z_score": 0.45,
+        "p_value": 0.3273,
+        "significant_at_0_05": false,
+        "pair_alignments": [
+          {
+            "concept": "total_all",
+            "linear_a": "KU-RO",
+            "linear_a_phon": "kuro",
+            "candidate_form": "cil",
+            "similarity": 0.3875,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "grand_total",
+            "linear_a": "PO-TO-KU-RO",
+            "linear_a_phon": "potokuro",
+            "candidate_form": "mecil",
+            "similarity": 0.3925,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "deficit_owed",
+            "linear_a": "KI-RO",
+            "linear_a_phon": "kiro",
+            "candidate_form": "suri",
+            "similarity": 0.4971,
+            "anchor_tier": "high (proven internally)"
+          },
+          {
+            "concept": "emmer_wheat",
+            "linear_a": "KU-NI-SU",
+            "linear_a_phon": "kunisu",
+            "candidate_form": "far",
+            "similarity": 0.3078,
+            "anchor_tier": "medium (co-occurs with GRA)"
+          },
+          {
+            "concept": "lady_goddess",
+            "linear_a": "JA-SA-SA-RA-ME",
+            "linear_a_phon": "jasasarame",
+            "candidate_form": "ati",
+            "similarity": 0.3455,
+            "anchor_tier": "medium (libation theonym)"
+          },
+          {
+            "concept": "lord_master",
+            "linear_a": "DU-PU2-RE",
+            "linear_a_phon": "dupure",
+            "candidate_form": "lauxume",
+            "similarity": 0.6688,
+            "anchor_tier": "low-medium (libation title)"
+          },
+          {
+            "concept": "dedicate_offer",
+            "linear_a": "A-TA-I-*301-WA-JA",
+            "linear_a_phon": "ataiwaja",
+            "candidate_form": "turuke",
+            "similarity": 0.4348,
+            "anchor_tier": "low-medium (libation opener)"
+          },
+          {
+            "concept": "ritual_closer",
+            "linear_a": "SI-RU-TE",
+            "linear_a_phon": "sirute",
+            "candidate_form": "svalce",
+            "similarity": 0.6167,
+            "anchor_tier": "low (invariant libation closer)"
+          }
+        ]
+      }
+    ]
+  },
+  "masked_sign_restoration": {
+    "n_inscriptions_cv": 53,
+    "n_masked_signs": 888,
+    "vocab_size": 56,
+    "mrr": 0.5765,
+    "accuracy": {
+      "top_1": 0.4583,
+      "top_3": 0.6351,
+      "top_5": 0.7218
+    },
+    "unigram_baseline": {
+      "top_1": 0.0676,
+      "top_3": 0.1757,
+      "top_5": 0.2691
+    },
+    "by_genre": {
+      "accounting": {
+        "n_signs": 497,
+        "top1_acc": 0.34,
+        "top5_acc": 0.6439
+      },
+      "libation": {
+        "n_signs": 331,
+        "top1_acc": 0.6767,
+        "top5_acc": 0.8761
+      },
+      "sealing": {
+        "n_signs": 13,
+        "top1_acc": 0.6923,
+        "top5_acc": 1.0
+      },
+      "storage": {
+        "n_signs": 24,
+        "top1_acc": 0.2083,
+        "top5_acc": 0.375
+      },
+      "votive": {
+        "n_signs": 23,
+        "top1_acc": 0.0,
+        "top5_acc": 0.3913
+      }
+    }
+  }
+}
