@@ -1,0 +1,7 @@
+source_id	locator	version_or_scope	role_and_rights
+gorila	https://cefael.efa.gr/result.php?actionID=simple&operator=AND&section_title=Recueil+des+inscriptions+en+Lin%C3%A9aire+A&site_id=1	GORILA I–V	edition baseline, link plates
+rila_s1	https://editions.efa.gr/?id=1050&r=publication	published texts through 2023	supplement and doubtful inscriptions, link edition
+rila_s1_count	https://www.cnr.it/en/news/13529	2025 announcement	1534 inscriptions, 107 additions in edition scope
+sigla	https://sigla.phis.me/about.html	consulted 2026-12-12	palaeographic witness by Salgarella and Castellan, derived data CC BY-NC-SA 4.0
+mirror_web	https://lineara.eu/about/	2026-12-02 web build	discovery and comparison, not independent witness
+mirror_json	https://github.com/Navarre-AI/linear-a/blob/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corpus.json	f787aebaefc328be5ae04bc4f53a538a5e7530b4	pinned machine input, mixed CC BY 4.0 and CC BY-NC-SA 4.0, upstream only
