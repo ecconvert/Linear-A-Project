@@ -12,6 +12,8 @@ The [PH 1 crosswalk](ph1-crosswalk.md) shows how a museum and edition record can
 
 For the first [evidence-labeled English reading](ht85-english-reading.md), start with HT 85. It shows which parts can be rendered now and which proposed meanings still need a test. [HT 117](ht117-english-reading.md) then shows why the closing sign sometimes needs to be rendered as a subtotal.
 
+[SY Za 2](sy-za-2-control.md) is a public offering-vessel control: a divider can be mistaken for 1, and the commodity readings are not secure.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.

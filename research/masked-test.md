@@ -8,3 +8,5 @@ This protocol is for later execution. No blinded evaluation has run.
 4. Freeze each contributor's rule and predictions before revealing the answers. Score with masked contributor labels. Publish failures, abstentions and denominators as well as successes. Compare improvements on held-out objects, not on the controls used to tune the method.
 
 Use HT 9 for pipeline regression only. Public-corpus material may have appeared in model training, so masking reduces leakage but does not guarantee literal double blinding. Agreement is not independent evidence that a proposed meaning is correct.
+
+SY Za 2 and its alternate witnesses are public development data: exclude them from scored packets (see [offering-vessel control](sy-za-2-control.md)).
