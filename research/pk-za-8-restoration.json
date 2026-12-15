@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "classification": "public-development-only",
+  "corpus": {
+    "commit": "c5a1c7e563b0a2c8f7ee03952683186560dd2bd2",
+    "path": "data/linear_a_corpus.json",
+    "records": 53
+  },
+  "objectId": "PK Za 8",
+  "inventory": "HM 618",
+  "physicalLocus": "side b, group before the lacuna",
+  "datasetLocus": {
+    "line": "1",
+    "token": "JA-SA-SA-RA-ME"
+  },
+  "evidence": [
+    {
+      "role": "comparative epigraphic discussion",
+      "locator": "Knappett, Del Freo & Zurbach (2017), pp. 78–79",
+      "url": "https://davidtsiokos.com/wp-content/uploads/2023/05/A-Fragmentary-Libation-Table-in-Linear-A-rom-Petsophas.pdf#page=6"
+    },
+    {
+      "role": "edition locator; scan not independently collated",
+      "locator": "GORILA IV, p. 26 (scan 68)",
+      "url": "https://cefael.efa.gr/index.php?issue_number=4&r=show_volume&serie_id=EtCret&sp=68&volume_number=21"
+    },
+    {
+      "role": "secondary transcription and edition apparatus crosswalk; not independent object evidence",
+      "url": "https://lineara.eu/documents/PK-Za-8/"
+    }
+  ],
+  "slots": [
+    {
+      "position": 1,
+      "normalized": "AB57",
+      "status": "attested-in-cited-reading"
+    },
+    {
+      "position": 2,
+      "normalized": "AB31",
+      "status": "attested-in-cited-reading"
+    },
+    {
+      "position": 3,
+      "normalized": "AB31",
+      "status": "disputed",
+      "note": "2017 comparison uses restoration; another cited reading reports a third sign."
+    },
+    {
+      "position": 4,
+      "normalized": "AB60",
+      "status": "restored"
+    },
+    {
+      "position": 5,
+      "normalized": "AB13",
+      "status": "unconfirmed-completion"
+    }
+  ],
+  "rightBoundary": "lacuna with unbounded missing length in the 2017 comparison",
+  "scorePolicy": "Only adjacent slots in the same token with both identities attested in the chosen reading; do not bridge gaps. Preserve alternatives outside the score.",
+  "contrast": {
+    "objectId": "PK Za 27",
+    "physicalLocus": "one carrier, sides a–b",
+    "sourceLocator": "2017 first edition, pp. 74–78",
+    "note": "Two acute-angle traces permit multiple identifications. The choice AB31 twice is partly formula-conditioned; do not treat either as independent support for the formula used to identify it."
+  },
+  "expected": {
+    "normalizedEdges": 4,
+    "eligibleEdges": [
+      [
+        "AB57",
+        "AB31"
+      ]
+    ],
+    "normalizedExactHits": 7,
+    "eligibleExactHitForThisObject": false
+  }
+}

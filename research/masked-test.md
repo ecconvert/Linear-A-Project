@@ -10,3 +10,5 @@ This protocol is for later execution. No blinded evaluation has run.
 Use HT 9 for pipeline regression only. Public-corpus material may have appeared in model training, so masking reduces leakage but does not guarantee literal double blinding. Agreement is not independent evidence that a proposed meaning is correct.
 
 SY Za 2 and its alternate witnesses are public development data: exclude them from scored packets (see [offering-vessel control](sy-za-2-control.md)).
+
+PK Za 8 and PK Za 27, including all faces and alternate witnesses, are exposed public development material for the [restoration control](pk-za-8-restoration.md). Exclude them from scored packets. Never create adjacent pairs by dropping intervening damaged or restored slots.
