@@ -14,7 +14,7 @@ For the first [evidence-labeled English reading](ht85-english-reading.md), start
 
 [SY Za 2](sy-za-2-control.md) is a public offering-vessel control: a divider can be mistaken for 1, and the commodity readings are not secure.
 
-[PK Za 8](pk-za-8-restoration.md) tests whether a restored ending is being scored as if it were observed.
+[PK Za 8](pk-za-8-restoration.md) tests whether a restored ending is being scored as if it were observed. [IO Za 2 and IO Za 6](io-za-2-restoration.md) test the rule on a second damaged vessel and an edition-attested complete control.
 
 ## Reproduce the inventory audit
 

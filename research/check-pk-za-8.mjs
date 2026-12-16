@@ -1,3 +1,4 @@
+import {pathToFileURL} from 'node:url';
 import {readFileSync} from 'node:fs';
 
 export function observedEdges(slots) {
@@ -54,9 +55,11 @@ export function selfTest(corpus, fixture) {
   expect(caught, true, 'synthetic changed token fails');
 }
 
-const fixture = JSON.parse(readFileSync(new URL('./pk-za-8-restoration.json', import.meta.url), 'utf8'));
-if (!process.argv[2]) throw new Error('Usage: node research/check-pk-za-8.mjs <pinned-corpus.json>');
-const corpus = JSON.parse(readFileSync(process.argv[2], 'utf8'));
-const result = check(corpus, fixture);
-selfTest(corpus, fixture);
-console.log(JSON.stringify(result, null, 2));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const fixture = JSON.parse(readFileSync(new URL('./pk-za-8-restoration.json', import.meta.url), 'utf8'));
+  if (!process.argv[2]) throw new Error('Usage: node research/check-pk-za-8.mjs <pinned-corpus.json>');
+  const corpus = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+  const result = check(corpus, fixture);
+  selfTest(corpus, fixture);
+  console.log(JSON.stringify(result, null, 2));
+}
