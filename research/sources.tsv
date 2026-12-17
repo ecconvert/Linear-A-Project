@@ -8,3 +8,6 @@ mirror_json	https://github.com/Navarre-AI/linear-a/blob/f787aebaefc328be5ae04bc4
 inscribe_ht118	https://www.inscribercproject.com/Clay_tablet_HT_118.php	HT 118; inventory 83734; GORILA I pp. 200–201	artifact locator and edition-based transcription; link only, no model or image copied
 paito_ht118	https://www.paitoproject.it/tavolette/	HT 118 in Haghia Triada tablet catalogue	published segmentation/interpretation; link only
 inscribe_ph1	https://www.inscribercproject.com/Clay_tablet_PH_1.php	PH 1; Heraklion Archaeological Museum Π-N 1359; GORILA I pp. 286–287	object metadata witness; link only
+schrijver_fractions	https://doi.org/10.1515/kadmos-2014-0001	Kadmos 53 (2014) §§2.2.1, 2.2.3	published HT 9a/HT 104 transcriptions and rival values; link only
+corazza_fractions	https://cris.unibo.it/handle/11585/789546.3	Journal of Archaeological Science 125 (2021) §2, fig. 2, tables 8–9	additive values and conditional HT 104 reading; link only
+facchetti_fraction_damage	https://doi.org/10.1515/kadmos-2012-0002	Kadmos 51	alternative readings for the damaged second J on HT 104; link only

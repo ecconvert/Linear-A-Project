@@ -16,6 +16,8 @@ For the first [evidence-labeled English reading](ht85-english-reading.md), start
 
 [PK Za 8](pk-za-8-restoration.md) tests whether a restored ending is being scored as if it were observed. [IO Za 2 and IO Za 6](io-za-2-restoration.md) test the rule on a second damaged vessel and an edition-attested complete control.
 
+The [HT 9 and HT 104 fraction controls](fraction-controls.md) compare two published fraction models without counting either as a held-out result.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.
