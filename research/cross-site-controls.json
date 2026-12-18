@@ -1,0 +1,113 @@
+{
+  "purpose": "Public controls; not masked examples or evidence of decipherment.",
+  "zakros": {
+    "object": "ZA 15",
+    "museum": "HM 1627",
+    "edition": "GORILA III pp. 182–185; Younger transcription and commentary",
+    "unitDenominator": 2,
+    "entries": [
+      [
+        "a.2",
+        114
+      ],
+      [
+        "a.3",
+        20
+      ],
+      [
+        "a.4",
+        6
+      ],
+      [
+        "a.4–5",
+        12
+      ],
+      [
+        "a.5",
+        5
+      ],
+      [
+        "a.6",
+        10
+      ],
+      [
+        "a.6–7",
+        8
+      ],
+      [
+        "a.7",
+        10
+      ],
+      [
+        "b.1",
+        6
+      ]
+    ],
+    "ranges": {
+      "marked": [
+        0,
+        5
+      ],
+      "other": [
+        5,
+        9
+      ]
+    },
+    "written": {
+      "marked": {
+        "line": "b.2",
+        "sign": "AB81–AB02",
+        "commodity": "VINa",
+        "amount": 156
+      },
+      "other": {
+        "line": "b.3",
+        "sign": null,
+        "commodity": "A594",
+        "amount": 34
+      }
+    }
+  },
+  "phaistos": {
+    "object": "PH (?) 31",
+    "museum": "HM 1609",
+    "edition": "GORILA I pp. 318–319; Younger transcription and commentary",
+    "siteCertain": false,
+    "topBroken": true,
+    "prefixScalars": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "targets": [
+      [
+        "A513",
+        1
+      ],
+      [
+        "AB21m",
+        5
+      ],
+      [
+        "AB21f",
+        3
+      ]
+    ],
+    "damagedTarget": "AB21f"
+  },
+  "exposedControlIds": [
+    "ZA 4",
+    "ZA 4a",
+    "ZA 4b",
+    "ZA 15",
+    "ZA 15a",
+    "ZA 15b",
+    "PH (?)31a",
+    "PH (?)31b",
+    "PH 31",
+    "PH 31a",
+    "PH 31b"
+  ]
+}

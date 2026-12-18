@@ -47,6 +47,36 @@
         "https://lineara.eu/documents/SKO-Zc-2/"
       ],
       "note": "RILA-S1 inventory Sko 187; overlap of the digital transcriptions remains unresolved."
+    },
+    {
+      "ids": [
+        "ZA 4",
+        "ZA 4a",
+        "ZA 4b",
+        "ZA 15",
+        "ZA 15a",
+        "ZA 15b"
+      ],
+      "relation": "published-parallel-list-split-family",
+      "sources": [
+        "https://www.academia.edu/1239973/Comparable_Name_Lists_in_Linear_A_Giulio_Facchetti_"
+      ],
+      "note": "Facchetti pp. 102–103: four sign groups share relative order. Conservative grouping for split integrity, not a join or an identification."
+    },
+    {
+      "ids": [
+        "PH (?)31a",
+        "PH (?)31b",
+        "PH 31",
+        "PH 31a",
+        "PH 31b"
+      ],
+      "relation": "parallel-edition-sigla-for-one-tablet",
+      "sources": [
+        "https://lineara.eu/documents/PH-31a/",
+        "https://www.academia.edu/120182370/Linear_A_Texts_in_phonetic_transcription_Other_Texts_not_Haghia_Triada"
+      ],
+      "note": "GORILA I pp. 318–319, HM 1609. Phaistos attribution remains uncertain."
     }
   ],
   "excludePendingReview": [

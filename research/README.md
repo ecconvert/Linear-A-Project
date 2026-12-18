@@ -18,6 +18,8 @@ For the first [evidence-labeled English reading](ht85-english-reading.md), start
 
 The [HT 9 and HT 104 fraction controls](fraction-controls.md) compare two published fraction models without counting either as a held-out result.
 
+The [cross-site accounting controls](cross-site-controls.md) test a half-unit discrepancy at Zakros and when to abstain on a damaged, mixed-commodity tablet.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.

@@ -14,3 +14,5 @@ SY Za 2 and its alternate witnesses are public development data: exclude them fr
 PK Za 8 and PK Za 27, including all faces and alternate witnesses, are exposed public development material for the [restoration control](pk-za-8-restoration.md). Exclude them from scored packets. Never create adjacent pairs by dropping intervening damaged or restored slots.
 
 IO Za 2 and IO Za 6, all faces and alternative witnesses, are exposed public development controls. Exclude both from scored packets. TL Za 1, PK Za 15, AP Za 2 and PS Za 2 are named in the public [formula audit](io-za-2-restoration.md); exclude those known examples from any scored test of this formula too.
+
+ZA 4, ZA 15 and PH (?) 31 are exposed [cross-site controls](cross-site-controls.md). Exclude both faces, alternative witnesses and all listed alias records in the control fixture from scored packets. The Zakros pair belongs to one split family, not one artifact.
