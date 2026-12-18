@@ -1,0 +1,48 @@
+{
+  "object": "HT 117",
+  "editionWitnesses": [
+    "https://sigla.phis.me/document/HT%20117a/",
+    "https://sigla.phis.me/document/HT%20117b/"
+  ],
+  "lineWitnesses": [
+    "https://lineara.eu/documents/HT-117a/",
+    "https://lineara.eu/documents/HT-117b/"
+  ],
+  "structuralStudy": "https://portalinvestigacion.um.es/documentos/69ca489802adbc22ca0c8b13?lang=en",
+  "lists": [
+    {
+      "face": "a",
+      "lines": "a.1–6",
+      "quantityPerEntry": 1,
+      "entries": 10,
+      "closing": {
+        "face": "a",
+        "line": 6,
+        "signs": [
+          "AB81",
+          "AB02"
+        ],
+        "number": 10
+      }
+    },
+    {
+      "face": "a",
+      "lines": "a.7–9",
+      "quantityPerEntry": 1,
+      "entries": 5,
+      "closing": null
+    },
+    {
+      "face": "b",
+      "lines": "b.1–2",
+      "quantityPerEntry": 1,
+      "entries": 2,
+      "closing": null
+    }
+  ],
+  "limits": [
+    "Three-list segmentation is edition-based, not newly collated.",
+    "A missing written closing value is not numerically zero.",
+    "Names, identities and the meaning of the headings remain hypotheses."
+  ]
+}

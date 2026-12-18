@@ -1,0 +1,22 @@
+{
+  "rows": 1884,
+  "faceRows": 352,
+  "namedParentGroups": 137,
+  "parentIdsAlsoRecords": 78,
+  "joinRows": 2,
+  "danglingJoinMembers": [],
+  "siglaRows": 772,
+  "conflictRows": 16,
+  "preliminarySplitGroups": 1663,
+  "reviewedSplitGroups": 1657,
+  "newlyConnectedFamilies": 6,
+  "quarantinedRows": [
+    "HT Wa 1733",
+    "HT Wa 1845+1733",
+    "HT Zd 156",
+    "HT Zd 157",
+    "HT Zd 157+156"
+  ],
+  "reviewedFamiliesTogether": true,
+  "ht9FacesTogether": true
+}

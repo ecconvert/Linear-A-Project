@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "split": "public-development-only",
+  "quarterUnitsPerWhole": 4,
+  "excludedObjects": [
+    "HT 9",
+    "HT 104"
+  ],
+  "models": {
+    "additive": {
+      "J": 2,
+      "E": 1,
+      "JE": 3
+    },
+    "compound": {
+      "J": 3,
+      "E": 2,
+      "JE": 1
+    }
+  },
+  "sources": {
+    "schrijver": "https://doi.org/10.1515/kadmos-2014-0001",
+    "corazza": "https://cris.unibo.it/handle/11585/789546.3",
+    "facchetti": "https://doi.org/10.1515/kadmos-2012-0002"
+  },
+  "cases": [
+    {
+      "id": "HT 9a",
+      "object": "HT 9",
+      "witness": "Schrijver §2.2.3, GORILA I pp. 18–19 for the edition",
+      "entries": [
+        [
+          5,
+          "JE"
+        ],
+        [
+          10
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          "J"
+        ],
+        [
+          2,
+          "J"
+        ],
+        [
+          4,
+          "E"
+        ]
+      ],
+      "written": [
+        31,
+        "JE"
+      ],
+      "earlierWritten": [
+        30,
+        "JE"
+      ],
+      "expected": {
+        "additive": [
+          124,
+          127,
+          123
+        ],
+        "compound": [
+          125,
+          125,
+          121
+        ]
+      }
+    },
+    {
+      "id": "HT 9b",
+      "object": "HT 9",
+      "witness": "Same object, back; integer control per ht9-control.md",
+      "entries": [
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "written": [
+        24
+      ],
+      "expected": {
+        "additive": [
+          96,
+          96,
+          null
+        ],
+        "compound": [
+          96,
+          96,
+          null
+        ]
+      }
+    },
+    {
+      "id": "HT 104",
+      "object": "HT 104",
+      "witness": "Corazza et al. §2 and fig. 2; compare Schrijver §2.2.1 and Facchetti",
+      "condition": "The damaged second J (entry 2) is present and is not followed by another fraction sign.",
+      "entries": [
+        [
+          45,
+          "J"
+        ],
+        [
+          20,
+          "J"
+        ],
+        [
+          29
+        ]
+      ],
+      "written": [
+        95
+      ],
+      "expected": {
+        "additive": [
+          380,
+          380,
+          null
+        ],
+        "compound": [
+          382,
+          380,
+          null
+        ]
+      }
+    }
+  ]
+}
