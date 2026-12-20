@@ -1,0 +1,69 @@
+{
+  "object": {
+    "siglum": "TEL Zb 1",
+    "support": "coarse ware jar sherd, probably from a pithos",
+    "findspot": {
+      "site": "Tel Haror",
+      "context": "temple precinct, Middle Bronze III",
+      "contextBce": {
+        "older": 1600,
+        "younger": 1550,
+        "approximate": true
+      }
+    },
+    "directManufactureDate": null,
+    "manufacturePlace": null
+  },
+  "witnesses": [
+    {
+      "source": "Weingarten, Ferrara and Cadogan (2024)",
+      "url": "https://cris.unibo.it/bitstream/11585/955608/3/Weingarten_Ferrara_Cadogan_AQ2_SF.pdf#page=26",
+      "locator": "accepted manuscript pp. 24–25, PDF pp. 26–27",
+      "graphicGroupsReported": 3,
+      "incision": "before firing",
+      "scriptAlternatives": [
+        "Linear A",
+        "Cretan Hieroglyphic"
+      ]
+    },
+    {
+      "source": "Pierini, figure 3.4 and discussion",
+      "url": "https://www.academia.edu/96108694/Textiles_in_Ancient_Mediterranean_Iconography",
+      "interpretation": "Proposes a composite AB 54+04 comparison; script attribution remains disputed."
+    },
+    {
+      "source": "Pinned mirror, derivative digital record",
+      "url": "https://github.com/Navarre-AI/linear-a/blob/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corpus.json",
+      "revision": "f787aebaefc328be5ae04bc4f53a538a5e7530b4",
+      "gitBlob": "c69a5641ca173939df8a892b94fe285de96b44ae",
+      "rowId": "TEL Zb 1",
+      "unicodeSignComponents": 4,
+      "graphicGroupCountInSourceRendering": 3,
+      "compoundMiddleGroup": true,
+      "wordLayerLabel": "wa-te",
+      "wordLayerSource": "lineara",
+      "sourcePeriod": null
+    }
+  ],
+  "provenanceHypothesis": {
+    "geographicAffinity": "South Coast Cretan fabric; Myrtos area is plausible",
+    "source": "https://eprints.whiterose.ac.uk/id/eprint/11243/2/Quinn_and_Day_2007a.pdf#page=5",
+    "identifiedWorkshop": false
+  },
+  "status": {
+    "script": "disputed",
+    "inventory": "candidate-existing-row",
+    "confirmedLinearA": false,
+    "confirmedWord": false,
+    "scored": false,
+    "role": "public-development-only",
+    "newCorpusRows": 0
+  },
+  "sourceLocators": {
+    "publication": "https://cris.huji.ac.il/en/publications/a-minoan-graffito-from-tel-haror-negev-israel/",
+    "reappraisal": "https://cris.unibo.it/bitstream/11585/955608/3/Weingarten_Ferrara_Cadogan_AQ2_SF.pdf#page=26",
+    "fabric": "https://eprints.whiterose.ac.uk/id/eprint/11243/2/Quinn_and_Day_2007a.pdf#page=5",
+    "mirror": "https://github.com/Navarre-AI/linear-a/blob/f787aebaefc328be5ae04bc4f53a538a5e7530b4/linear_a/data/corpus.json",
+    "compound": "https://www.academia.edu/96108694/Textiles_in_Ancient_Mediterranean_Iconography"
+  }
+}

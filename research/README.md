@@ -20,6 +20,8 @@ The [HT 9 and HT 104 fraction controls](fraction-controls.md) compare two publis
 
 The [cross-site accounting controls](cross-site-controls.md) test a half-unit discrepancy at Zakros and when to abstain on a damaged, mixed-commodity tablet.
 
+[TEL Zb 1](tel-zb-1-crosswalk.md) shows how to keep a disputed-script candidate and its compound encoding in the inventory without counting it as a confirmed text.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.

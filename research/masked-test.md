@@ -17,6 +17,8 @@ IO Za 2 and IO Za 6, all faces and alternative witnesses, are exposed public dev
 
 ZA 4, ZA 15 and PH (?) 31 are exposed [cross-site controls](cross-site-controls.md). Exclude both faces, alternative witnesses and all listed alias records in the control fixture from scored packets. The Zakros pair belongs to one split family, not one artifact.
 
+TEL Zb 1 is a public [disputed-script normalization case](tel-zb-1-crosswalk.md), not an eligible word or total. Do not score this object or any alternate witness in a holdout.
+
 ### ZA 11: reject the proposed numerical parallel to ZA 15
 
 ZA 11 (HM 1623, GORILA III pp. 172–175) is one damaged page tablet with two inscribed faces. It is now an exposed screening example: exclude ZA 11, ZA 11a, ZA 11b and any alternate witnesses from scored packets. ZA 15 remains separately excluded. This is not a join or an additional parallel-list split relation.
