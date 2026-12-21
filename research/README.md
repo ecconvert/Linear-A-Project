@@ -22,6 +22,8 @@ The [cross-site accounting controls](cross-site-controls.md) test a half-unit di
 
 [TEL Zb 1](tel-zb-1-crosswalk.md) shows how to keep a disputed-script candidate and its compound encoding in the inventory without counting it as a confirmed text.
 
+[HT Zd 156](ht-zd-156-fraction-control.md) compares fraction models on plaster and separates the progression from a damaged fifth field and a possible continuation.
+
 ## Reproduce the inventory audit
 
 Requires Node.js 18+ and curl. Run from the repository root.

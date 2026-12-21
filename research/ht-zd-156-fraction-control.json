@@ -1,0 +1,145 @@
+{
+  "status": "public-development-only",
+  "objectCount": null,
+  "scoredPredictions": 0,
+  "witnesses": [
+    {
+      "id": "HT Zd 156",
+      "role": "separately edited plaster inscription; numerical series is reported here by Corazza et al.",
+      "locator": "GORILA IV pp. 132–133",
+      "url": "https://lineara.eu/documents/HT-Zd-156/"
+    },
+    {
+      "id": "HT Zd 157",
+      "role": "separately edited plaster inscription; possible preceding text, not an independent repetition",
+      "locator": "GORILA IV pp. 134–135",
+      "url": "https://lineara.eu/documents/HT-Zd-157/"
+    },
+    {
+      "id": "HT Zd 157+156",
+      "role": "editorial continuation candidate, not an additional physical attestation",
+      "locator": "GORILA IV pp. 133, 135 as cited by the mirror",
+      "url": "https://www.lineara.eu/documents/HT-Zd-157-plus-156/"
+    }
+  ],
+  "reading": {
+    "source": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf#page=3",
+    "locator": "Corazza et al. (2021), p. 3, §2.2; source interpretation, not fresh collation",
+    "numericFields": [
+      {
+        "integer": 1,
+        "fractions": []
+      },
+      {
+        "integer": 1,
+        "fractions": [
+          "J"
+        ]
+      },
+      {
+        "integer": 2,
+        "fractions": [
+          "E"
+        ]
+      },
+      {
+        "integer": 3,
+        "fractions": [
+          "E",
+          "F"
+        ]
+      }
+    ],
+    "leadingMarkers": "Corazza et al. normalize the four leading marks as *319; the separate witness and combined raw row mark the first two as NE/AB24. The arithmetic does not adjudicate this.",
+    "tail": {
+      "fractionSign": "K",
+      "wholeNumber": null,
+      "damage": true,
+      "scoring": "abstain"
+    }
+  },
+  "models": [
+    {
+      "id": "published-additive",
+      "denominator": 8,
+      "signNumerators": {
+        "J": 4,
+        "E": 2,
+        "F": 1
+      },
+      "amountNumerators": [
+        8,
+        12,
+        18,
+        27
+      ],
+      "commonRatio": [
+        3,
+        2
+      ],
+      "adjacentRatioChecks": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "rival-J-E-from-ht9a",
+      "denominator": 4,
+      "signNumerators": {
+        "J": 3,
+        "E": 2
+      },
+      "amountNumerators": [
+        4,
+        7,
+        10
+      ],
+      "commonRatio": [
+        7,
+        4
+      ],
+      "adjacentRatioChecks": [
+        true,
+        false
+      ],
+      "note": "F unassigned; first three amounts already reject a common ratio for these readings."
+    },
+    {
+      "id": "synthetic-nonidentifiability",
+      "denominator": 343,
+      "signNumerators": {
+        "J": 196,
+        "E": 161,
+        "F": 141
+      },
+      "amountNumerators": [
+        343,
+        539,
+        847,
+        1331
+      ],
+      "commonRatio": [
+        11,
+        7
+      ],
+      "adjacentRatioChecks": [
+        true,
+        true,
+        true
+      ],
+      "note": "Mathematical counterexample only; does not impose a unit-fraction inventory or claim Minoan values."
+    }
+  ],
+  "excluded": [
+    "HT Zd 155",
+    "HT Zd 156",
+    "HT Zd 157",
+    "HT Zd 157+156"
+  ],
+  "tailExtrapolation": {
+    "numerator": 81,
+    "denominator": 16,
+    "observed": false
+  }
+}
