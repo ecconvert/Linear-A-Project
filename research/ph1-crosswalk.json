@@ -1,0 +1,43 @@
+{
+  "objectId": "PH 1",
+  "cataloguedPhysicalObject": {
+    "support": "page-shaped clay tablet",
+    "museum": "Heraklion Archaeological Museum",
+    "inventory": "Π-N 1359",
+    "reportedFindspot": "Phaistos, NE area, Building XL/101, room 8",
+    "relativePeriod": "MM IIIB",
+    "source": "https://www.inscribercproject.com/Clay_tablet_PH_1.php"
+  },
+  "edition": {
+    "reference": "GORILA I, pp. 286–287",
+    "link": "https://cefael.efa.gr/detail.php?actionID=page&ce=540ecor2uudeumpibfksblm7ss9s2lsi&issue_number=1&serie_id=EtCret&site_id=1&sp=322&volume_number=21"
+  },
+  "witnesses": [
+    {
+      "id": "PH 1a",
+      "role": "face",
+      "publishedWitness": "https://sigla.phis.me/document/PH%201a/"
+    },
+    {
+      "id": "PH 1b",
+      "role": "face",
+      "publishedWitness": "https://sigla.phis.me/document/PH%201b/"
+    }
+  ],
+  "mirror": {
+    "pinnedBlob": "c69a5641ca173939df8a892b94fe285de96b44ae",
+    "records": [
+      "PH 1",
+      "PH 1a",
+      "PH 1b"
+    ],
+    "objectLabel": "HM 1359",
+    "parentFindspot": null,
+    "parentSupport": "unknown"
+  },
+  "limits": [
+    "The catalogue room is a reported findspot, not necessarily a place of writing.",
+    "The alias reconciliation is specific to PH 1, not a global inventory-number conversion rule.",
+    "No face reading, damage, reconstruction or linguistic classification is changed."
+  ]
+}

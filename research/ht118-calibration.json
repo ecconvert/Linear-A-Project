@@ -1,0 +1,63 @@
+{
+  "id": "HT 118",
+  "inventory": "Museo delle Civiltà 83734",
+  "findspot": "Hagia Triada, Casa del Lebete, room 9",
+  "edition": "GORILA I, pp. 200–201",
+  "witnesses": {
+    "artifact": "https://www.inscribercproject.com/Clay_tablet_HT_118.php",
+    "segmentingStudy": "https://www.paitoproject.it/tavolette/"
+  },
+  "amounts": [
+    {
+      "line": 2,
+      "quantity": 15,
+      "series": "main"
+    },
+    {
+      "line": 2,
+      "quantity": 10,
+      "series": "AB67"
+    },
+    {
+      "line": 3,
+      "quantity": 6,
+      "series": "main"
+    },
+    {
+      "line": 3,
+      "quantity": 4,
+      "series": "AB67"
+    },
+    {
+      "line": 4,
+      "quantity": 4,
+      "series": "main"
+    },
+    {
+      "line": 4,
+      "quantity": 1,
+      "series": "AB67"
+    },
+    {
+      "line": 4,
+      "quantity": 10,
+      "series": "main"
+    }
+  ],
+  "written": [
+    {
+      "line": 5,
+      "marker": "AB81–AB02",
+      "series": "main",
+      "visibleValue": 30,
+      "breakAfterValue": false
+    },
+    {
+      "line": 5,
+      "marker": "AB67",
+      "series": "AB67",
+      "visibleValue": 15,
+      "breakAfterValue": true
+    }
+  ]
+}

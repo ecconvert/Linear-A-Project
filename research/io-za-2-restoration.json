@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "classification": "public-development-only",
+  "corpus": {
+    "commit": "c5a1c7e563b0a2c8f7ee03952683186560dd2bd2",
+    "path": "data/linear_a_corpus.json",
+    "records": 53
+  },
+  "cases": [
+    {
+      "id": "IO Za 2",
+      "source": "https://revistas.usal.es/dos/index.php/0544-3733/es/article/download/16498/17135/56985#page=10",
+      "locator": "Minos 37–38, p. 446 §§5b–c and n. 27",
+      "crosswalk": "https://lineara.eu/documents/IO-Za-2/",
+      "physicalLocus": "GORILA V p. 19, first inscribed line; dataset lines split the reconstructed groups",
+      "reason": "Twenty-four ruled positions support reading length; lost sign identities remain restorations. The GORILA crosswalk marks final SI partly preserved, not wholly lost.",
+      "tokens": [
+        {
+          "line": "1",
+          "label": "JA-SA-SA-RA-ME",
+          "slots": [
+            {
+              "position": 1,
+              "normalized": "AB57",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 2,
+              "normalized": "AB31",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 3,
+              "normalized": "AB31",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 4,
+              "normalized": "AB60",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 5,
+              "normalized": "AB13",
+              "status": "restored"
+            }
+          ]
+        },
+        {
+          "line": "2",
+          "label": "U-NA-KA-NA-SI",
+          "slots": [
+            {
+              "position": 1,
+              "normalized": "AB10",
+              "status": "restored"
+            },
+            {
+              "position": 2,
+              "normalized": "AB06",
+              "status": "restored"
+            },
+            {
+              "position": 3,
+              "normalized": "AB77",
+              "status": "restored"
+            },
+            {
+              "position": 4,
+              "normalized": "AB06",
+              "status": "restored"
+            },
+            {
+              "position": 5,
+              "normalized": "AB41",
+              "status": "partly-preserved"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "normalizedEdges": 8,
+        "observedEdges": [
+          [
+            "AB57",
+            "AB31"
+          ],
+          [
+            "AB31",
+            "AB31"
+          ],
+          [
+            "AB31",
+            "AB60"
+          ]
+        ],
+        "normalizedExact": 2,
+        "observedExact": 0
+      }
+    },
+    {
+      "id": "IO Za 6",
+      "source": "https://revistas.usal.es/dos/index.php/0544-3733/es/article/download/16498/17135/56985#page=10",
+      "locator": "Minos 37–38, p. 446 §5b",
+      "role": "Same-site positive control; only the explicitly cited first token is assessed.",
+      "tokens": [
+        {
+          "line": "1",
+          "label": "JA-SA-SA-RA-ME",
+          "slots": [
+            {
+              "position": 1,
+              "normalized": "AB57",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 2,
+              "normalized": "AB31",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 3,
+              "normalized": "AB31",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 4,
+              "normalized": "AB60",
+              "status": "attested-in-cited-reading"
+            },
+            {
+              "position": 5,
+              "normalized": "AB13",
+              "status": "attested-in-cited-reading"
+            }
+          ]
+        }
+      ],
+      "expected": {
+        "normalizedEdges": 4,
+        "observedEdges": [
+          [
+            "AB57",
+            "AB31"
+          ],
+          [
+            "AB31",
+            "AB31"
+          ],
+          [
+            "AB31",
+            "AB60"
+          ],
+          [
+            "AB60",
+            "AB13"
+          ]
+        ],
+        "normalizedExact": 1,
+        "observedExact": 1
+      }
+    }
+  ],
+  "sevenNormalizedFirstTokenIds": [
+    "AP Za 2",
+    "IO Za 2",
+    "IO Za 6",
+    "PK Za 15",
+    "PK Za 8",
+    "PS Za 2",
+    "TL Za 1"
+  ],
+  "disposition": {
+    "notExactUnderCitedReadings": [
+      "IO Za 2",
+      "PK Za 8"
+    ],
+    "positiveInCitedEdition": [
+      "IO Za 6"
+    ],
+    "editionSensitiveNotScored": [
+      "TL Za 1"
+    ],
+    "notAdjudicated": [
+      "AP Za 2",
+      "PK Za 15",
+      "PS Za 2"
+    ]
+  }
+}

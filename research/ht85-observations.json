@@ -1,0 +1,43 @@
+{
+  "object": "HT 85",
+  "inventory": "HM 1311",
+  "edition": "GORILA I, pp. 130–133",
+  "sources": {
+    "sideA": "https://lineara.eu/documents/HT-85a/",
+    "sideB": "https://lineara.eu/documents/HT-85b/",
+    "interpretation": "https://portalinvestigacion.um.es/documentos/69ca489802adbc22ca0c8b13?lang=en"
+  },
+  "a": {
+    "quantities": [
+      12,
+      12,
+      6,
+      24,
+      5,
+      3,
+      4
+    ],
+    "heading": "unread",
+    "category": {
+      "sign": "AB100/VIR",
+      "gloss": "people or personnel",
+      "confidence": "likely"
+    },
+    "closing": {
+      "signs": [
+        "AB81",
+        "AB02"
+      ],
+      "gloss": "total",
+      "value": 66,
+      "damage": true
+    }
+  },
+  "b": {
+    "heading": "unread",
+    "markedUnits": 11,
+    "quantityPerMark": 1,
+    "damage": true,
+    "referents": "unresolved"
+  }
+}
